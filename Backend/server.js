@@ -11,6 +11,7 @@ app.use(cors())
 app.use(express.json())
 
 app.use("/api/devices", require("./routes/deviceRoutes"))
+app.use("/api/seed", require("./routes/seedRoutes"))
 
 setInterval(updateDevices, 5000)
 
