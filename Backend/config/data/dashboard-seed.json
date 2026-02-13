@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-02-13T07:12:31.428Z",
+  "generatedAt": "2026-02-13T14:06:55.373Z",
   "regions": [
     {
       "id": "region-1",
       "name": "Colombo",
-      "healthScore": 75
+      "healthScore": 73
     },
     {
       "id": "region-2",
       "name": "Kandy",
-      "healthScore": 89
+      "healthScore": 98
     },
     {
       "id": "region-3",
       "name": "Galle",
-      "healthScore": 86
+      "healthScore": 97
     },
     {
       "id": "region-4",
       "name": "Jaffna",
-      "healthScore": 87
+      "healthScore": 78
     },
     {
       "id": "region-5",
@@ -30,69 +30,69 @@
   "devices": [
     {
       "id": "device-1",
-      "name": "LIGHT-1",
-      "type": "light",
-      "regionId": "region-3",
-      "status": "offline",
-      "uptime": 97.18,
-      "temperature": 26.46,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "SOLAR-1",
+      "type": "solar",
+      "regionId": "region-5",
+      "status": "online",
+      "uptime": 98,
+      "temperature": 59.77,
+      "lastPing": "2026-02-13T14:06:55.371Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 1.95,
-        "batteryLevel": 49,
+        "powerOutput": 5.7,
+        "energyUsage": 0.71,
+        "batteryLevel": 84,
         "motionEvents": null,
-        "brightness": 21
-      }
-    },
-    {
-      "id": "device-2",
-      "name": "LIGHT-2",
-      "type": "light",
-      "regionId": "region-4",
-      "status": "offline",
-      "uptime": 90.6,
-      "temperature": 47.88,
-      "lastPing": "2026-02-13T07:12:31.427Z",
-      "metrics": {
-        "powerOutput": null,
-        "energyUsage": 0.38,
-        "batteryLevel": 23,
-        "motionEvents": null,
-        "brightness": 48
-      }
-    },
-    {
-      "id": "device-3",
-      "name": "CCTV-3",
-      "type": "cctv",
-      "regionId": "region-3",
-      "status": "maintenance",
-      "uptime": 94.41,
-      "temperature": 72.69,
-      "lastPing": "2026-02-13T07:12:31.427Z",
-      "metrics": {
-        "powerOutput": null,
-        "energyUsage": 1.58,
-        "batteryLevel": 75,
-        "motionEvents": 9,
         "brightness": null
       }
     },
     {
-      "id": "device-4",
-      "name": "CCTV-4",
+      "id": "device-2",
+      "name": "CCTV-2",
       "type": "cctv",
-      "regionId": "region-1",
-      "status": "offline",
-      "uptime": 99.25,
-      "temperature": 44.54,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "regionId": "region-3",
+      "status": "maintenance",
+      "uptime": 99.53,
+      "temperature": 25.17,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.39,
-        "batteryLevel": 59,
+        "energyUsage": 1.15,
+        "batteryLevel": 94,
         "motionEvents": 43,
+        "brightness": null
+      }
+    },
+    {
+      "id": "device-3",
+      "name": "LIGHT-3",
+      "type": "light",
+      "regionId": "region-5",
+      "status": "maintenance",
+      "uptime": 90.66,
+      "temperature": 66.09,
+      "lastPing": "2026-02-13T14:06:55.372Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 4.47,
+        "batteryLevel": 22,
+        "motionEvents": null,
+        "brightness": 66
+      }
+    },
+    {
+      "id": "device-4",
+      "name": "SOLAR-4",
+      "type": "solar",
+      "regionId": "region-2",
+      "status": "maintenance",
+      "uptime": 97.76,
+      "temperature": 76.64,
+      "lastPing": "2026-02-13T14:06:55.372Z",
+      "metrics": {
+        "powerOutput": 6.73,
+        "energyUsage": 1.3,
+        "batteryLevel": 85,
+        "motionEvents": null,
         "brightness": null
       }
     },
@@ -100,50 +100,50 @@
       "id": "device-5",
       "name": "CCTV-5",
       "type": "cctv",
-      "regionId": "region-1",
-      "status": "offline",
-      "uptime": 89.49,
-      "temperature": 68.02,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "regionId": "region-4",
+      "status": "online",
+      "uptime": 97.63,
+      "temperature": 43.95,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.36,
-        "batteryLevel": 76,
-        "motionEvents": 40,
+        "energyUsage": 2.48,
+        "batteryLevel": 62,
+        "motionEvents": 43,
         "brightness": null
       }
     },
     {
       "id": "device-6",
-      "name": "LIGHT-6",
-      "type": "light",
-      "regionId": "region-3",
-      "status": "maintenance",
-      "uptime": 92.29,
-      "temperature": 38.72,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "CCTV-6",
+      "type": "cctv",
+      "regionId": "region-1",
+      "status": "offline",
+      "uptime": 99.16,
+      "temperature": 43.45,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.21,
-        "batteryLevel": 38,
-        "motionEvents": null,
-        "brightness": 92
+        "energyUsage": 3.66,
+        "batteryLevel": 78,
+        "motionEvents": 19,
+        "brightness": null
       }
     },
     {
       "id": "device-7",
-      "name": "CCTV-7",
-      "type": "cctv",
+      "name": "SOLAR-7",
+      "type": "solar",
       "regionId": "region-2",
-      "status": "online",
-      "uptime": 94.82,
-      "temperature": 43.18,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "status": "maintenance",
+      "uptime": 94.2,
+      "temperature": 69.95,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 2.71,
-        "batteryLevel": 98,
-        "motionEvents": 3,
+        "powerOutput": 1.48,
+        "energyUsage": 2.67,
+        "batteryLevel": 99,
+        "motionEvents": null,
         "brightness": null
       }
     },
@@ -151,118 +151,118 @@
       "id": "device-8",
       "name": "CCTV-8",
       "type": "cctv",
-      "regionId": "region-3",
-      "status": "offline",
-      "uptime": 90.99,
-      "temperature": 79.12,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "regionId": "region-5",
+      "status": "maintenance",
+      "uptime": 93.03,
+      "temperature": 63.32,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.49,
-        "batteryLevel": 48,
-        "motionEvents": 2,
+        "energyUsage": 4.97,
+        "batteryLevel": 33,
+        "motionEvents": 28,
         "brightness": null
       }
     },
     {
       "id": "device-9",
-      "name": "LIGHT-9",
-      "type": "light",
-      "regionId": "region-5",
-      "status": "maintenance",
-      "uptime": 94.83,
-      "temperature": 58.19,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "SOLAR-9",
+      "type": "solar",
+      "regionId": "region-2",
+      "status": "offline",
+      "uptime": 94.76,
+      "temperature": 75.25,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 2.35,
-        "batteryLevel": 10,
+        "powerOutput": 7.08,
+        "energyUsage": 1.53,
+        "batteryLevel": 68,
         "motionEvents": null,
-        "brightness": 56
+        "brightness": null
       }
     },
     {
       "id": "device-10",
-      "name": "LIGHT-10",
-      "type": "light",
-      "regionId": "region-5",
+      "name": "CCTV-10",
+      "type": "cctv",
+      "regionId": "region-2",
       "status": "maintenance",
-      "uptime": 91.09,
-      "temperature": 55.68,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 99.26,
+      "temperature": 60.68,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.65,
-        "batteryLevel": 98,
-        "motionEvents": null,
-        "brightness": 23
+        "energyUsage": 1.36,
+        "batteryLevel": 89,
+        "motionEvents": 41,
+        "brightness": null
       }
     },
     {
       "id": "device-11",
-      "name": "CCTV-11",
-      "type": "cctv",
-      "regionId": "region-1",
-      "status": "offline",
-      "uptime": 95.94,
-      "temperature": 48.61,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "SOLAR-11",
+      "type": "solar",
+      "regionId": "region-2",
+      "status": "online",
+      "uptime": 87.82,
+      "temperature": 42.68,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 3.31,
-        "batteryLevel": 41,
-        "motionEvents": 16,
+        "powerOutput": 2.25,
+        "energyUsage": 1.72,
+        "batteryLevel": 47,
+        "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-12",
-      "name": "LIGHT-12",
-      "type": "light",
-      "regionId": "region-1",
+      "name": "SOLAR-12",
+      "type": "solar",
+      "regionId": "region-3",
       "status": "online",
-      "uptime": 90.45,
-      "temperature": 63.71,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 91.36,
+      "temperature": 63.55,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 1.95,
-        "batteryLevel": 60,
+        "powerOutput": 4.65,
+        "energyUsage": 3.45,
+        "batteryLevel": 91,
         "motionEvents": null,
-        "brightness": 26
+        "brightness": null
       }
     },
     {
       "id": "device-13",
-      "name": "CCTV-13",
-      "type": "cctv",
+      "name": "LIGHT-13",
+      "type": "light",
       "regionId": "region-5",
-      "status": "maintenance",
-      "uptime": 95.19,
-      "temperature": 44.75,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "status": "offline",
+      "uptime": 86.75,
+      "temperature": 41.6,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.17,
-        "batteryLevel": 42,
-        "motionEvents": 13,
-        "brightness": null
+        "energyUsage": 2.02,
+        "batteryLevel": 70,
+        "motionEvents": null,
+        "brightness": 10
       }
     },
     {
       "id": "device-14",
       "name": "CCTV-14",
       "type": "cctv",
-      "regionId": "region-1",
+      "regionId": "region-2",
       "status": "offline",
-      "uptime": 99.22,
-      "temperature": 48.57,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 88.57,
+      "temperature": 63.79,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.58,
-        "batteryLevel": 13,
-        "motionEvents": 50,
+        "energyUsage": 3.63,
+        "batteryLevel": 61,
+        "motionEvents": 33,
         "brightness": null
       }
     },
@@ -270,254 +270,254 @@
       "id": "device-15",
       "name": "LIGHT-15",
       "type": "light",
-      "regionId": "region-2",
-      "status": "maintenance",
-      "uptime": 97.25,
-      "temperature": 48.22,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "regionId": "region-1",
+      "status": "offline",
+      "uptime": 95.78,
+      "temperature": 34.45,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.5,
-        "batteryLevel": 85,
+        "energyUsage": 4.06,
+        "batteryLevel": 71,
         "motionEvents": null,
-        "brightness": 11
+        "brightness": 40
       }
     },
     {
       "id": "device-16",
-      "name": "SOLAR-16",
-      "type": "solar",
-      "regionId": "region-3",
-      "status": "online",
-      "uptime": 87.35,
-      "temperature": 68.46,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "CCTV-16",
+      "type": "cctv",
+      "regionId": "region-5",
+      "status": "offline",
+      "uptime": 91.49,
+      "temperature": 30.9,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 1.98,
-        "energyUsage": 0.32,
-        "batteryLevel": 33,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 3.94,
+        "batteryLevel": 98,
+        "motionEvents": 45,
         "brightness": null
       }
     },
     {
       "id": "device-17",
-      "name": "CCTV-17",
-      "type": "cctv",
+      "name": "SOLAR-17",
+      "type": "solar",
       "regionId": "region-3",
-      "status": "maintenance",
-      "uptime": 89.45,
-      "temperature": 59.74,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "status": "offline",
+      "uptime": 95.76,
+      "temperature": 42.97,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 0.76,
-        "batteryLevel": 66,
-        "motionEvents": 9,
+        "powerOutput": 5.2,
+        "energyUsage": 3.83,
+        "batteryLevel": 63,
+        "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-18",
-      "name": "CCTV-18",
-      "type": "cctv",
+      "name": "LIGHT-18",
+      "type": "light",
       "regionId": "region-2",
-      "status": "offline",
-      "uptime": 86.88,
-      "temperature": 59.22,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "status": "maintenance",
+      "uptime": 94.23,
+      "temperature": 42.5,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.7,
-        "batteryLevel": 24,
-        "motionEvents": 38,
-        "brightness": null
+        "energyUsage": 1.65,
+        "batteryLevel": 73,
+        "motionEvents": null,
+        "brightness": 75
       }
     },
     {
       "id": "device-19",
-      "name": "SOLAR-19",
-      "type": "solar",
+      "name": "CCTV-19",
+      "type": "cctv",
       "regionId": "region-2",
-      "status": "online",
-      "uptime": 95.3,
-      "temperature": 20.1,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "status": "maintenance",
+      "uptime": 87.16,
+      "temperature": 49.26,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 3.88,
-        "energyUsage": 3.77,
-        "batteryLevel": 5,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 4.92,
+        "batteryLevel": 41,
+        "motionEvents": 1,
         "brightness": null
       }
     },
     {
       "id": "device-20",
-      "name": "SOLAR-20",
-      "type": "solar",
-      "regionId": "region-2",
-      "status": "maintenance",
-      "uptime": 94.03,
-      "temperature": 63.91,
-      "lastPing": "2026-02-13T07:12:31.427Z",
-      "metrics": {
-        "powerOutput": 6.57,
-        "energyUsage": 3.16,
-        "batteryLevel": 87,
-        "motionEvents": null,
-        "brightness": null
-      }
-    },
-    {
-      "id": "device-21",
-      "name": "LIGHT-21",
+      "name": "LIGHT-20",
       "type": "light",
       "regionId": "region-3",
       "status": "online",
       "uptime": 97.34,
-      "temperature": 57.62,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "temperature": 36.95,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.13,
-        "batteryLevel": 82,
+        "energyUsage": 1.25,
+        "batteryLevel": 30,
         "motionEvents": null,
-        "brightness": 36
+        "brightness": 94
+      }
+    },
+    {
+      "id": "device-21",
+      "name": "CCTV-21",
+      "type": "cctv",
+      "regionId": "region-5",
+      "status": "offline",
+      "uptime": 86.6,
+      "temperature": 28.89,
+      "lastPing": "2026-02-13T14:06:55.372Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 3.79,
+        "batteryLevel": 95,
+        "motionEvents": 41,
+        "brightness": null
       }
     },
     {
       "id": "device-22",
-      "name": "CCTV-22",
-      "type": "cctv",
+      "name": "SOLAR-22",
+      "type": "solar",
       "regionId": "region-3",
-      "status": "online",
-      "uptime": 88.39,
-      "temperature": 71.4,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "status": "maintenance",
+      "uptime": 86.41,
+      "temperature": 51.01,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 1.51,
-        "batteryLevel": 99,
-        "motionEvents": 46,
+        "powerOutput": 8.12,
+        "energyUsage": 3.31,
+        "batteryLevel": 62,
+        "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-23",
-      "name": "CCTV-23",
-      "type": "cctv",
-      "regionId": "region-1",
+      "name": "SOLAR-23",
+      "type": "solar",
+      "regionId": "region-4",
       "status": "online",
-      "uptime": 99.85,
-      "temperature": 79.87,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 96.83,
+      "temperature": 71.53,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 2.33,
-        "batteryLevel": 36,
-        "motionEvents": 47,
+        "powerOutput": 1.15,
+        "energyUsage": 2.51,
+        "batteryLevel": 68,
+        "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-24",
-      "name": "LIGHT-24",
-      "type": "light",
-      "regionId": "region-4",
-      "status": "maintenance",
-      "uptime": 98.22,
-      "temperature": 53.52,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "CCTV-24",
+      "type": "cctv",
+      "regionId": "region-2",
+      "status": "online",
+      "uptime": 94.27,
+      "temperature": 69.84,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.2,
-        "batteryLevel": 32,
-        "motionEvents": null,
-        "brightness": 4
+        "energyUsage": 1.08,
+        "batteryLevel": 97,
+        "motionEvents": 46,
+        "brightness": null
       }
     },
     {
       "id": "device-25",
       "name": "SOLAR-25",
       "type": "solar",
-      "regionId": "region-1",
-      "status": "online",
-      "uptime": 91.58,
-      "temperature": 60.27,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "regionId": "region-5",
+      "status": "offline",
+      "uptime": 85.3,
+      "temperature": 29.37,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 9.6,
-        "energyUsage": 0.66,
-        "batteryLevel": 47,
+        "powerOutput": 6.24,
+        "energyUsage": 2.72,
+        "batteryLevel": 25,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-26",
-      "name": "CCTV-26",
-      "type": "cctv",
-      "regionId": "region-4",
+      "name": "SOLAR-26",
+      "type": "solar",
+      "regionId": "region-3",
       "status": "online",
-      "uptime": 94.83,
-      "temperature": 58.11,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 99.17,
+      "temperature": 72.27,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 4.56,
-        "batteryLevel": 62,
-        "motionEvents": 14,
+        "powerOutput": 1.8,
+        "energyUsage": 0.72,
+        "batteryLevel": 30,
+        "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-27",
-      "name": "CCTV-27",
-      "type": "cctv",
-      "regionId": "region-1",
-      "status": "online",
-      "uptime": 92.18,
-      "temperature": 79.21,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "LIGHT-27",
+      "type": "light",
+      "regionId": "region-3",
+      "status": "offline",
+      "uptime": 92.59,
+      "temperature": 48.2,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.2,
-        "batteryLevel": 52,
-        "motionEvents": 31,
-        "brightness": null
+        "energyUsage": 2.35,
+        "batteryLevel": 78,
+        "motionEvents": null,
+        "brightness": 76
       }
     },
     {
       "id": "device-28",
-      "name": "CCTV-28",
-      "type": "cctv",
-      "regionId": "region-1",
-      "status": "online",
-      "uptime": 92.27,
-      "temperature": 35.54,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "LIGHT-28",
+      "type": "light",
+      "regionId": "region-5",
+      "status": "maintenance",
+      "uptime": 98.97,
+      "temperature": 63.44,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.39,
-        "batteryLevel": 96,
-        "motionEvents": 18,
-        "brightness": null
+        "energyUsage": 2.2,
+        "batteryLevel": 33,
+        "motionEvents": null,
+        "brightness": 29
       }
     },
     {
       "id": "device-29",
-      "name": "SOLAR-29",
-      "type": "solar",
-      "regionId": "region-2",
+      "name": "CCTV-29",
+      "type": "cctv",
+      "regionId": "region-4",
       "status": "maintenance",
-      "uptime": 92.99,
-      "temperature": 32.06,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 91.58,
+      "temperature": 25.13,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 6.98,
-        "energyUsage": 0.91,
-        "batteryLevel": 67,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 1.67,
+        "batteryLevel": 100,
+        "motionEvents": 34,
         "brightness": null
       }
     },
@@ -525,67 +525,67 @@
       "id": "device-30",
       "name": "LIGHT-30",
       "type": "light",
-      "regionId": "region-2",
-      "status": "offline",
-      "uptime": 91.91,
-      "temperature": 37.92,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "regionId": "region-3",
+      "status": "online",
+      "uptime": 86.42,
+      "temperature": 37.04,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.93,
-        "batteryLevel": 36,
+        "energyUsage": 1.01,
+        "batteryLevel": 56,
         "motionEvents": null,
-        "brightness": 45
+        "brightness": 72
       }
     },
     {
       "id": "device-31",
-      "name": "SOLAR-31",
-      "type": "solar",
-      "regionId": "region-3",
+      "name": "CCTV-31",
+      "type": "cctv",
+      "regionId": "region-1",
       "status": "online",
-      "uptime": 93.96,
-      "temperature": 65.11,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 93.7,
+      "temperature": 51.76,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 9.62,
-        "energyUsage": 4.42,
-        "batteryLevel": 73,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 1.86,
+        "batteryLevel": 35,
+        "motionEvents": 23,
         "brightness": null
       }
     },
     {
       "id": "device-32",
-      "name": "SOLAR-32",
-      "type": "solar",
-      "regionId": "region-3",
-      "status": "offline",
-      "uptime": 92.73,
-      "temperature": 28.95,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "LIGHT-32",
+      "type": "light",
+      "regionId": "region-4",
+      "status": "online",
+      "uptime": 99,
+      "temperature": 55.08,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 4.86,
-        "energyUsage": 1.88,
-        "batteryLevel": 45,
+        "powerOutput": null,
+        "energyUsage": 1.03,
+        "batteryLevel": 62,
         "motionEvents": null,
-        "brightness": null
+        "brightness": 65
       }
     },
     {
       "id": "device-33",
-      "name": "SOLAR-33",
-      "type": "solar",
-      "regionId": "region-3",
-      "status": "maintenance",
-      "uptime": 87.96,
-      "temperature": 77.28,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "CCTV-33",
+      "type": "cctv",
+      "regionId": "region-5",
+      "status": "online",
+      "uptime": 90.39,
+      "temperature": 68.66,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 8.41,
-        "energyUsage": 4.81,
-        "batteryLevel": 91,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 3.12,
+        "batteryLevel": 93,
+        "motionEvents": 43,
         "brightness": null
       }
     },
@@ -593,34 +593,34 @@
       "id": "device-34",
       "name": "LIGHT-34",
       "type": "light",
-      "regionId": "region-5",
+      "regionId": "region-2",
       "status": "online",
-      "uptime": 96.45,
-      "temperature": 58.6,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 86.43,
+      "temperature": 50.76,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.94,
-        "batteryLevel": 26,
+        "energyUsage": 3.08,
+        "batteryLevel": 96,
         "motionEvents": null,
-        "brightness": 83
+        "brightness": 86
       }
     },
     {
       "id": "device-35",
-      "name": "SOLAR-35",
-      "type": "solar",
-      "regionId": "region-2",
-      "status": "offline",
-      "uptime": 85.19,
-      "temperature": 37.32,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "LIGHT-35",
+      "type": "light",
+      "regionId": "region-1",
+      "status": "maintenance",
+      "uptime": 97.96,
+      "temperature": 71.33,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 8.04,
-        "energyUsage": 2.71,
-        "batteryLevel": 41,
+        "powerOutput": null,
+        "energyUsage": 3.06,
+        "batteryLevel": 50,
         "motionEvents": null,
-        "brightness": null
+        "brightness": 54
       }
     },
     {
@@ -628,101 +628,101 @@
       "name": "SOLAR-36",
       "type": "solar",
       "regionId": "region-4",
-      "status": "maintenance",
-      "uptime": 92.14,
-      "temperature": 39.93,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "status": "offline",
+      "uptime": 98.08,
+      "temperature": 39.44,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 1.39,
-        "energyUsage": 4.03,
-        "batteryLevel": 46,
+        "powerOutput": 3.63,
+        "energyUsage": 3.05,
+        "batteryLevel": 63,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-37",
-      "name": "CCTV-37",
-      "type": "cctv",
-      "regionId": "region-4",
+      "name": "LIGHT-37",
+      "type": "light",
+      "regionId": "region-1",
       "status": "online",
-      "uptime": 93.23,
-      "temperature": 46.12,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 89.38,
+      "temperature": 44.05,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.56,
-        "batteryLevel": 94,
-        "motionEvents": 38,
-        "brightness": null
+        "energyUsage": 2.02,
+        "batteryLevel": 91,
+        "motionEvents": null,
+        "brightness": 5
       }
     },
     {
       "id": "device-38",
       "name": "LIGHT-38",
       "type": "light",
-      "regionId": "region-3",
+      "regionId": "region-2",
       "status": "offline",
-      "uptime": 99.31,
-      "temperature": 71.27,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 97.28,
+      "temperature": 74.31,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.77,
-        "batteryLevel": 33,
+        "energyUsage": 3.47,
+        "batteryLevel": 26,
         "motionEvents": null,
-        "brightness": 11
+        "brightness": 13
       }
     },
     {
       "id": "device-39",
-      "name": "SOLAR-39",
+      "name": "LIGHT-39",
+      "type": "light",
+      "regionId": "region-4",
+      "status": "online",
+      "uptime": 86.86,
+      "temperature": 21.98,
+      "lastPing": "2026-02-13T14:06:55.372Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 1.07,
+        "batteryLevel": 72,
+        "motionEvents": null,
+        "brightness": 39
+      }
+    },
+    {
+      "id": "device-40",
+      "name": "SOLAR-40",
       "type": "solar",
       "regionId": "region-4",
-      "status": "offline",
-      "uptime": 96.7,
-      "temperature": 78.54,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "status": "maintenance",
+      "uptime": 89.38,
+      "temperature": 70.75,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 6.89,
-        "energyUsage": 3.31,
-        "batteryLevel": 0,
+        "powerOutput": 1.97,
+        "energyUsage": 4.11,
+        "batteryLevel": 39,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
-      "id": "device-40",
-      "name": "LIGHT-40",
-      "type": "light",
-      "regionId": "region-1",
-      "status": "offline",
-      "uptime": 99.16,
-      "temperature": 34.01,
-      "lastPing": "2026-02-13T07:12:31.427Z",
-      "metrics": {
-        "powerOutput": null,
-        "energyUsage": 2.77,
-        "batteryLevel": 3,
-        "motionEvents": null,
-        "brightness": 57
-      }
-    },
-    {
       "id": "device-41",
-      "name": "LIGHT-41",
-      "type": "light",
-      "regionId": "region-3",
+      "name": "SOLAR-41",
+      "type": "solar",
+      "regionId": "region-5",
       "status": "online",
-      "uptime": 95.53,
-      "temperature": 38.34,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 88.89,
+      "temperature": 66.69,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 3.13,
-        "batteryLevel": 40,
+        "powerOutput": 9.7,
+        "energyUsage": 4.98,
+        "batteryLevel": 95,
         "motionEvents": null,
-        "brightness": 17
+        "brightness": null
       }
     },
     {
@@ -731,66 +731,66 @@
       "type": "solar",
       "regionId": "region-4",
       "status": "offline",
-      "uptime": 86.33,
-      "temperature": 27,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 90.87,
+      "temperature": 64.32,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 6.55,
-        "energyUsage": 3.95,
-        "batteryLevel": 96,
+        "powerOutput": 1.31,
+        "energyUsage": 1.17,
+        "batteryLevel": 55,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-43",
-      "name": "SOLAR-43",
-      "type": "solar",
-      "regionId": "region-4",
-      "status": "maintenance",
-      "uptime": 86.37,
-      "temperature": 79.28,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "LIGHT-43",
+      "type": "light",
+      "regionId": "region-1",
+      "status": "offline",
+      "uptime": 91.37,
+      "temperature": 60.44,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 3.18,
-        "energyUsage": 4.87,
-        "batteryLevel": 33,
+        "powerOutput": null,
+        "energyUsage": 2.95,
+        "batteryLevel": 56,
         "motionEvents": null,
-        "brightness": null
+        "brightness": 19
       }
     },
     {
       "id": "device-44",
-      "name": "CCTV-44",
-      "type": "cctv",
+      "name": "LIGHT-44",
+      "type": "light",
       "regionId": "region-5",
       "status": "offline",
-      "uptime": 90.43,
-      "temperature": 32.28,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 87.97,
+      "temperature": 33.87,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.04,
-        "batteryLevel": 25,
-        "motionEvents": 26,
-        "brightness": null
+        "energyUsage": 0.62,
+        "batteryLevel": 94,
+        "motionEvents": null,
+        "brightness": 74
       }
     },
     {
       "id": "device-45",
-      "name": "LIGHT-45",
-      "type": "light",
-      "regionId": "region-5",
-      "status": "maintenance",
-      "uptime": 91.9,
-      "temperature": 41.56,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "CCTV-45",
+      "type": "cctv",
+      "regionId": "region-4",
+      "status": "offline",
+      "uptime": 87.3,
+      "temperature": 32.68,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.01,
-        "batteryLevel": 87,
-        "motionEvents": null,
-        "brightness": 68
+        "energyUsage": 1.61,
+        "batteryLevel": 95,
+        "motionEvents": 3,
+        "brightness": null
       }
     },
     {
@@ -798,118 +798,118 @@
       "name": "LIGHT-46",
       "type": "light",
       "regionId": "region-1",
-      "status": "offline",
-      "uptime": 99.65,
-      "temperature": 54.58,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "status": "online",
+      "uptime": 91.29,
+      "temperature": 37.43,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.11,
-        "batteryLevel": 49,
+        "energyUsage": 3.45,
+        "batteryLevel": 69,
         "motionEvents": null,
-        "brightness": 0
+        "brightness": 8
       }
     },
     {
       "id": "device-47",
-      "name": "CCTV-47",
-      "type": "cctv",
-      "regionId": "region-2",
+      "name": "LIGHT-47",
+      "type": "light",
+      "regionId": "region-3",
       "status": "offline",
-      "uptime": 89.8,
-      "temperature": 74.6,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 88.58,
+      "temperature": 27.54,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.04,
-        "batteryLevel": 81,
-        "motionEvents": 4,
-        "brightness": null
+        "energyUsage": 1.45,
+        "batteryLevel": 85,
+        "motionEvents": null,
+        "brightness": 76
       }
     },
     {
       "id": "device-48",
-      "name": "SOLAR-48",
-      "type": "solar",
-      "regionId": "region-3",
-      "status": "maintenance",
-      "uptime": 92.78,
-      "temperature": 30.24,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "CCTV-48",
+      "type": "cctv",
+      "regionId": "region-1",
+      "status": "online",
+      "uptime": 90.82,
+      "temperature": 47.18,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 4.32,
-        "energyUsage": 4.7,
-        "batteryLevel": 61,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 3.19,
+        "batteryLevel": 20,
+        "motionEvents": 47,
         "brightness": null
       }
     },
     {
       "id": "device-49",
-      "name": "LIGHT-49",
-      "type": "light",
-      "regionId": "region-4",
+      "name": "SOLAR-49",
+      "type": "solar",
+      "regionId": "region-5",
       "status": "offline",
-      "uptime": 95.69,
-      "temperature": 30.02,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 89.11,
+      "temperature": 55.45,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 4.15,
-        "batteryLevel": 66,
+        "powerOutput": 8.4,
+        "energyUsage": 2.77,
+        "batteryLevel": 39,
         "motionEvents": null,
-        "brightness": 48
+        "brightness": null
       }
     },
     {
       "id": "device-50",
-      "name": "LIGHT-50",
-      "type": "light",
-      "regionId": "region-1",
+      "name": "SOLAR-50",
+      "type": "solar",
+      "regionId": "region-3",
       "status": "maintenance",
-      "uptime": 95.33,
-      "temperature": 56.56,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 97.15,
+      "temperature": 57.18,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 3.92,
-        "batteryLevel": 13,
+        "powerOutput": 5.49,
+        "energyUsage": 4.57,
+        "batteryLevel": 95,
         "motionEvents": null,
-        "brightness": 7
+        "brightness": null
       }
     },
     {
       "id": "device-51",
-      "name": "SOLAR-51",
-      "type": "solar",
-      "regionId": "region-2",
+      "name": "LIGHT-51",
+      "type": "light",
+      "regionId": "region-3",
       "status": "maintenance",
-      "uptime": 85.32,
-      "temperature": 68.2,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 93.35,
+      "temperature": 32.35,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 9.53,
-        "energyUsage": 1.38,
-        "batteryLevel": 40,
+        "powerOutput": null,
+        "energyUsage": 1.67,
+        "batteryLevel": 43,
         "motionEvents": null,
-        "brightness": null
+        "brightness": 16
       }
     },
     {
       "id": "device-52",
-      "name": "SOLAR-52",
-      "type": "solar",
-      "regionId": "region-3",
-      "status": "online",
-      "uptime": 96.76,
-      "temperature": 61.67,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "LIGHT-52",
+      "type": "light",
+      "regionId": "region-5",
+      "status": "offline",
+      "uptime": 91.47,
+      "temperature": 41.11,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 3.48,
-        "energyUsage": 0.45,
-        "batteryLevel": 22,
+        "powerOutput": null,
+        "energyUsage": 4.84,
+        "batteryLevel": 42,
         "motionEvents": null,
-        "brightness": null
+        "brightness": 23
       }
     },
     {
@@ -917,14 +917,14 @@
       "name": "SOLAR-53",
       "type": "solar",
       "regionId": "region-5",
-      "status": "offline",
-      "uptime": 97.96,
-      "temperature": 24.12,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "status": "online",
+      "uptime": 98.36,
+      "temperature": 40.62,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 1.51,
-        "energyUsage": 1.75,
-        "batteryLevel": 98,
+        "powerOutput": 2.67,
+        "energyUsage": 3.03,
+        "batteryLevel": 55,
         "motionEvents": null,
         "brightness": null
       }
@@ -933,15 +933,15 @@
       "id": "device-54",
       "name": "SOLAR-54",
       "type": "solar",
-      "regionId": "region-2",
-      "status": "online",
-      "uptime": 89.72,
-      "temperature": 35.24,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "regionId": "region-1",
+      "status": "offline",
+      "uptime": 93.36,
+      "temperature": 36.52,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 1.11,
-        "energyUsage": 1.97,
-        "batteryLevel": 12,
+        "powerOutput": 6.2,
+        "energyUsage": 2.03,
+        "batteryLevel": 21,
         "motionEvents": null,
         "brightness": null
       }
@@ -950,49 +950,49 @@
       "id": "device-55",
       "name": "LIGHT-55",
       "type": "light",
-      "regionId": "region-2",
+      "regionId": "region-3",
       "status": "online",
-      "uptime": 90,
-      "temperature": 78.98,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 91.94,
+      "temperature": 74.37,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.07,
-        "batteryLevel": 68,
+        "energyUsage": 1.42,
+        "batteryLevel": 26,
         "motionEvents": null,
-        "brightness": 27
+        "brightness": 18
       }
     },
     {
       "id": "device-56",
       "name": "LIGHT-56",
       "type": "light",
-      "regionId": "region-3",
-      "status": "online",
-      "uptime": 92.48,
-      "temperature": 25.66,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "regionId": "region-4",
+      "status": "maintenance",
+      "uptime": 94.77,
+      "temperature": 57.2,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.41,
-        "batteryLevel": 95,
+        "energyUsage": 2.32,
+        "batteryLevel": 92,
         "motionEvents": null,
-        "brightness": 1
+        "brightness": 45
       }
     },
     {
       "id": "device-57",
       "name": "SOLAR-57",
       "type": "solar",
-      "regionId": "region-3",
-      "status": "online",
-      "uptime": 86.34,
-      "temperature": 77.3,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "regionId": "region-4",
+      "status": "offline",
+      "uptime": 99.45,
+      "temperature": 28.33,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 4.95,
-        "energyUsage": 1.65,
-        "batteryLevel": 81,
+        "powerOutput": 9.54,
+        "energyUsage": 3.2,
+        "batteryLevel": 79,
         "motionEvents": null,
         "brightness": null
       }
@@ -1001,67 +1001,67 @@
       "id": "device-58",
       "name": "SOLAR-58",
       "type": "solar",
-      "regionId": "region-2",
+      "regionId": "region-3",
       "status": "offline",
-      "uptime": 88.82,
-      "temperature": 60.65,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 88.61,
+      "temperature": 72.32,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 7.08,
-        "energyUsage": 4.74,
-        "batteryLevel": 14,
+        "powerOutput": 4.29,
+        "energyUsage": 3.61,
+        "batteryLevel": 48,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-59",
-      "name": "LIGHT-59",
-      "type": "light",
-      "regionId": "region-1",
+      "name": "CCTV-59",
+      "type": "cctv",
+      "regionId": "region-3",
       "status": "maintenance",
-      "uptime": 98.96,
-      "temperature": 51.71,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "uptime": 91.84,
+      "temperature": 62.19,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.1,
-        "batteryLevel": 8,
-        "motionEvents": null,
-        "brightness": 15
+        "energyUsage": 0.96,
+        "batteryLevel": 48,
+        "motionEvents": 31,
+        "brightness": null
       }
     },
     {
       "id": "device-60",
-      "name": "LIGHT-60",
-      "type": "light",
-      "regionId": "region-5",
-      "status": "maintenance",
-      "uptime": 98.44,
-      "temperature": 26.02,
-      "lastPing": "2026-02-13T07:12:31.427Z",
+      "name": "SOLAR-60",
+      "type": "solar",
+      "regionId": "region-1",
+      "status": "online",
+      "uptime": 98.6,
+      "temperature": 46.54,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 4.84,
-        "batteryLevel": 91,
+        "powerOutput": 5.27,
+        "energyUsage": 1.39,
+        "batteryLevel": 78,
         "motionEvents": null,
-        "brightness": 63
+        "brightness": null
       }
     },
     {
       "id": "device-61",
-      "name": "CCTV-61",
-      "type": "cctv",
+      "name": "SOLAR-61",
+      "type": "solar",
       "regionId": "region-4",
       "status": "maintenance",
-      "uptime": 90.11,
-      "temperature": 78.45,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 94.25,
+      "temperature": 70.3,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 4.37,
-        "batteryLevel": 80,
-        "motionEvents": 11,
+        "powerOutput": 2.16,
+        "energyUsage": 0.95,
+        "batteryLevel": 54,
+        "motionEvents": null,
         "brightness": null
       }
     },
@@ -1069,16 +1069,16 @@
       "id": "device-62",
       "name": "CCTV-62",
       "type": "cctv",
-      "regionId": "region-5",
+      "regionId": "region-1",
       "status": "maintenance",
-      "uptime": 87.89,
-      "temperature": 64.62,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 94.57,
+      "temperature": 22.35,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.13,
-        "batteryLevel": 85,
-        "motionEvents": 8,
+        "energyUsage": 3.96,
+        "batteryLevel": 81,
+        "motionEvents": 14,
         "brightness": null
       }
     },
@@ -1086,119 +1086,119 @@
       "id": "device-63",
       "name": "CCTV-63",
       "type": "cctv",
-      "regionId": "region-1",
-      "status": "maintenance",
-      "uptime": 98.75,
-      "temperature": 78.7,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-2",
+      "status": "offline",
+      "uptime": 94.25,
+      "temperature": 76.45,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.57,
-        "batteryLevel": 32,
-        "motionEvents": 14,
+        "energyUsage": 4.34,
+        "batteryLevel": 95,
+        "motionEvents": 0,
         "brightness": null
       }
     },
     {
       "id": "device-64",
-      "name": "LIGHT-64",
-      "type": "light",
-      "regionId": "region-4",
-      "status": "online",
-      "uptime": 95.6,
-      "temperature": 30.65,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-64",
+      "type": "solar",
+      "regionId": "region-3",
+      "status": "maintenance",
+      "uptime": 88.2,
+      "temperature": 65.66,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 4.96,
-        "batteryLevel": 68,
+        "powerOutput": 4.15,
+        "energyUsage": 2.87,
+        "batteryLevel": 94,
         "motionEvents": null,
-        "brightness": 0
+        "brightness": null
       }
     },
     {
       "id": "device-65",
-      "name": "SOLAR-65",
-      "type": "solar",
-      "regionId": "region-5",
+      "name": "CCTV-65",
+      "type": "cctv",
+      "regionId": "region-1",
       "status": "offline",
-      "uptime": 90.32,
-      "temperature": 45.04,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 88.92,
+      "temperature": 60.7,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 4.56,
-        "energyUsage": 4.31,
-        "batteryLevel": 22,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 2.03,
+        "batteryLevel": 23,
+        "motionEvents": 32,
         "brightness": null
       }
     },
     {
       "id": "device-66",
-      "name": "LIGHT-66",
-      "type": "light",
-      "regionId": "region-3",
+      "name": "CCTV-66",
+      "type": "cctv",
+      "regionId": "region-2",
       "status": "offline",
-      "uptime": 85.85,
-      "temperature": 54.28,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 95.83,
+      "temperature": 79.77,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.96,
-        "batteryLevel": 63,
-        "motionEvents": null,
-        "brightness": 47
+        "energyUsage": 1.85,
+        "batteryLevel": 88,
+        "motionEvents": 19,
+        "brightness": null
       }
     },
     {
       "id": "device-67",
-      "name": "LIGHT-67",
-      "type": "light",
+      "name": "SOLAR-67",
+      "type": "solar",
       "regionId": "region-2",
       "status": "maintenance",
-      "uptime": 86.87,
-      "temperature": 77.22,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 88.59,
+      "temperature": 57.52,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 3.31,
-        "batteryLevel": 33,
-        "motionEvents": null,
-        "brightness": 53
-      }
-    },
-    {
-      "id": "device-68",
-      "name": "SOLAR-68",
-      "type": "solar",
-      "regionId": "region-4",
-      "status": "maintenance",
-      "uptime": 92.2,
-      "temperature": 31.69,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": 6.13,
-        "energyUsage": 3.69,
-        "batteryLevel": 97,
+        "powerOutput": 1.06,
+        "energyUsage": 3.57,
+        "batteryLevel": 25,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
-      "id": "device-69",
-      "name": "LIGHT-69",
+      "id": "device-68",
+      "name": "LIGHT-68",
       "type": "light",
-      "regionId": "region-2",
-      "status": "maintenance",
-      "uptime": 91.27,
-      "temperature": 53.07,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-1",
+      "status": "offline",
+      "uptime": 97.4,
+      "temperature": 42.97,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.04,
-        "batteryLevel": 88,
+        "energyUsage": 1.82,
+        "batteryLevel": 74,
         "motionEvents": null,
-        "brightness": 17
+        "brightness": 63
+      }
+    },
+    {
+      "id": "device-69",
+      "name": "CCTV-69",
+      "type": "cctv",
+      "regionId": "region-4",
+      "status": "online",
+      "uptime": 90.16,
+      "temperature": 72.91,
+      "lastPing": "2026-02-13T14:06:55.372Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 1.05,
+        "batteryLevel": 75,
+        "motionEvents": 29,
+        "brightness": null
       }
     },
     {
@@ -1207,14 +1207,14 @@
       "type": "cctv",
       "regionId": "region-2",
       "status": "offline",
-      "uptime": 87.98,
-      "temperature": 25.16,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 99.21,
+      "temperature": 65.14,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.68,
-        "batteryLevel": 89,
-        "motionEvents": 50,
+        "energyUsage": 1.54,
+        "batteryLevel": 31,
+        "motionEvents": 38,
         "brightness": null
       }
     },
@@ -1222,67 +1222,67 @@
       "id": "device-71",
       "name": "LIGHT-71",
       "type": "light",
-      "regionId": "region-5",
+      "regionId": "region-1",
       "status": "online",
-      "uptime": 87.3,
-      "temperature": 59.71,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 89.71,
+      "temperature": 26.77,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.88,
-        "batteryLevel": 75,
+        "energyUsage": 1.96,
+        "batteryLevel": 38,
         "motionEvents": null,
-        "brightness": 6
+        "brightness": 11
       }
     },
     {
       "id": "device-72",
-      "name": "LIGHT-72",
-      "type": "light",
-      "regionId": "region-1",
-      "status": "maintenance",
-      "uptime": 92.01,
-      "temperature": 60.96,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-72",
+      "type": "solar",
+      "regionId": "region-5",
+      "status": "offline",
+      "uptime": 85.01,
+      "temperature": 69.87,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 0.62,
-        "batteryLevel": 71,
+        "powerOutput": 2.92,
+        "energyUsage": 4.98,
+        "batteryLevel": 54,
         "motionEvents": null,
-        "brightness": 71
+        "brightness": null
       }
     },
     {
       "id": "device-73",
       "name": "CCTV-73",
       "type": "cctv",
-      "regionId": "region-3",
+      "regionId": "region-5",
       "status": "maintenance",
-      "uptime": 92.81,
-      "temperature": 65.55,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 87.97,
+      "temperature": 43.7,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.18,
-        "batteryLevel": 67,
-        "motionEvents": 15,
+        "energyUsage": 1.13,
+        "batteryLevel": 76,
+        "motionEvents": 42,
         "brightness": null
       }
     },
     {
       "id": "device-74",
-      "name": "SOLAR-74",
-      "type": "solar",
-      "regionId": "region-1",
-      "status": "maintenance",
-      "uptime": 87.35,
-      "temperature": 28.89,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-74",
+      "type": "cctv",
+      "regionId": "region-2",
+      "status": "offline",
+      "uptime": 87.49,
+      "temperature": 70.75,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 3.91,
-        "energyUsage": 0.52,
-        "batteryLevel": 2,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 4.04,
+        "batteryLevel": 76,
+        "motionEvents": 48,
         "brightness": null
       }
     },
@@ -1290,186 +1290,186 @@
       "id": "device-75",
       "name": "LIGHT-75",
       "type": "light",
-      "regionId": "region-3",
-      "status": "maintenance",
-      "uptime": 89.07,
-      "temperature": 56.5,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-5",
+      "status": "offline",
+      "uptime": 89.84,
+      "temperature": 40,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.03,
-        "batteryLevel": 96,
+        "energyUsage": 1.37,
+        "batteryLevel": 34,
         "motionEvents": null,
-        "brightness": 14
+        "brightness": 22
       }
     },
     {
       "id": "device-76",
-      "name": "SOLAR-76",
-      "type": "solar",
-      "regionId": "region-2",
+      "name": "LIGHT-76",
+      "type": "light",
+      "regionId": "region-1",
       "status": "offline",
-      "uptime": 98.65,
-      "temperature": 72.15,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 95.14,
+      "temperature": 57.8,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 4.54,
-        "energyUsage": 4.15,
-        "batteryLevel": 67,
+        "powerOutput": null,
+        "energyUsage": 1.83,
+        "batteryLevel": 79,
         "motionEvents": null,
-        "brightness": null
+        "brightness": 43
       }
     },
     {
       "id": "device-77",
       "name": "SOLAR-77",
       "type": "solar",
-      "regionId": "region-1",
-      "status": "online",
-      "uptime": 90.14,
-      "temperature": 31.96,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-2",
+      "status": "offline",
+      "uptime": 88.68,
+      "temperature": 39.09,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": 7.66,
-        "energyUsage": 4.93,
-        "batteryLevel": 29,
+        "powerOutput": 1.75,
+        "energyUsage": 4.77,
+        "batteryLevel": 33,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-78",
-      "name": "LIGHT-78",
-      "type": "light",
-      "regionId": "region-3",
-      "status": "maintenance",
-      "uptime": 97.64,
-      "temperature": 49.5,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": null,
-        "energyUsage": 4.26,
-        "batteryLevel": 82,
-        "motionEvents": null,
-        "brightness": 29
-      }
-    },
-    {
-      "id": "device-79",
-      "name": "CCTV-79",
+      "name": "CCTV-78",
       "type": "cctv",
-      "regionId": "region-2",
-      "status": "maintenance",
-      "uptime": 98.23,
-      "temperature": 61.46,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-5",
+      "status": "online",
+      "uptime": 95.46,
+      "temperature": 23.45,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.28,
-        "batteryLevel": 61,
-        "motionEvents": 47,
+        "energyUsage": 3.81,
+        "batteryLevel": 70,
+        "motionEvents": 9,
         "brightness": null
       }
     },
     {
-      "id": "device-80",
-      "name": "LIGHT-80",
+      "id": "device-79",
+      "name": "LIGHT-79",
       "type": "light",
-      "regionId": "region-4",
-      "status": "offline",
-      "uptime": 95.54,
-      "temperature": 21.07,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-2",
+      "status": "online",
+      "uptime": 97.28,
+      "temperature": 40.94,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.16,
-        "batteryLevel": 1,
+        "energyUsage": 2.36,
+        "batteryLevel": 72,
         "motionEvents": null,
-        "brightness": 1
+        "brightness": 28
+      }
+    },
+    {
+      "id": "device-80",
+      "name": "CCTV-80",
+      "type": "cctv",
+      "regionId": "region-5",
+      "status": "offline",
+      "uptime": 92.56,
+      "temperature": 60.6,
+      "lastPing": "2026-02-13T14:06:55.372Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 3.02,
+        "batteryLevel": 61,
+        "motionEvents": 35,
+        "brightness": null
       }
     },
     {
       "id": "device-81",
-      "name": "LIGHT-81",
-      "type": "light",
+      "name": "SOLAR-81",
+      "type": "solar",
       "regionId": "region-2",
       "status": "maintenance",
-      "uptime": 96.41,
-      "temperature": 48.44,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 96.63,
+      "temperature": 21.94,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 3.7,
-        "batteryLevel": 78,
+        "powerOutput": 5.9,
+        "energyUsage": 4.4,
+        "batteryLevel": 26,
         "motionEvents": null,
-        "brightness": 42
+        "brightness": null
       }
     },
     {
       "id": "device-82",
       "name": "LIGHT-82",
       "type": "light",
-      "regionId": "region-3",
-      "status": "online",
-      "uptime": 90.98,
-      "temperature": 55.22,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-2",
+      "status": "offline",
+      "uptime": 85.33,
+      "temperature": 54.1,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.41,
-        "batteryLevel": 42,
+        "energyUsage": 4.75,
+        "batteryLevel": 41,
         "motionEvents": null,
-        "brightness": 46
+        "brightness": 56
       }
     },
     {
       "id": "device-83",
-      "name": "LIGHT-83",
-      "type": "light",
+      "name": "SOLAR-83",
+      "type": "solar",
       "regionId": "region-2",
       "status": "online",
-      "uptime": 97.29,
-      "temperature": 74.15,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 92.17,
+      "temperature": 76.92,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 2.97,
-        "batteryLevel": 26,
-        "motionEvents": null,
-        "brightness": 46
-      }
-    },
-    {
-      "id": "device-84",
-      "name": "SOLAR-84",
-      "type": "solar",
-      "regionId": "region-5",
-      "status": "online",
-      "uptime": 99.85,
-      "temperature": 25.23,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": 2.12,
-        "energyUsage": 4.34,
-        "batteryLevel": 90,
+        "powerOutput": 6.83,
+        "energyUsage": 3.88,
+        "batteryLevel": 92,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
-      "id": "device-85",
-      "name": "CCTV-85",
-      "type": "cctv",
-      "regionId": "region-3",
-      "status": "maintenance",
-      "uptime": 94.53,
-      "temperature": 69.72,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "id": "device-84",
+      "name": "LIGHT-84",
+      "type": "light",
+      "regionId": "region-5",
+      "status": "offline",
+      "uptime": 93.77,
+      "temperature": 69.24,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.9,
-        "batteryLevel": 36,
-        "motionEvents": 21,
+        "energyUsage": 3.07,
+        "batteryLevel": 63,
+        "motionEvents": null,
+        "brightness": 93
+      }
+    },
+    {
+      "id": "device-85",
+      "name": "SOLAR-85",
+      "type": "solar",
+      "regionId": "region-1",
+      "status": "maintenance",
+      "uptime": 96.86,
+      "temperature": 42.93,
+      "lastPing": "2026-02-13T14:06:55.372Z",
+      "metrics": {
+        "powerOutput": 5.29,
+        "energyUsage": 3.37,
+        "batteryLevel": 59,
+        "motionEvents": null,
         "brightness": null
       }
     },
@@ -1478,32 +1478,32 @@
       "name": "CCTV-86",
       "type": "cctv",
       "regionId": "region-2",
-      "status": "offline",
-      "uptime": 92.06,
-      "temperature": 65.64,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "status": "online",
+      "uptime": 96.76,
+      "temperature": 40.81,
+      "lastPing": "2026-02-13T14:06:55.372Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.17,
-        "batteryLevel": 63,
-        "motionEvents": 33,
+        "energyUsage": 2.26,
+        "batteryLevel": 74,
+        "motionEvents": 35,
         "brightness": null
       }
     },
     {
       "id": "device-87",
-      "name": "SOLAR-87",
-      "type": "solar",
-      "regionId": "region-5",
-      "status": "maintenance",
-      "uptime": 96.96,
-      "temperature": 43.51,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-87",
+      "type": "cctv",
+      "regionId": "region-1",
+      "status": "offline",
+      "uptime": 85.36,
+      "temperature": 26.48,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 2.24,
-        "energyUsage": 4.57,
-        "batteryLevel": 94,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 4.32,
+        "batteryLevel": 64,
+        "motionEvents": 46,
         "brightness": null
       }
     },
@@ -1511,84 +1511,84 @@
       "id": "device-88",
       "name": "CCTV-88",
       "type": "cctv",
-      "regionId": "region-3",
+      "regionId": "region-4",
       "status": "offline",
-      "uptime": 90.67,
-      "temperature": 76.31,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 93.33,
+      "temperature": 35.87,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.95,
-        "batteryLevel": 68,
-        "motionEvents": 14,
+        "energyUsage": 0.98,
+        "batteryLevel": 40,
+        "motionEvents": 11,
         "brightness": null
       }
     },
     {
       "id": "device-89",
-      "name": "CCTV-89",
-      "type": "cctv",
-      "regionId": "region-3",
+      "name": "LIGHT-89",
+      "type": "light",
+      "regionId": "region-4",
       "status": "offline",
-      "uptime": 96,
-      "temperature": 67.76,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 93.66,
+      "temperature": 66.71,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.56,
-        "batteryLevel": 6,
-        "motionEvents": 28,
-        "brightness": null
+        "energyUsage": 3.67,
+        "batteryLevel": 58,
+        "motionEvents": null,
+        "brightness": 79
       }
     },
     {
       "id": "device-90",
-      "name": "CCTV-90",
-      "type": "cctv",
-      "regionId": "region-2",
+      "name": "SOLAR-90",
+      "type": "solar",
+      "regionId": "region-5",
       "status": "online",
-      "uptime": 96.02,
-      "temperature": 71.44,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 94.08,
+      "temperature": 50.4,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 1.48,
-        "batteryLevel": 73,
-        "motionEvents": 26,
+        "powerOutput": 6.41,
+        "energyUsage": 3.5,
+        "batteryLevel": 55,
+        "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-91",
-      "name": "CCTV-91",
-      "type": "cctv",
-      "regionId": "region-3",
+      "name": "LIGHT-91",
+      "type": "light",
+      "regionId": "region-5",
       "status": "maintenance",
-      "uptime": 88.68,
-      "temperature": 64.99,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 99.19,
+      "temperature": 76.61,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.52,
-        "batteryLevel": 70,
-        "motionEvents": 27,
-        "brightness": null
+        "energyUsage": 2.19,
+        "batteryLevel": 63,
+        "motionEvents": null,
+        "brightness": 23
       }
     },
     {
       "id": "device-92",
       "name": "CCTV-92",
       "type": "cctv",
-      "regionId": "region-4",
-      "status": "online",
-      "uptime": 98.85,
-      "temperature": 33.03,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-3",
+      "status": "maintenance",
+      "uptime": 90.28,
+      "temperature": 75.74,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.72,
-        "batteryLevel": 9,
-        "motionEvents": 43,
+        "energyUsage": 4.66,
+        "batteryLevel": 30,
+        "motionEvents": 17,
         "brightness": null
       }
     },
@@ -1596,50 +1596,50 @@
       "id": "device-93",
       "name": "SOLAR-93",
       "type": "solar",
-      "regionId": "region-3",
+      "regionId": "region-1",
       "status": "offline",
-      "uptime": 91.6,
-      "temperature": 42.16,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 97.23,
+      "temperature": 41.25,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 2.03,
-        "energyUsage": 0.02,
-        "batteryLevel": 40,
+        "powerOutput": 2.71,
+        "energyUsage": 2.64,
+        "batteryLevel": 63,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-94",
-      "name": "LIGHT-94",
-      "type": "light",
-      "regionId": "region-2",
+      "name": "CCTV-94",
+      "type": "cctv",
+      "regionId": "region-3",
       "status": "maintenance",
-      "uptime": 99.46,
-      "temperature": 47.38,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 98.36,
+      "temperature": 56.97,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.45,
-        "batteryLevel": 38,
-        "motionEvents": null,
-        "brightness": 76
+        "energyUsage": 2.57,
+        "batteryLevel": 31,
+        "motionEvents": 38,
+        "brightness": null
       }
     },
     {
       "id": "device-95",
-      "name": "SOLAR-95",
-      "type": "solar",
-      "regionId": "region-4",
+      "name": "CCTV-95",
+      "type": "cctv",
+      "regionId": "region-1",
       "status": "offline",
-      "uptime": 92.58,
-      "temperature": 55.79,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 90.09,
+      "temperature": 43.4,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 4.89,
-        "energyUsage": 2.15,
-        "batteryLevel": 54,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 1.65,
+        "batteryLevel": 98,
+        "motionEvents": 18,
         "brightness": null
       }
     },
@@ -1647,135 +1647,135 @@
       "id": "device-96",
       "name": "SOLAR-96",
       "type": "solar",
-      "regionId": "region-4",
+      "regionId": "region-5",
       "status": "maintenance",
-      "uptime": 85.01,
-      "temperature": 66.48,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 86.97,
+      "temperature": 65.59,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 3.17,
-        "energyUsage": 4.79,
-        "batteryLevel": 20,
+        "powerOutput": 1.93,
+        "energyUsage": 1.23,
+        "batteryLevel": 81,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-97",
-      "name": "CCTV-97",
-      "type": "cctv",
-      "regionId": "region-2",
-      "status": "online",
-      "uptime": 90.05,
-      "temperature": 78.74,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "LIGHT-97",
+      "type": "light",
+      "regionId": "region-4",
+      "status": "offline",
+      "uptime": 98.64,
+      "temperature": 28.34,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.71,
-        "batteryLevel": 89,
-        "motionEvents": 31,
-        "brightness": null
+        "energyUsage": 1.96,
+        "batteryLevel": 93,
+        "motionEvents": null,
+        "brightness": 76
       }
     },
     {
       "id": "device-98",
-      "name": "LIGHT-98",
-      "type": "light",
-      "regionId": "region-1",
-      "status": "online",
-      "uptime": 88.78,
-      "temperature": 59.55,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-98",
+      "type": "solar",
+      "regionId": "region-5",
+      "status": "maintenance",
+      "uptime": 86.62,
+      "temperature": 56.87,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 3,
-        "batteryLevel": 87,
+        "powerOutput": 6.85,
+        "energyUsage": 4.93,
+        "batteryLevel": 31,
         "motionEvents": null,
-        "brightness": 40
+        "brightness": null
       }
     },
     {
       "id": "device-99",
       "name": "SOLAR-99",
       "type": "solar",
-      "regionId": "region-5",
+      "regionId": "region-4",
       "status": "offline",
-      "uptime": 93.28,
-      "temperature": 40.77,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 86.1,
+      "temperature": 45.99,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 7.92,
-        "energyUsage": 1.12,
-        "batteryLevel": 65,
+        "powerOutput": 4.08,
+        "energyUsage": 3.88,
+        "batteryLevel": 30,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-100",
-      "name": "LIGHT-100",
-      "type": "light",
+      "name": "SOLAR-100",
+      "type": "solar",
       "regionId": "region-2",
       "status": "offline",
-      "uptime": 93.32,
-      "temperature": 75.16,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 93.36,
+      "temperature": 72.1,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 3.05,
-        "batteryLevel": 40,
+        "powerOutput": 1.06,
+        "energyUsage": 2.78,
+        "batteryLevel": 38,
         "motionEvents": null,
-        "brightness": 66
+        "brightness": null
       }
     },
     {
       "id": "device-101",
-      "name": "LIGHT-101",
-      "type": "light",
+      "name": "CCTV-101",
+      "type": "cctv",
       "regionId": "region-3",
-      "status": "online",
-      "uptime": 97.13,
-      "temperature": 42.9,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "status": "maintenance",
+      "uptime": 86.29,
+      "temperature": 47.98,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.06,
-        "batteryLevel": 11,
-        "motionEvents": null,
-        "brightness": 61
+        "energyUsage": 4.64,
+        "batteryLevel": 86,
+        "motionEvents": 36,
+        "brightness": null
       }
     },
     {
       "id": "device-102",
-      "name": "LIGHT-102",
-      "type": "light",
-      "regionId": "region-5",
-      "status": "online",
-      "uptime": 90.75,
-      "temperature": 46.97,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-102",
+      "type": "solar",
+      "regionId": "region-3",
+      "status": "offline",
+      "uptime": 89.74,
+      "temperature": 57.08,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 4.84,
-        "batteryLevel": 9,
+        "powerOutput": 8.69,
+        "energyUsage": 4.95,
+        "batteryLevel": 87,
         "motionEvents": null,
-        "brightness": 77
+        "brightness": null
       }
     },
     {
       "id": "device-103",
-      "name": "CCTV-103",
-      "type": "cctv",
+      "name": "SOLAR-103",
+      "type": "solar",
       "regionId": "region-5",
-      "status": "maintenance",
-      "uptime": 92.85,
-      "temperature": 44.89,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "status": "online",
+      "uptime": 90.84,
+      "temperature": 32.17,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 3.11,
-        "batteryLevel": 3,
-        "motionEvents": 43,
+        "powerOutput": 1.01,
+        "energyUsage": 2.02,
+        "batteryLevel": 24,
+        "motionEvents": null,
         "brightness": null
       }
     },
@@ -1783,66 +1783,66 @@
       "id": "device-104",
       "name": "LIGHT-104",
       "type": "light",
-      "regionId": "region-5",
-      "status": "offline",
-      "uptime": 96.05,
-      "temperature": 60.03,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-3",
+      "status": "maintenance",
+      "uptime": 89.7,
+      "temperature": 27.89,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.58,
-        "batteryLevel": 45,
+        "energyUsage": 0.72,
+        "batteryLevel": 36,
         "motionEvents": null,
-        "brightness": 3
+        "brightness": 46
       }
     },
     {
       "id": "device-105",
-      "name": "CCTV-105",
-      "type": "cctv",
-      "regionId": "region-1",
+      "name": "SOLAR-105",
+      "type": "solar",
+      "regionId": "region-3",
       "status": "online",
-      "uptime": 86.05,
-      "temperature": 58.94,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 90.97,
+      "temperature": 64.67,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 2.74,
-        "batteryLevel": 2,
-        "motionEvents": 32,
+        "powerOutput": 6.18,
+        "energyUsage": 2.94,
+        "batteryLevel": 31,
+        "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-106",
-      "name": "LIGHT-106",
-      "type": "light",
-      "regionId": "region-5",
+      "name": "CCTV-106",
+      "type": "cctv",
+      "regionId": "region-2",
       "status": "online",
-      "uptime": 86.09,
-      "temperature": 56.91,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 86.61,
+      "temperature": 35.01,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.88,
-        "batteryLevel": 74,
-        "motionEvents": null,
-        "brightness": 33
+        "energyUsage": 0.66,
+        "batteryLevel": 61,
+        "motionEvents": 45,
+        "brightness": null
       }
     },
     {
       "id": "device-107",
       "name": "SOLAR-107",
       "type": "solar",
-      "regionId": "region-3",
+      "regionId": "region-5",
       "status": "maintenance",
-      "uptime": 87.86,
-      "temperature": 58.56,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 96.33,
+      "temperature": 56.5,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 4.24,
-        "energyUsage": 3.72,
-        "batteryLevel": 89,
+        "powerOutput": 6.76,
+        "energyUsage": 3.76,
+        "batteryLevel": 42,
         "motionEvents": null,
         "brightness": null
       }
@@ -1851,203 +1851,203 @@
       "id": "device-108",
       "name": "CCTV-108",
       "type": "cctv",
-      "regionId": "region-2",
+      "regionId": "region-4",
       "status": "offline",
-      "uptime": 89.02,
-      "temperature": 68.87,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 93.86,
+      "temperature": 32.33,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.23,
-        "batteryLevel": 89,
-        "motionEvents": 17,
+        "energyUsage": 4.39,
+        "batteryLevel": 83,
+        "motionEvents": 28,
         "brightness": null
       }
     },
     {
       "id": "device-109",
-      "name": "LIGHT-109",
-      "type": "light",
-      "regionId": "region-1",
-      "status": "online",
-      "uptime": 97.03,
-      "temperature": 51.52,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-109",
+      "type": "solar",
+      "regionId": "region-4",
+      "status": "maintenance",
+      "uptime": 98.51,
+      "temperature": 70.03,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 4.46,
-        "batteryLevel": 61,
+        "powerOutput": 6.11,
+        "energyUsage": 3.33,
+        "batteryLevel": 62,
         "motionEvents": null,
-        "brightness": 93
+        "brightness": null
       }
     },
     {
       "id": "device-110",
-      "name": "SOLAR-110",
-      "type": "solar",
-      "regionId": "region-1",
-      "status": "online",
-      "uptime": 92.74,
-      "temperature": 68.14,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-110",
+      "type": "cctv",
+      "regionId": "region-4",
+      "status": "maintenance",
+      "uptime": 96.9,
+      "temperature": 59.52,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 6.65,
-        "energyUsage": 2.8,
-        "batteryLevel": 25,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 4.99,
+        "batteryLevel": 91,
+        "motionEvents": 46,
         "brightness": null
       }
     },
     {
       "id": "device-111",
-      "name": "SOLAR-111",
-      "type": "solar",
-      "regionId": "region-5",
-      "status": "online",
-      "uptime": 92.59,
-      "temperature": 70.33,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "LIGHT-111",
+      "type": "light",
+      "regionId": "region-3",
+      "status": "offline",
+      "uptime": 87.82,
+      "temperature": 47.11,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 3.58,
-        "energyUsage": 0.49,
-        "batteryLevel": 1,
+        "powerOutput": null,
+        "energyUsage": 2.41,
+        "batteryLevel": 59,
+        "motionEvents": null,
+        "brightness": 10
+      }
+    },
+    {
+      "id": "device-112",
+      "name": "CCTV-112",
+      "type": "cctv",
+      "regionId": "region-3",
+      "status": "offline",
+      "uptime": 90.76,
+      "temperature": 62.05,
+      "lastPing": "2026-02-13T14:06:55.373Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 2.98,
+        "batteryLevel": 25,
+        "motionEvents": 18,
+        "brightness": null
+      }
+    },
+    {
+      "id": "device-113",
+      "name": "CCTV-113",
+      "type": "cctv",
+      "regionId": "region-3",
+      "status": "online",
+      "uptime": 85.11,
+      "temperature": 25.3,
+      "lastPing": "2026-02-13T14:06:55.373Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 2.44,
+        "batteryLevel": 81,
+        "motionEvents": 10,
+        "brightness": null
+      }
+    },
+    {
+      "id": "device-114",
+      "name": "SOLAR-114",
+      "type": "solar",
+      "regionId": "region-3",
+      "status": "maintenance",
+      "uptime": 91.04,
+      "temperature": 43.26,
+      "lastPing": "2026-02-13T14:06:55.373Z",
+      "metrics": {
+        "powerOutput": 7.67,
+        "energyUsage": 2.41,
+        "batteryLevel": 89,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
-      "id": "device-112",
-      "name": "LIGHT-112",
-      "type": "light",
-      "regionId": "region-4",
-      "status": "maintenance",
-      "uptime": 87.47,
-      "temperature": 37.54,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": null,
-        "energyUsage": 1.2,
-        "batteryLevel": 94,
-        "motionEvents": null,
-        "brightness": 63
-      }
-    },
-    {
-      "id": "device-113",
-      "name": "LIGHT-113",
-      "type": "light",
-      "regionId": "region-5",
-      "status": "online",
-      "uptime": 98.66,
-      "temperature": 59.05,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": null,
-        "energyUsage": 0.49,
-        "batteryLevel": 12,
-        "motionEvents": null,
-        "brightness": 55
-      }
-    },
-    {
-      "id": "device-114",
-      "name": "LIGHT-114",
-      "type": "light",
-      "regionId": "region-1",
-      "status": "online",
-      "uptime": 95.17,
-      "temperature": 41.43,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": null,
-        "energyUsage": 1.51,
-        "batteryLevel": 52,
-        "motionEvents": null,
-        "brightness": 17
-      }
-    },
-    {
       "id": "device-115",
-      "name": "SOLAR-115",
-      "type": "solar",
-      "regionId": "region-3",
-      "status": "offline",
-      "uptime": 89.6,
-      "temperature": 37.87,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-115",
+      "type": "cctv",
+      "regionId": "region-2",
+      "status": "maintenance",
+      "uptime": 89.23,
+      "temperature": 62.02,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 2.24,
-        "energyUsage": 0.44,
-        "batteryLevel": 54,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 1.45,
+        "batteryLevel": 45,
+        "motionEvents": 32,
         "brightness": null
       }
     },
     {
       "id": "device-116",
-      "name": "LIGHT-116",
-      "type": "light",
-      "regionId": "region-4",
-      "status": "offline",
-      "uptime": 89.24,
-      "temperature": 34.32,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": null,
-        "energyUsage": 1.77,
-        "batteryLevel": 31,
-        "motionEvents": null,
-        "brightness": 12
-      }
-    },
-    {
-      "id": "device-117",
-      "name": "LIGHT-117",
-      "type": "light",
-      "regionId": "region-4",
-      "status": "offline",
-      "uptime": 96.38,
-      "temperature": 76.55,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": null,
-        "energyUsage": 0.01,
-        "batteryLevel": 3,
-        "motionEvents": null,
-        "brightness": 34
-      }
-    },
-    {
-      "id": "device-118",
-      "name": "SOLAR-118",
+      "name": "SOLAR-116",
       "type": "solar",
-      "regionId": "region-1",
-      "status": "offline",
-      "uptime": 98.41,
-      "temperature": 69.65,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-4",
+      "status": "online",
+      "uptime": 90.4,
+      "temperature": 70.67,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 1.26,
-        "energyUsage": 4.88,
-        "batteryLevel": 32,
+        "powerOutput": 8.74,
+        "energyUsage": 2.2,
+        "batteryLevel": 36,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
-      "id": "device-119",
-      "name": "CCTV-119",
+      "id": "device-117",
+      "name": "SOLAR-117",
+      "type": "solar",
+      "regionId": "region-5",
+      "status": "maintenance",
+      "uptime": 99.11,
+      "temperature": 53.92,
+      "lastPing": "2026-02-13T14:06:55.373Z",
+      "metrics": {
+        "powerOutput": 8.18,
+        "energyUsage": 4.13,
+        "batteryLevel": 22,
+        "motionEvents": null,
+        "brightness": null
+      }
+    },
+    {
+      "id": "device-118",
+      "name": "CCTV-118",
       "type": "cctv",
-      "regionId": "region-1",
-      "status": "offline",
-      "uptime": 96.73,
-      "temperature": 55.31,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-3",
+      "status": "maintenance",
+      "uptime": 87.99,
+      "temperature": 31.79,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.88,
-        "batteryLevel": 25,
-        "motionEvents": 5,
+        "energyUsage": 3.33,
+        "batteryLevel": 68,
+        "motionEvents": 1,
+        "brightness": null
+      }
+    },
+    {
+      "id": "device-119",
+      "name": "SOLAR-119",
+      "type": "solar",
+      "regionId": "region-1",
+      "status": "offline",
+      "uptime": 86.77,
+      "temperature": 46.89,
+      "lastPing": "2026-02-13T14:06:55.373Z",
+      "metrics": {
+        "powerOutput": 2.27,
+        "energyUsage": 1.52,
+        "batteryLevel": 95,
+        "motionEvents": null,
         "brightness": null
       }
     },
@@ -2055,67 +2055,67 @@
       "id": "device-120",
       "name": "LIGHT-120",
       "type": "light",
-      "regionId": "region-3",
+      "regionId": "region-4",
       "status": "maintenance",
-      "uptime": 98.74,
-      "temperature": 52.71,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 99.69,
+      "temperature": 68.43,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.12,
-        "batteryLevel": 85,
+        "energyUsage": 4.88,
+        "batteryLevel": 87,
         "motionEvents": null,
-        "brightness": 42
+        "brightness": 70
       }
     },
     {
       "id": "device-121",
       "name": "CCTV-121",
       "type": "cctv",
-      "regionId": "region-3",
+      "regionId": "region-4",
       "status": "online",
-      "uptime": 98.66,
-      "temperature": 35.68,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 92.98,
+      "temperature": 42.78,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.03,
-        "batteryLevel": 20,
-        "motionEvents": 13,
+        "energyUsage": 4.75,
+        "batteryLevel": 93,
+        "motionEvents": 16,
         "brightness": null
       }
     },
     {
       "id": "device-122",
-      "name": "CCTV-122",
-      "type": "cctv",
-      "regionId": "region-4",
+      "name": "SOLAR-122",
+      "type": "solar",
+      "regionId": "region-1",
       "status": "offline",
-      "uptime": 97.47,
-      "temperature": 51.4,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 96.76,
+      "temperature": 67.93,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 0.3,
-        "batteryLevel": 69,
-        "motionEvents": 40,
+        "powerOutput": 5.9,
+        "energyUsage": 3.87,
+        "batteryLevel": 70,
+        "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-123",
-      "name": "CCTV-123",
-      "type": "cctv",
+      "name": "SOLAR-123",
+      "type": "solar",
       "regionId": "region-1",
       "status": "offline",
-      "uptime": 96.5,
-      "temperature": 48,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 91.62,
+      "temperature": 44.33,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 2.13,
+        "powerOutput": 1.37,
+        "energyUsage": 1.44,
         "batteryLevel": 30,
-        "motionEvents": 43,
+        "motionEvents": null,
         "brightness": null
       }
     },
@@ -2123,100 +2123,100 @@
       "id": "device-124",
       "name": "SOLAR-124",
       "type": "solar",
-      "regionId": "region-1",
+      "regionId": "region-5",
       "status": "offline",
-      "uptime": 94.57,
-      "temperature": 68.78,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 92.82,
+      "temperature": 45.2,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 4.13,
-        "energyUsage": 4.78,
-        "batteryLevel": 4,
+        "powerOutput": 6.72,
+        "energyUsage": 4.51,
+        "batteryLevel": 32,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-125",
-      "name": "LIGHT-125",
-      "type": "light",
-      "regionId": "region-2",
-      "status": "online",
-      "uptime": 88.26,
-      "temperature": 33.22,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": null,
-        "energyUsage": 3.65,
-        "batteryLevel": 9,
-        "motionEvents": null,
-        "brightness": 11
-      }
-    },
-    {
-      "id": "device-126",
-      "name": "LIGHT-126",
-      "type": "light",
-      "regionId": "region-5",
-      "status": "offline",
-      "uptime": 98.69,
-      "temperature": 40.86,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": null,
-        "energyUsage": 3.15,
-        "batteryLevel": 23,
-        "motionEvents": null,
-        "brightness": 70
-      }
-    },
-    {
-      "id": "device-127",
-      "name": "CCTV-127",
+      "name": "CCTV-125",
       "type": "cctv",
-      "regionId": "region-5",
-      "status": "maintenance",
-      "uptime": 95.53,
-      "temperature": 52.3,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-3",
+      "status": "online",
+      "uptime": 89.49,
+      "temperature": 33.1,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.07,
+        "energyUsage": 2.76,
         "batteryLevel": 40,
-        "motionEvents": 21,
+        "motionEvents": 19,
         "brightness": null
       }
     },
     {
-      "id": "device-128",
-      "name": "LIGHT-128",
-      "type": "light",
-      "regionId": "region-1",
+      "id": "device-126",
+      "name": "CCTV-126",
+      "type": "cctv",
+      "regionId": "region-3",
       "status": "offline",
-      "uptime": 94.1,
-      "temperature": 53.19,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 87.18,
+      "temperature": 26.19,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.06,
-        "batteryLevel": 17,
+        "energyUsage": 1.55,
+        "batteryLevel": 75,
+        "motionEvents": 5,
+        "brightness": null
+      }
+    },
+    {
+      "id": "device-127",
+      "name": "LIGHT-127",
+      "type": "light",
+      "regionId": "region-4",
+      "status": "offline",
+      "uptime": 99.96,
+      "temperature": 64.4,
+      "lastPing": "2026-02-13T14:06:55.373Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 3.42,
+        "batteryLevel": 91,
         "motionEvents": null,
-        "brightness": 27
+        "brightness": 76
+      }
+    },
+    {
+      "id": "device-128",
+      "name": "SOLAR-128",
+      "type": "solar",
+      "regionId": "region-4",
+      "status": "online",
+      "uptime": 94.81,
+      "temperature": 44.32,
+      "lastPing": "2026-02-13T14:06:55.373Z",
+      "metrics": {
+        "powerOutput": 5.7,
+        "energyUsage": 4.45,
+        "batteryLevel": 95,
+        "motionEvents": null,
+        "brightness": null
       }
     },
     {
       "id": "device-129",
       "name": "SOLAR-129",
       "type": "solar",
-      "regionId": "region-4",
-      "status": "offline",
-      "uptime": 93.78,
-      "temperature": 71.95,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-5",
+      "status": "online",
+      "uptime": 90.13,
+      "temperature": 38.51,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 3.43,
-        "energyUsage": 0.76,
-        "batteryLevel": 57,
+        "powerOutput": 6.52,
+        "energyUsage": 3.05,
+        "batteryLevel": 60,
         "motionEvents": null,
         "brightness": null
       }
@@ -2225,119 +2225,119 @@
       "id": "device-130",
       "name": "SOLAR-130",
       "type": "solar",
-      "regionId": "region-3",
-      "status": "online",
-      "uptime": 91.26,
-      "temperature": 71.4,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": 8.44,
-        "energyUsage": 2.53,
-        "batteryLevel": 74,
-        "motionEvents": null,
-        "brightness": null
-      }
-    },
-    {
-      "id": "device-131",
-      "name": "LIGHT-131",
-      "type": "light",
-      "regionId": "region-3",
-      "status": "maintenance",
-      "uptime": 98.58,
-      "temperature": 76.94,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": null,
-        "energyUsage": 2.35,
-        "batteryLevel": 92,
-        "motionEvents": null,
-        "brightness": 6
-      }
-    },
-    {
-      "id": "device-132",
-      "name": "SOLAR-132",
-      "type": "solar",
-      "regionId": "region-3",
-      "status": "maintenance",
-      "uptime": 91.27,
-      "temperature": 54.84,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": 3.12,
-        "energyUsage": 2.71,
-        "batteryLevel": 22,
-        "motionEvents": null,
-        "brightness": null
-      }
-    },
-    {
-      "id": "device-133",
-      "name": "CCTV-133",
-      "type": "cctv",
-      "regionId": "region-1",
-      "status": "offline",
-      "uptime": 95.68,
-      "temperature": 64.05,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": null,
-        "energyUsage": 0.57,
-        "batteryLevel": 70,
-        "motionEvents": 27,
-        "brightness": null
-      }
-    },
-    {
-      "id": "device-134",
-      "name": "CCTV-134",
-      "type": "cctv",
-      "regionId": "region-3",
-      "status": "maintenance",
-      "uptime": 97.1,
-      "temperature": 55.5,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": null,
-        "energyUsage": 3.17,
-        "batteryLevel": 63,
-        "motionEvents": 37,
-        "brightness": null
-      }
-    },
-    {
-      "id": "device-135",
-      "name": "SOLAR-135",
-      "type": "solar",
       "regionId": "region-4",
       "status": "offline",
-      "uptime": 89.25,
-      "temperature": 34.13,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 85.6,
+      "temperature": 47.28,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 8.23,
-        "energyUsage": 4.88,
+        "powerOutput": 7.17,
+        "energyUsage": 1.59,
         "batteryLevel": 75,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
-      "id": "device-136",
-      "name": "SOLAR-136",
+      "id": "device-131",
+      "name": "SOLAR-131",
       "type": "solar",
-      "regionId": "region-2",
+      "regionId": "region-1",
       "status": "maintenance",
-      "uptime": 96.87,
-      "temperature": 32.41,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 94.62,
+      "temperature": 67.89,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 2.55,
-        "energyUsage": 0.82,
-        "batteryLevel": 68,
+        "powerOutput": 9.28,
+        "energyUsage": 1.37,
+        "batteryLevel": 41,
         "motionEvents": null,
         "brightness": null
+      }
+    },
+    {
+      "id": "device-132",
+      "name": "CCTV-132",
+      "type": "cctv",
+      "regionId": "region-3",
+      "status": "online",
+      "uptime": 92.93,
+      "temperature": 45.23,
+      "lastPing": "2026-02-13T14:06:55.373Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 0.7,
+        "batteryLevel": 33,
+        "motionEvents": 0,
+        "brightness": null
+      }
+    },
+    {
+      "id": "device-133",
+      "name": "LIGHT-133",
+      "type": "light",
+      "regionId": "region-4",
+      "status": "offline",
+      "uptime": 98.48,
+      "temperature": 56.86,
+      "lastPing": "2026-02-13T14:06:55.373Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 3.2,
+        "batteryLevel": 68,
+        "motionEvents": null,
+        "brightness": 80
+      }
+    },
+    {
+      "id": "device-134",
+      "name": "LIGHT-134",
+      "type": "light",
+      "regionId": "region-5",
+      "status": "online",
+      "uptime": 93.58,
+      "temperature": 57.69,
+      "lastPing": "2026-02-13T14:06:55.373Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 0.67,
+        "batteryLevel": 86,
+        "motionEvents": null,
+        "brightness": 91
+      }
+    },
+    {
+      "id": "device-135",
+      "name": "LIGHT-135",
+      "type": "light",
+      "regionId": "region-2",
+      "status": "online",
+      "uptime": 97.74,
+      "temperature": 38.98,
+      "lastPing": "2026-02-13T14:06:55.373Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 4.6,
+        "batteryLevel": 60,
+        "motionEvents": null,
+        "brightness": 65
+      }
+    },
+    {
+      "id": "device-136",
+      "name": "LIGHT-136",
+      "type": "light",
+      "regionId": "region-2",
+      "status": "online",
+      "uptime": 96.6,
+      "temperature": 70.51,
+      "lastPing": "2026-02-13T14:06:55.373Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 3.51,
+        "batteryLevel": 33,
+        "motionEvents": null,
+        "brightness": 35
       }
     },
     {
@@ -2345,32 +2345,32 @@
       "name": "LIGHT-137",
       "type": "light",
       "regionId": "region-3",
-      "status": "offline",
-      "uptime": 85.9,
-      "temperature": 42.02,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "status": "maintenance",
+      "uptime": 97.65,
+      "temperature": 56.96,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.59,
-        "batteryLevel": 6,
+        "energyUsage": 1.42,
+        "batteryLevel": 33,
         "motionEvents": null,
-        "brightness": 72
+        "brightness": 30
       }
     },
     {
       "id": "device-138",
-      "name": "CCTV-138",
-      "type": "cctv",
-      "regionId": "region-5",
-      "status": "maintenance",
-      "uptime": 89.26,
-      "temperature": 76.95,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-138",
+      "type": "solar",
+      "regionId": "region-1",
+      "status": "offline",
+      "uptime": 89.55,
+      "temperature": 73.4,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 4.09,
-        "batteryLevel": 50,
-        "motionEvents": 12,
+        "powerOutput": 6.03,
+        "energyUsage": 1.94,
+        "batteryLevel": 60,
+        "motionEvents": null,
         "brightness": null
       }
     },
@@ -2379,185 +2379,185 @@
       "name": "LIGHT-139",
       "type": "light",
       "regionId": "region-4",
-      "status": "maintenance",
-      "uptime": 89.27,
-      "temperature": 76.93,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "status": "offline",
+      "uptime": 89.61,
+      "temperature": 76.21,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.73,
-        "batteryLevel": 76,
+        "energyUsage": 1.34,
+        "batteryLevel": 21,
         "motionEvents": null,
-        "brightness": 67
+        "brightness": 61
       }
     },
     {
       "id": "device-140",
       "name": "SOLAR-140",
       "type": "solar",
-      "regionId": "region-1",
+      "regionId": "region-3",
       "status": "online",
-      "uptime": 92.33,
-      "temperature": 31.67,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 99.84,
+      "temperature": 40.61,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 7.25,
-        "energyUsage": 4.87,
-        "batteryLevel": 77,
+        "powerOutput": 8.39,
+        "energyUsage": 2.9,
+        "batteryLevel": 26,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-141",
-      "name": "LIGHT-141",
-      "type": "light",
-      "regionId": "region-4",
-      "status": "offline",
-      "uptime": 90.37,
-      "temperature": 67.4,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-141",
+      "type": "cctv",
+      "regionId": "region-1",
+      "status": "online",
+      "uptime": 87.41,
+      "temperature": 32.56,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.38,
-        "batteryLevel": 28,
-        "motionEvents": null,
-        "brightness": 11
+        "energyUsage": 2.05,
+        "batteryLevel": 50,
+        "motionEvents": 29,
+        "brightness": null
       }
     },
     {
       "id": "device-142",
-      "name": "LIGHT-142",
-      "type": "light",
+      "name": "CCTV-142",
+      "type": "cctv",
       "regionId": "region-2",
-      "status": "maintenance",
-      "uptime": 99.16,
-      "temperature": 62.53,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "status": "offline",
+      "uptime": 86.09,
+      "temperature": 32.17,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.87,
-        "batteryLevel": 38,
-        "motionEvents": null,
-        "brightness": 59
+        "energyUsage": 0.86,
+        "batteryLevel": 95,
+        "motionEvents": 4,
+        "brightness": null
       }
     },
     {
       "id": "device-143",
-      "name": "SOLAR-143",
-      "type": "solar",
-      "regionId": "region-2",
-      "status": "offline",
-      "uptime": 97.28,
-      "temperature": 57.71,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "LIGHT-143",
+      "type": "light",
+      "regionId": "region-5",
+      "status": "maintenance",
+      "uptime": 92.48,
+      "temperature": 24.61,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 5.78,
-        "energyUsage": 4.2,
-        "batteryLevel": 61,
+        "powerOutput": null,
+        "energyUsage": 2.1,
+        "batteryLevel": 82,
         "motionEvents": null,
-        "brightness": null
+        "brightness": 93
       }
     },
     {
       "id": "device-144",
       "name": "SOLAR-144",
       "type": "solar",
-      "regionId": "region-3",
+      "regionId": "region-1",
       "status": "offline",
-      "uptime": 98.88,
-      "temperature": 38.99,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 86.74,
+      "temperature": 37.16,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 3.27,
-        "energyUsage": 1.51,
-        "batteryLevel": 21,
+        "powerOutput": 5.85,
+        "energyUsage": 1.18,
+        "batteryLevel": 86,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-145",
-      "name": "SOLAR-145",
-      "type": "solar",
-      "regionId": "region-1",
-      "status": "online",
-      "uptime": 93.85,
-      "temperature": 53.73,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "LIGHT-145",
+      "type": "light",
+      "regionId": "region-5",
+      "status": "maintenance",
+      "uptime": 85.3,
+      "temperature": 25.92,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 4.65,
-        "energyUsage": 0.83,
-        "batteryLevel": 91,
+        "powerOutput": null,
+        "energyUsage": 3.29,
+        "batteryLevel": 25,
         "motionEvents": null,
-        "brightness": null
+        "brightness": 54
       }
     },
     {
       "id": "device-146",
-      "name": "LIGHT-146",
-      "type": "light",
+      "name": "CCTV-146",
+      "type": "cctv",
       "regionId": "region-1",
-      "status": "maintenance",
-      "uptime": 94.41,
-      "temperature": 77.94,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "status": "online",
+      "uptime": 99.63,
+      "temperature": 62.17,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.21,
-        "batteryLevel": 87,
-        "motionEvents": null,
-        "brightness": 50
+        "energyUsage": 2.67,
+        "batteryLevel": 27,
+        "motionEvents": 21,
+        "brightness": null
       }
     },
     {
       "id": "device-147",
-      "name": "LIGHT-147",
-      "type": "light",
+      "name": "CCTV-147",
+      "type": "cctv",
       "regionId": "region-3",
       "status": "online",
-      "uptime": 91.04,
-      "temperature": 43.34,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 96.28,
+      "temperature": 55.35,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.5,
-        "batteryLevel": 66,
-        "motionEvents": null,
-        "brightness": 25
+        "energyUsage": 2.68,
+        "batteryLevel": 82,
+        "motionEvents": 27,
+        "brightness": null
       }
     },
     {
       "id": "device-148",
       "name": "LIGHT-148",
       "type": "light",
-      "regionId": "region-3",
+      "regionId": "region-5",
       "status": "offline",
-      "uptime": 99.38,
-      "temperature": 65.25,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 99.31,
+      "temperature": 45.62,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.49,
-        "batteryLevel": 95,
+        "energyUsage": 1.52,
+        "batteryLevel": 73,
         "motionEvents": null,
-        "brightness": 13
+        "brightness": 65
       }
     },
     {
       "id": "device-149",
-      "name": "CCTV-149",
-      "type": "cctv",
-      "regionId": "region-1",
-      "status": "offline",
-      "uptime": 90.77,
-      "temperature": 37.87,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-149",
+      "type": "solar",
+      "regionId": "region-4",
+      "status": "online",
+      "uptime": 93.76,
+      "temperature": 33.98,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 1.11,
-        "batteryLevel": 36,
-        "motionEvents": 20,
+        "powerOutput": 2.06,
+        "energyUsage": 3.74,
+        "batteryLevel": 55,
+        "motionEvents": null,
         "brightness": null
       }
     },
@@ -2565,84 +2565,84 @@
       "id": "device-150",
       "name": "SOLAR-150",
       "type": "solar",
-      "regionId": "region-2",
-      "status": "maintenance",
-      "uptime": 92.51,
-      "temperature": 62.79,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-3",
+      "status": "online",
+      "uptime": 89.16,
+      "temperature": 20.91,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 8.2,
-        "energyUsage": 4.83,
-        "batteryLevel": 28,
+        "powerOutput": 9.32,
+        "energyUsage": 3.89,
+        "batteryLevel": 24,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-151",
-      "name": "CCTV-151",
-      "type": "cctv",
-      "regionId": "region-5",
-      "status": "maintenance",
-      "uptime": 90.22,
-      "temperature": 43.77,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-151",
+      "type": "solar",
+      "regionId": "region-2",
+      "status": "offline",
+      "uptime": 97.08,
+      "temperature": 70.15,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 4.97,
-        "batteryLevel": 49,
-        "motionEvents": 18,
+        "powerOutput": 7.44,
+        "energyUsage": 1.04,
+        "batteryLevel": 88,
+        "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-152",
-      "name": "LIGHT-152",
-      "type": "light",
-      "regionId": "region-2",
-      "status": "online",
-      "uptime": 95.2,
-      "temperature": 38.92,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-152",
+      "type": "cctv",
+      "regionId": "region-4",
+      "status": "offline",
+      "uptime": 92.83,
+      "temperature": 71.4,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.62,
-        "batteryLevel": 26,
-        "motionEvents": null,
-        "brightness": 19
+        "energyUsage": 3.26,
+        "batteryLevel": 23,
+        "motionEvents": 31,
+        "brightness": null
       }
     },
     {
       "id": "device-153",
       "name": "LIGHT-153",
       "type": "light",
-      "regionId": "region-4",
-      "status": "offline",
-      "uptime": 99.03,
-      "temperature": 72.75,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-1",
+      "status": "maintenance",
+      "uptime": 96.29,
+      "temperature": 54.73,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.54,
-        "batteryLevel": 77,
+        "energyUsage": 4.63,
+        "batteryLevel": 99,
         "motionEvents": null,
-        "brightness": 20
+        "brightness": 47
       }
     },
     {
       "id": "device-154",
-      "name": "SOLAR-154",
-      "type": "solar",
+      "name": "CCTV-154",
+      "type": "cctv",
       "regionId": "region-2",
-      "status": "maintenance",
-      "uptime": 85.75,
-      "temperature": 34.75,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "status": "online",
+      "uptime": 92.63,
+      "temperature": 64.97,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 6.86,
-        "energyUsage": 3.59,
-        "batteryLevel": 81,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 3.16,
+        "batteryLevel": 79,
+        "motionEvents": 20,
         "brightness": null
       }
     },
@@ -2650,101 +2650,101 @@
       "id": "device-155",
       "name": "SOLAR-155",
       "type": "solar",
-      "regionId": "region-2",
+      "regionId": "region-3",
       "status": "online",
-      "uptime": 89.04,
-      "temperature": 34.36,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 97.83,
+      "temperature": 21.46,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 5.46,
-        "energyUsage": 0.77,
-        "batteryLevel": 9,
+        "powerOutput": 2.24,
+        "energyUsage": 4.12,
+        "batteryLevel": 21,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-156",
-      "name": "SOLAR-156",
-      "type": "solar",
-      "regionId": "region-2",
-      "status": "online",
-      "uptime": 85.95,
-      "temperature": 75.33,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-156",
+      "type": "cctv",
+      "regionId": "region-1",
+      "status": "offline",
+      "uptime": 85.65,
+      "temperature": 51.18,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 2.06,
-        "energyUsage": 2.57,
-        "batteryLevel": 40,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 4.67,
+        "batteryLevel": 77,
+        "motionEvents": 20,
         "brightness": null
       }
     },
     {
       "id": "device-157",
-      "name": "LIGHT-157",
-      "type": "light",
-      "regionId": "region-3",
-      "status": "maintenance",
-      "uptime": 98.36,
-      "temperature": 45.3,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-157",
+      "type": "cctv",
+      "regionId": "region-1",
+      "status": "offline",
+      "uptime": 93.08,
+      "temperature": 42.77,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.08,
-        "batteryLevel": 55,
-        "motionEvents": null,
-        "brightness": 30
+        "energyUsage": 3.81,
+        "batteryLevel": 53,
+        "motionEvents": 8,
+        "brightness": null
       }
     },
     {
       "id": "device-158",
       "name": "CCTV-158",
       "type": "cctv",
-      "regionId": "region-1",
+      "regionId": "region-3",
       "status": "offline",
-      "uptime": 89.71,
-      "temperature": 73.45,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 90.51,
+      "temperature": 67.12,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.23,
-        "batteryLevel": 67,
-        "motionEvents": 23,
+        "energyUsage": 1,
+        "batteryLevel": 62,
+        "motionEvents": 15,
         "brightness": null
       }
     },
     {
       "id": "device-159",
-      "name": "LIGHT-159",
-      "type": "light",
+      "name": "CCTV-159",
+      "type": "cctv",
       "regionId": "region-1",
       "status": "maintenance",
-      "uptime": 93.58,
-      "temperature": 70.89,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 86.32,
+      "temperature": 36.02,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.55,
-        "batteryLevel": 99,
-        "motionEvents": null,
-        "brightness": 20
+        "energyUsage": 1.78,
+        "batteryLevel": 85,
+        "motionEvents": 39,
+        "brightness": null
       }
     },
     {
       "id": "device-160",
-      "name": "SOLAR-160",
-      "type": "solar",
-      "regionId": "region-3",
-      "status": "online",
-      "uptime": 85.04,
-      "temperature": 69.27,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-160",
+      "type": "cctv",
+      "regionId": "region-5",
+      "status": "offline",
+      "uptime": 95.83,
+      "temperature": 42.59,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 5.3,
-        "energyUsage": 1.26,
-        "batteryLevel": 75,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 2.06,
+        "batteryLevel": 73,
+        "motionEvents": 7,
         "brightness": null
       }
     },
@@ -2752,84 +2752,84 @@
       "id": "device-161",
       "name": "LIGHT-161",
       "type": "light",
-      "regionId": "region-3",
-      "status": "maintenance",
-      "uptime": 93.76,
-      "temperature": 68.48,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-1",
+      "status": "online",
+      "uptime": 86.61,
+      "temperature": 32.44,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.96,
-        "batteryLevel": 45,
+        "energyUsage": 4.61,
+        "batteryLevel": 86,
         "motionEvents": null,
-        "brightness": 13
+        "brightness": 56
       }
     },
     {
       "id": "device-162",
-      "name": "CCTV-162",
-      "type": "cctv",
-      "regionId": "region-2",
-      "status": "offline",
-      "uptime": 95.91,
-      "temperature": 68.67,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-162",
+      "type": "solar",
+      "regionId": "region-3",
+      "status": "online",
+      "uptime": 98.66,
+      "temperature": 24.01,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 2.96,
-        "batteryLevel": 85,
-        "motionEvents": 27,
+        "powerOutput": 3.55,
+        "energyUsage": 0.76,
+        "batteryLevel": 64,
+        "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-163",
-      "name": "LIGHT-163",
-      "type": "light",
-      "regionId": "region-5",
-      "status": "offline",
-      "uptime": 96.22,
-      "temperature": 36.24,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-163",
+      "type": "cctv",
+      "regionId": "region-4",
+      "status": "maintenance",
+      "uptime": 88.38,
+      "temperature": 69.61,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.7,
-        "batteryLevel": 2,
-        "motionEvents": null,
-        "brightness": 5
+        "energyUsage": 3.03,
+        "batteryLevel": 57,
+        "motionEvents": 22,
+        "brightness": null
       }
     },
     {
       "id": "device-164",
-      "name": "LIGHT-164",
-      "type": "light",
-      "regionId": "region-4",
-      "status": "offline",
-      "uptime": 86.37,
-      "temperature": 46.18,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-164",
+      "type": "solar",
+      "regionId": "region-3",
+      "status": "maintenance",
+      "uptime": 87.84,
+      "temperature": 27.49,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 4.11,
-        "batteryLevel": 50,
+        "powerOutput": 6.11,
+        "energyUsage": 2.44,
+        "batteryLevel": 75,
         "motionEvents": null,
-        "brightness": 98
+        "brightness": null
       }
     },
     {
       "id": "device-165",
-      "name": "SOLAR-165",
-      "type": "solar",
+      "name": "CCTV-165",
+      "type": "cctv",
       "regionId": "region-3",
       "status": "maintenance",
-      "uptime": 95.59,
-      "temperature": 38.58,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 85.06,
+      "temperature": 79.88,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 1.76,
-        "energyUsage": 1.35,
-        "batteryLevel": 70,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 1.49,
+        "batteryLevel": 93,
+        "motionEvents": 14,
         "brightness": null
       }
     },
@@ -2837,237 +2837,237 @@
       "id": "device-166",
       "name": "SOLAR-166",
       "type": "solar",
-      "regionId": "region-1",
+      "regionId": "region-2",
       "status": "online",
-      "uptime": 88.98,
-      "temperature": 28.64,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 92.78,
+      "temperature": 46.99,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 9.74,
-        "energyUsage": 3.87,
-        "batteryLevel": 34,
+        "powerOutput": 3.24,
+        "energyUsage": 3.39,
+        "batteryLevel": 80,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-167",
-      "name": "LIGHT-167",
-      "type": "light",
-      "regionId": "region-3",
-      "status": "online",
-      "uptime": 89.32,
-      "temperature": 39.89,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-167",
+      "type": "solar",
+      "regionId": "region-5",
+      "status": "offline",
+      "uptime": 94.74,
+      "temperature": 27.22,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 1.61,
-        "batteryLevel": 55,
+        "powerOutput": 6.29,
+        "energyUsage": 3.53,
+        "batteryLevel": 39,
         "motionEvents": null,
-        "brightness": 41
+        "brightness": null
       }
     },
     {
       "id": "device-168",
       "name": "LIGHT-168",
       "type": "light",
-      "regionId": "region-2",
-      "status": "offline",
-      "uptime": 96.24,
-      "temperature": 66.4,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-1",
+      "status": "online",
+      "uptime": 90.86,
+      "temperature": 56.91,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.04,
-        "batteryLevel": 13,
+        "energyUsage": 3.51,
+        "batteryLevel": 67,
         "motionEvents": null,
-        "brightness": 34
+        "brightness": 35
       }
     },
     {
       "id": "device-169",
-      "name": "LIGHT-169",
-      "type": "light",
-      "regionId": "region-2",
-      "status": "maintenance",
-      "uptime": 90.74,
-      "temperature": 56.71,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-169",
+      "type": "cctv",
+      "regionId": "region-3",
+      "status": "offline",
+      "uptime": 95.49,
+      "temperature": 39.81,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.53,
-        "batteryLevel": 28,
-        "motionEvents": null,
-        "brightness": 6
+        "energyUsage": 4.15,
+        "batteryLevel": 55,
+        "motionEvents": 28,
+        "brightness": null
       }
     },
     {
       "id": "device-170",
-      "name": "SOLAR-170",
-      "type": "solar",
-      "regionId": "region-2",
+      "name": "LIGHT-170",
+      "type": "light",
+      "regionId": "region-1",
       "status": "online",
-      "uptime": 86.62,
-      "temperature": 31.02,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 100,
+      "temperature": 26.5,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 3.18,
-        "energyUsage": 2.1,
-        "batteryLevel": 9,
+        "powerOutput": null,
+        "energyUsage": 4.31,
+        "batteryLevel": 58,
         "motionEvents": null,
-        "brightness": null
+        "brightness": 25
       }
     },
     {
       "id": "device-171",
-      "name": "CCTV-171",
-      "type": "cctv",
+      "name": "LIGHT-171",
+      "type": "light",
       "regionId": "region-5",
-      "status": "online",
-      "uptime": 94.87,
-      "temperature": 58.81,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "status": "offline",
+      "uptime": 99.8,
+      "temperature": 63.4,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.57,
-        "batteryLevel": 52,
-        "motionEvents": 35,
-        "brightness": null
+        "energyUsage": 4.59,
+        "batteryLevel": 36,
+        "motionEvents": null,
+        "brightness": 88
       }
     },
     {
       "id": "device-172",
-      "name": "CCTV-172",
-      "type": "cctv",
-      "regionId": "region-3",
-      "status": "online",
-      "uptime": 97.57,
-      "temperature": 47.37,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-172",
+      "type": "solar",
+      "regionId": "region-4",
+      "status": "maintenance",
+      "uptime": 99.41,
+      "temperature": 36.79,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 0.44,
-        "batteryLevel": 27,
-        "motionEvents": 37,
+        "powerOutput": 3.64,
+        "energyUsage": 3.05,
+        "batteryLevel": 21,
+        "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-173",
-      "name": "CCTV-173",
-      "type": "cctv",
+      "name": "SOLAR-173",
+      "type": "solar",
       "regionId": "region-4",
-      "status": "online",
-      "uptime": 98.81,
-      "temperature": 29.69,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "status": "offline",
+      "uptime": 95.38,
+      "temperature": 46.49,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 0.41,
-        "batteryLevel": 0,
-        "motionEvents": 39,
+        "powerOutput": 6.38,
+        "energyUsage": 4.75,
+        "batteryLevel": 32,
+        "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-174",
-      "name": "SOLAR-174",
-      "type": "solar",
-      "regionId": "region-3",
-      "status": "offline",
-      "uptime": 93.26,
-      "temperature": 48.76,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "LIGHT-174",
+      "type": "light",
+      "regionId": "region-1",
+      "status": "online",
+      "uptime": 92.69,
+      "temperature": 78.89,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 1.63,
-        "energyUsage": 3.36,
-        "batteryLevel": 43,
+        "powerOutput": null,
+        "energyUsage": 1.45,
+        "batteryLevel": 50,
         "motionEvents": null,
-        "brightness": null
+        "brightness": 77
       }
     },
     {
       "id": "device-175",
       "name": "LIGHT-175",
       "type": "light",
-      "regionId": "region-5",
-      "status": "maintenance",
-      "uptime": 91.15,
-      "temperature": 47.08,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-2",
+      "status": "online",
+      "uptime": 90.93,
+      "temperature": 30.45,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.17,
-        "batteryLevel": 67,
+        "energyUsage": 1,
+        "batteryLevel": 34,
         "motionEvents": null,
-        "brightness": 96
+        "brightness": 42
       }
     },
     {
       "id": "device-176",
-      "name": "CCTV-176",
-      "type": "cctv",
-      "regionId": "region-2",
-      "status": "maintenance",
-      "uptime": 95.91,
-      "temperature": 44.67,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-176",
+      "type": "solar",
+      "regionId": "region-1",
+      "status": "offline",
+      "uptime": 93.64,
+      "temperature": 44.93,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 1.19,
-        "batteryLevel": 87,
-        "motionEvents": 25,
+        "powerOutput": 4.29,
+        "energyUsage": 4.71,
+        "batteryLevel": 66,
+        "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-177",
-      "name": "CCTV-177",
-      "type": "cctv",
-      "regionId": "region-4",
+      "name": "LIGHT-177",
+      "type": "light",
+      "regionId": "region-5",
       "status": "maintenance",
-      "uptime": 94.49,
-      "temperature": 48.64,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 89.38,
+      "temperature": 36.83,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.57,
-        "batteryLevel": 0,
-        "motionEvents": 2,
-        "brightness": null
+        "energyUsage": 3.24,
+        "batteryLevel": 39,
+        "motionEvents": null,
+        "brightness": 44
       }
     },
     {
       "id": "device-178",
-      "name": "SOLAR-178",
-      "type": "solar",
-      "regionId": "region-2",
-      "status": "offline",
-      "uptime": 90.04,
-      "temperature": 24.13,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "LIGHT-178",
+      "type": "light",
+      "regionId": "region-4",
+      "status": "online",
+      "uptime": 94.37,
+      "temperature": 34.69,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 1.73,
-        "energyUsage": 2.57,
-        "batteryLevel": 28,
+        "powerOutput": null,
+        "energyUsage": 1.52,
+        "batteryLevel": 83,
         "motionEvents": null,
-        "brightness": null
+        "brightness": 43
       }
     },
     {
       "id": "device-179",
       "name": "CCTV-179",
       "type": "cctv",
-      "regionId": "region-1",
-      "status": "maintenance",
-      "uptime": 97.13,
-      "temperature": 40.22,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-3",
+      "status": "offline",
+      "uptime": 86.39,
+      "temperature": 53.59,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.86,
-        "batteryLevel": 9,
-        "motionEvents": 21,
+        "energyUsage": 3.29,
+        "batteryLevel": 51,
+        "motionEvents": 28,
         "brightness": null
       }
     },
@@ -3075,68 +3075,68 @@
       "id": "device-180",
       "name": "SOLAR-180",
       "type": "solar",
-      "regionId": "region-4",
-      "status": "online",
-      "uptime": 94.55,
-      "temperature": 53.53,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-2",
+      "status": "offline",
+      "uptime": 95.11,
+      "temperature": 38.69,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 4.96,
-        "energyUsage": 2.4,
-        "batteryLevel": 8,
+        "powerOutput": 3.63,
+        "energyUsage": 2.04,
+        "batteryLevel": 21,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-181",
-      "name": "LIGHT-181",
-      "type": "light",
-      "regionId": "region-2",
-      "status": "maintenance",
-      "uptime": 95.93,
-      "temperature": 38.55,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-181",
+      "type": "solar",
+      "regionId": "region-1",
+      "status": "online",
+      "uptime": 88.2,
+      "temperature": 26.01,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 1.35,
-        "batteryLevel": 9,
+        "powerOutput": 5.49,
+        "energyUsage": 2.37,
+        "batteryLevel": 89,
         "motionEvents": null,
-        "brightness": 30
+        "brightness": null
       }
     },
     {
       "id": "device-182",
-      "name": "LIGHT-182",
-      "type": "light",
-      "regionId": "region-5",
-      "status": "offline",
-      "uptime": 97.82,
-      "temperature": 22.56,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-182",
+      "type": "solar",
+      "regionId": "region-2",
+      "status": "online",
+      "uptime": 99.07,
+      "temperature": 44.01,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 4.82,
-        "batteryLevel": 22,
+        "powerOutput": 3.34,
+        "energyUsage": 2.68,
+        "batteryLevel": 80,
         "motionEvents": null,
-        "brightness": 22
+        "brightness": null
       }
     },
     {
       "id": "device-183",
       "name": "LIGHT-183",
       "type": "light",
-      "regionId": "region-2",
-      "status": "online",
-      "uptime": 97.07,
-      "temperature": 24.59,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "regionId": "region-4",
+      "status": "offline",
+      "uptime": 97.9,
+      "temperature": 65.83,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.95,
-        "batteryLevel": 76,
+        "energyUsage": 3.18,
+        "batteryLevel": 71,
         "motionEvents": null,
-        "brightness": 24
+        "brightness": 74
       }
     },
     {
@@ -3145,83 +3145,83 @@
       "type": "light",
       "regionId": "region-2",
       "status": "online",
-      "uptime": 92.47,
-      "temperature": 22.84,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 85.92,
+      "temperature": 42.95,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.6,
-        "batteryLevel": 27,
+        "energyUsage": 1.85,
+        "batteryLevel": 37,
         "motionEvents": null,
-        "brightness": 15
+        "brightness": 76
       }
     },
     {
       "id": "device-185",
-      "name": "LIGHT-185",
-      "type": "light",
-      "regionId": "region-5",
-      "status": "online",
-      "uptime": 97.75,
-      "temperature": 34.86,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-185",
+      "type": "cctv",
+      "regionId": "region-3",
+      "status": "offline",
+      "uptime": 94.64,
+      "temperature": 26.87,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.74,
-        "batteryLevel": 23,
-        "motionEvents": null,
-        "brightness": 46
+        "energyUsage": 2.14,
+        "batteryLevel": 87,
+        "motionEvents": 13,
+        "brightness": null
       }
     },
     {
       "id": "device-186",
-      "name": "CCTV-186",
-      "type": "cctv",
-      "regionId": "region-3",
-      "status": "maintenance",
-      "uptime": 92.3,
-      "temperature": 77.79,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "SOLAR-186",
+      "type": "solar",
+      "regionId": "region-5",
+      "status": "offline",
+      "uptime": 91.6,
+      "temperature": 71.2,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 0.52,
-        "batteryLevel": 59,
-        "motionEvents": 23,
+        "powerOutput": 8.15,
+        "energyUsage": 1.79,
+        "batteryLevel": 75,
+        "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-187",
-      "name": "LIGHT-187",
-      "type": "light",
-      "regionId": "region-5",
-      "status": "maintenance",
-      "uptime": 86.85,
-      "temperature": 37.2,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-187",
+      "type": "cctv",
+      "regionId": "region-4",
+      "status": "offline",
+      "uptime": 86.3,
+      "temperature": 62.4,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.12,
-        "batteryLevel": 60,
-        "motionEvents": null,
-        "brightness": 17
+        "energyUsage": 3.62,
+        "batteryLevel": 97,
+        "motionEvents": 34,
+        "brightness": null
       }
     },
     {
       "id": "device-188",
-      "name": "SOLAR-188",
-      "type": "solar",
-      "regionId": "region-4",
-      "status": "online",
-      "uptime": 89.29,
-      "temperature": 34.71,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "LIGHT-188",
+      "type": "light",
+      "regionId": "region-1",
+      "status": "offline",
+      "uptime": 92.23,
+      "temperature": 31.54,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 5.74,
-        "energyUsage": 0.74,
-        "batteryLevel": 57,
+        "powerOutput": null,
+        "energyUsage": 2.98,
+        "batteryLevel": 96,
         "motionEvents": null,
-        "brightness": null
+        "brightness": 78
       }
     },
     {
@@ -3230,32 +3230,32 @@
       "type": "solar",
       "regionId": "region-4",
       "status": "online",
-      "uptime": 91.98,
-      "temperature": 28.64,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 87.95,
+      "temperature": 50.8,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 8.77,
-        "energyUsage": 2.47,
-        "batteryLevel": 86,
+        "powerOutput": 9.07,
+        "energyUsage": 0.58,
+        "batteryLevel": 97,
         "motionEvents": null,
         "brightness": null
       }
     },
     {
       "id": "device-190",
-      "name": "CCTV-190",
-      "type": "cctv",
+      "name": "LIGHT-190",
+      "type": "light",
       "regionId": "region-4",
       "status": "maintenance",
-      "uptime": 92.16,
-      "temperature": 38.74,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 86.42,
+      "temperature": 56.56,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.06,
-        "batteryLevel": 85,
-        "motionEvents": 9,
-        "brightness": null
+        "energyUsage": 1.74,
+        "batteryLevel": 89,
+        "motionEvents": null,
+        "brightness": 17
       }
     },
     {
@@ -3264,66 +3264,66 @@
       "type": "light",
       "regionId": "region-2",
       "status": "offline",
-      "uptime": 90.05,
-      "temperature": 31.9,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 98.3,
+      "temperature": 36.7,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.65,
-        "batteryLevel": 34,
+        "energyUsage": 2.5,
+        "batteryLevel": 87,
+        "motionEvents": null,
+        "brightness": 100
+      }
+    },
+    {
+      "id": "device-192",
+      "name": "LIGHT-192",
+      "type": "light",
+      "regionId": "region-4",
+      "status": "online",
+      "uptime": 93.29,
+      "temperature": 62.68,
+      "lastPing": "2026-02-13T14:06:55.373Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 1.29,
+        "batteryLevel": 87,
+        "motionEvents": null,
+        "brightness": 10
+      }
+    },
+    {
+      "id": "device-193",
+      "name": "LIGHT-193",
+      "type": "light",
+      "regionId": "region-3",
+      "status": "online",
+      "uptime": 85.52,
+      "temperature": 29.53,
+      "lastPing": "2026-02-13T14:06:55.373Z",
+      "metrics": {
+        "powerOutput": null,
+        "energyUsage": 0.93,
+        "batteryLevel": 77,
         "motionEvents": null,
         "brightness": 80
       }
     },
     {
-      "id": "device-192",
-      "name": "SOLAR-192",
-      "type": "solar",
-      "regionId": "region-3",
-      "status": "online",
-      "uptime": 89.43,
-      "temperature": 68.03,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": 4,
-        "energyUsage": 0.99,
-        "batteryLevel": 44,
-        "motionEvents": null,
-        "brightness": null
-      }
-    },
-    {
-      "id": "device-193",
-      "name": "SOLAR-193",
-      "type": "solar",
-      "regionId": "region-5",
-      "status": "online",
-      "uptime": 90.58,
-      "temperature": 63.38,
-      "lastPing": "2026-02-13T07:12:31.428Z",
-      "metrics": {
-        "powerOutput": 7.11,
-        "energyUsage": 2.18,
-        "batteryLevel": 57,
-        "motionEvents": null,
-        "brightness": null
-      }
-    },
-    {
       "id": "device-194",
-      "name": "CCTV-194",
-      "type": "cctv",
-      "regionId": "region-5",
-      "status": "maintenance",
-      "uptime": 98.27,
-      "temperature": 67.49,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "LIGHT-194",
+      "type": "light",
+      "regionId": "region-4",
+      "status": "online",
+      "uptime": 91.65,
+      "temperature": 44.25,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.97,
-        "batteryLevel": 36,
-        "motionEvents": 50,
-        "brightness": null
+        "energyUsage": 4.23,
+        "batteryLevel": 70,
+        "motionEvents": null,
+        "brightness": 78
       }
     },
     {
@@ -3331,32 +3331,32 @@
       "name": "LIGHT-195",
       "type": "light",
       "regionId": "region-4",
-      "status": "maintenance",
-      "uptime": 95.63,
-      "temperature": 52.95,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "status": "offline",
+      "uptime": 85.11,
+      "temperature": 54.91,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.58,
-        "batteryLevel": 93,
+        "energyUsage": 4.68,
+        "batteryLevel": 76,
         "motionEvents": null,
-        "brightness": 34
+        "brightness": 2
       }
     },
     {
       "id": "device-196",
-      "name": "SOLAR-196",
-      "type": "solar",
-      "regionId": "region-5",
-      "status": "maintenance",
-      "uptime": 87.83,
-      "temperature": 44.67,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-196",
+      "type": "cctv",
+      "regionId": "region-3",
+      "status": "online",
+      "uptime": 97.22,
+      "temperature": 34.2,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 3.13,
-        "energyUsage": 1.69,
-        "batteryLevel": 89,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 4.15,
+        "batteryLevel": 26,
+        "motionEvents": 49,
         "brightness": null
       }
     },
@@ -3365,49 +3365,49 @@
       "name": "CCTV-197",
       "type": "cctv",
       "regionId": "region-5",
-      "status": "maintenance",
-      "uptime": 98.39,
-      "temperature": 63.76,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "status": "offline",
+      "uptime": 90.36,
+      "temperature": 46.88,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.1,
-        "batteryLevel": 85,
-        "motionEvents": 43,
+        "energyUsage": 2.02,
+        "batteryLevel": 42,
+        "motionEvents": 14,
         "brightness": null
       }
     },
     {
       "id": "device-198",
-      "name": "SOLAR-198",
-      "type": "solar",
-      "regionId": "region-4",
-      "status": "online",
-      "uptime": 99.47,
-      "temperature": 55.37,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "name": "CCTV-198",
+      "type": "cctv",
+      "regionId": "region-3",
+      "status": "maintenance",
+      "uptime": 93.22,
+      "temperature": 46.98,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": 6.7,
-        "energyUsage": 2.98,
-        "batteryLevel": 10,
-        "motionEvents": null,
+        "powerOutput": null,
+        "energyUsage": 1.58,
+        "batteryLevel": 100,
+        "motionEvents": 31,
         "brightness": null
       }
     },
     {
       "id": "device-199",
-      "name": "CCTV-199",
-      "type": "cctv",
+      "name": "SOLAR-199",
+      "type": "solar",
       "regionId": "region-3",
-      "status": "offline",
-      "uptime": 88.35,
-      "temperature": 39.43,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "status": "maintenance",
+      "uptime": 86.27,
+      "temperature": 74.51,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
-        "powerOutput": null,
-        "energyUsage": 4.43,
-        "batteryLevel": 73,
-        "motionEvents": 3,
+        "powerOutput": 6.96,
+        "energyUsage": 2.4,
+        "batteryLevel": 23,
+        "motionEvents": null,
         "brightness": null
       }
     },
@@ -3415,483 +3415,595 @@
       "id": "device-200",
       "name": "CCTV-200",
       "type": "cctv",
-      "regionId": "region-4",
+      "regionId": "region-2",
       "status": "maintenance",
-      "uptime": 93.34,
-      "temperature": 28.53,
-      "lastPing": "2026-02-13T07:12:31.428Z",
+      "uptime": 97.17,
+      "temperature": 67.6,
+      "lastPing": "2026-02-13T14:06:55.373Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.34,
-        "batteryLevel": 86,
-        "motionEvents": 27,
+        "energyUsage": 2.27,
+        "batteryLevel": 53,
+        "motionEvents": 7,
         "brightness": null
       }
     }
   ],
   "alerts": [
     {
-      "id": "alert-device-1",
-      "deviceId": "device-1",
+      "id": "alert-device-6",
+      "deviceId": "device-6",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-2",
-      "deviceId": "device-2",
+      "id": "alert-device-9",
+      "deviceId": "device-9",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-4",
-      "deviceId": "device-4",
+      "id": "alert-device-13",
+      "deviceId": "device-13",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
-    },
-    {
-      "id": "alert-device-5",
-      "deviceId": "device-5",
-      "severity": "critical",
-      "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
-    },
-    {
-      "id": "alert-device-8",
-      "deviceId": "device-8",
-      "severity": "critical",
-      "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
-    },
-    {
-      "id": "alert-device-11",
-      "deviceId": "device-11",
-      "severity": "critical",
-      "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-14",
       "deviceId": "device-14",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-18",
-      "deviceId": "device-18",
+      "id": "alert-device-15",
+      "deviceId": "device-15",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-30",
-      "deviceId": "device-30",
+      "id": "alert-device-16",
+      "deviceId": "device-16",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-32",
-      "deviceId": "device-32",
+      "id": "alert-device-17",
+      "deviceId": "device-17",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-35",
-      "deviceId": "device-35",
+      "id": "alert-device-21",
+      "deviceId": "device-21",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-25",
+      "deviceId": "device-25",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-27",
+      "deviceId": "device-27",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-36",
+      "deviceId": "device-36",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-38",
       "deviceId": "device-38",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
-    },
-    {
-      "id": "alert-device-39",
-      "deviceId": "device-39",
-      "severity": "critical",
-      "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
-    },
-    {
-      "id": "alert-device-40",
-      "deviceId": "device-40",
-      "severity": "critical",
-      "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-42",
       "deviceId": "device-42",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-43",
+      "deviceId": "device-43",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-44",
       "deviceId": "device-44",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-46",
-      "deviceId": "device-46",
+      "id": "alert-device-45",
+      "deviceId": "device-45",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-47",
       "deviceId": "device-47",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-49",
       "deviceId": "device-49",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-53",
-      "deviceId": "device-53",
+      "id": "alert-device-52",
+      "deviceId": "device-52",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-54",
+      "deviceId": "device-54",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-57",
+      "deviceId": "device-57",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-58",
       "deviceId": "device-58",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-63",
+      "deviceId": "device-63",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-65",
       "deviceId": "device-65",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-66",
       "deviceId": "device-66",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-68",
+      "deviceId": "device-68",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-70",
       "deviceId": "device-70",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-72",
+      "deviceId": "device-72",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-74",
+      "deviceId": "device-74",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-75",
+      "deviceId": "device-75",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-76",
       "deviceId": "device-76",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-77",
+      "deviceId": "device-77",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-80",
       "deviceId": "device-80",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-86",
-      "deviceId": "device-86",
+      "id": "alert-device-82",
+      "deviceId": "device-82",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-84",
+      "deviceId": "device-84",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-87",
+      "deviceId": "device-87",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-88",
       "deviceId": "device-88",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-89",
       "deviceId": "device-89",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-93",
       "deviceId": "device-93",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-95",
       "deviceId": "device-95",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-97",
+      "deviceId": "device-97",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-99",
       "deviceId": "device-99",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-100",
       "deviceId": "device-100",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-104",
-      "deviceId": "device-104",
+      "id": "alert-device-102",
+      "deviceId": "device-102",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-108",
       "deviceId": "device-108",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-115",
-      "deviceId": "device-115",
+      "id": "alert-device-111",
+      "deviceId": "device-111",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-116",
-      "deviceId": "device-116",
+      "id": "alert-device-112",
+      "deviceId": "device-112",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
-    },
-    {
-      "id": "alert-device-117",
-      "deviceId": "device-117",
-      "severity": "critical",
-      "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
-    },
-    {
-      "id": "alert-device-118",
-      "deviceId": "device-118",
-      "severity": "critical",
-      "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-119",
       "deviceId": "device-119",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-122",
       "deviceId": "device-122",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-123",
       "deviceId": "device-123",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-124",
       "deviceId": "device-124",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-126",
       "deviceId": "device-126",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-128",
-      "deviceId": "device-128",
+      "id": "alert-device-127",
+      "deviceId": "device-127",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-129",
-      "deviceId": "device-129",
+      "id": "alert-device-130",
+      "deviceId": "device-130",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-133",
       "deviceId": "device-133",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-135",
-      "deviceId": "device-135",
+      "id": "alert-device-138",
+      "deviceId": "device-138",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-137",
-      "deviceId": "device-137",
+      "id": "alert-device-139",
+      "deviceId": "device-139",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-141",
-      "deviceId": "device-141",
+      "id": "alert-device-142",
+      "deviceId": "device-142",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
-    },
-    {
-      "id": "alert-device-143",
-      "deviceId": "device-143",
-      "severity": "critical",
-      "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-144",
       "deviceId": "device-144",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-148",
       "deviceId": "device-148",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-149",
-      "deviceId": "device-149",
+      "id": "alert-device-151",
+      "deviceId": "device-151",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-153",
-      "deviceId": "device-153",
+      "id": "alert-device-152",
+      "deviceId": "device-152",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-156",
+      "deviceId": "device-156",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-157",
+      "deviceId": "device-157",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-158",
       "deviceId": "device-158",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-162",
-      "deviceId": "device-162",
+      "id": "alert-device-160",
+      "deviceId": "device-160",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-163",
-      "deviceId": "device-163",
+      "id": "alert-device-167",
+      "deviceId": "device-167",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-164",
-      "deviceId": "device-164",
+      "id": "alert-device-169",
+      "deviceId": "device-169",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-168",
-      "deviceId": "device-168",
+      "id": "alert-device-171",
+      "deviceId": "device-171",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-174",
-      "deviceId": "device-174",
+      "id": "alert-device-173",
+      "deviceId": "device-173",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-178",
-      "deviceId": "device-178",
+      "id": "alert-device-176",
+      "deviceId": "device-176",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-182",
-      "deviceId": "device-182",
+      "id": "alert-device-179",
+      "deviceId": "device-179",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-180",
+      "deviceId": "device-180",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-183",
+      "deviceId": "device-183",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-185",
+      "deviceId": "device-185",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-186",
+      "deviceId": "device-186",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-187",
+      "deviceId": "device-187",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-188",
+      "deviceId": "device-188",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
       "id": "alert-device-191",
       "deviceId": "device-191",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
     },
     {
-      "id": "alert-device-199",
-      "deviceId": "device-199",
+      "id": "alert-device-195",
+      "deviceId": "device-195",
       "severity": "critical",
       "message": "Device is offline",
-      "createdAt": "2026-02-13T03:58:59.741Z"
+      "createdAt": "2026-02-13T14:06:55.373Z"
+    },
+    {
+      "id": "alert-device-197",
+      "deviceId": "device-197",
+      "severity": "critical",
+      "message": "Device is offline",
+      "createdAt": "2026-02-13T14:06:55.373Z"
     }
   ],
   "users": [],
   "analytics": {
     "totalDevices": 200,
-    "onlineDevices": 64,
-    "offlineDevices": 65,
-    "maintenanceDevices": 71,
-    "totalEnergyGenerated": 314.25
+    "onlineDevices": 65,
+    "offlineDevices": 81,
+    "maintenanceDevices": 54,
+    "totalEnergyGenerated": 371.71
   }
 }
