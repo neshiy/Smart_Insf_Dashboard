@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-02-13T07:12:16.401Z",
+  "generatedAt": "2026-02-13T07:12:31.428Z",
   "regions": [
     {
       "id": "region-1",
@@ -35,12 +35,12 @@
       "regionId": "region-3",
       "status": "offline",
       "uptime": 97.18,
-      "temperature": 42.08,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 26.46,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.54,
-        "batteryLevel": 27,
+        "energyUsage": 1.95,
+        "batteryLevel": 49,
         "motionEvents": null,
         "brightness": 21
       }
@@ -52,12 +52,12 @@
       "regionId": "region-4",
       "status": "offline",
       "uptime": 90.6,
-      "temperature": 20.73,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 47.88,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.94,
-        "batteryLevel": 47,
+        "energyUsage": 0.38,
+        "batteryLevel": 23,
         "motionEvents": null,
         "brightness": 48
       }
@@ -69,12 +69,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 94.41,
-      "temperature": 68.8,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 72.69,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.98,
-        "batteryLevel": 1,
+        "energyUsage": 1.58,
+        "batteryLevel": 75,
         "motionEvents": 9,
         "brightness": null
       }
@@ -86,12 +86,12 @@
       "regionId": "region-1",
       "status": "offline",
       "uptime": 99.25,
-      "temperature": 40.82,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 44.54,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.5,
-        "batteryLevel": 77,
+        "energyUsage": 2.39,
+        "batteryLevel": 59,
         "motionEvents": 43,
         "brightness": null
       }
@@ -103,12 +103,12 @@
       "regionId": "region-1",
       "status": "offline",
       "uptime": 89.49,
-      "temperature": 25.99,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 68.02,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.22,
-        "batteryLevel": 36,
+        "energyUsage": 3.36,
+        "batteryLevel": 76,
         "motionEvents": 40,
         "brightness": null
       }
@@ -120,12 +120,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 92.29,
-      "temperature": 23.61,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 38.72,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1,
-        "batteryLevel": 25,
+        "energyUsage": 3.21,
+        "batteryLevel": 38,
         "motionEvents": null,
         "brightness": 92
       }
@@ -137,12 +137,12 @@
       "regionId": "region-2",
       "status": "online",
       "uptime": 94.82,
-      "temperature": 21.67,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 43.18,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.2,
-        "batteryLevel": 44,
+        "energyUsage": 2.71,
+        "batteryLevel": 98,
         "motionEvents": 3,
         "brightness": null
       }
@@ -154,12 +154,12 @@
       "regionId": "region-3",
       "status": "offline",
       "uptime": 90.99,
-      "temperature": 76.3,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 79.12,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.64,
-        "batteryLevel": 11,
+        "energyUsage": 1.49,
+        "batteryLevel": 48,
         "motionEvents": 2,
         "brightness": null
       }
@@ -171,12 +171,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 94.83,
-      "temperature": 22.61,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 58.19,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.67,
-        "batteryLevel": 83,
+        "energyUsage": 2.35,
+        "batteryLevel": 10,
         "motionEvents": null,
         "brightness": 56
       }
@@ -188,12 +188,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 91.09,
-      "temperature": 34.05,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 55.68,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.28,
-        "batteryLevel": 65,
+        "energyUsage": 1.65,
+        "batteryLevel": 98,
         "motionEvents": null,
         "brightness": 23
       }
@@ -205,12 +205,12 @@
       "regionId": "region-1",
       "status": "offline",
       "uptime": 95.94,
-      "temperature": 22.88,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 48.61,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.96,
-        "batteryLevel": 68,
+        "energyUsage": 3.31,
+        "batteryLevel": 41,
         "motionEvents": 16,
         "brightness": null
       }
@@ -222,12 +222,12 @@
       "regionId": "region-1",
       "status": "online",
       "uptime": 90.45,
-      "temperature": 55.99,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 63.71,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.81,
-        "batteryLevel": 36,
+        "energyUsage": 1.95,
+        "batteryLevel": 60,
         "motionEvents": null,
         "brightness": 26
       }
@@ -239,12 +239,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 95.19,
-      "temperature": 51.92,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 44.75,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.25,
-        "batteryLevel": 21,
+        "energyUsage": 3.17,
+        "batteryLevel": 42,
         "motionEvents": 13,
         "brightness": null
       }
@@ -256,12 +256,12 @@
       "regionId": "region-1",
       "status": "offline",
       "uptime": 99.22,
-      "temperature": 28.07,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 48.57,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.88,
-        "batteryLevel": 87,
+        "energyUsage": 3.58,
+        "batteryLevel": 13,
         "motionEvents": 50,
         "brightness": null
       }
@@ -273,12 +273,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 97.25,
-      "temperature": 51.93,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 48.22,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.27,
-        "batteryLevel": 96,
+        "energyUsage": 1.5,
+        "batteryLevel": 85,
         "motionEvents": null,
         "brightness": 11
       }
@@ -290,12 +290,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 87.35,
-      "temperature": 33.47,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 68.46,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 1.98,
-        "energyUsage": 0.99,
-        "batteryLevel": 1,
+        "energyUsage": 0.32,
+        "batteryLevel": 33,
         "motionEvents": null,
         "brightness": null
       }
@@ -307,12 +307,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 89.45,
-      "temperature": 55.76,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 59.74,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.74,
-        "batteryLevel": 53,
+        "energyUsage": 0.76,
+        "batteryLevel": 66,
         "motionEvents": 9,
         "brightness": null
       }
@@ -324,12 +324,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 86.88,
-      "temperature": 31.55,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 59.22,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.23,
-        "batteryLevel": 35,
+        "energyUsage": 0.7,
+        "batteryLevel": 24,
         "motionEvents": 38,
         "brightness": null
       }
@@ -341,12 +341,12 @@
       "regionId": "region-2",
       "status": "online",
       "uptime": 95.3,
-      "temperature": 63.59,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 20.1,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 3.88,
-        "energyUsage": 4.65,
-        "batteryLevel": 98,
+        "energyUsage": 3.77,
+        "batteryLevel": 5,
         "motionEvents": null,
         "brightness": null
       }
@@ -358,12 +358,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 94.03,
-      "temperature": 51.83,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 63.91,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 6.57,
-        "energyUsage": 2.35,
-        "batteryLevel": 19,
+        "energyUsage": 3.16,
+        "batteryLevel": 87,
         "motionEvents": null,
         "brightness": null
       }
@@ -375,12 +375,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 97.34,
-      "temperature": 36.1,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 57.62,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.63,
-        "batteryLevel": 38,
+        "energyUsage": 3.13,
+        "batteryLevel": 82,
         "motionEvents": null,
         "brightness": 36
       }
@@ -392,12 +392,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 88.39,
-      "temperature": 21.43,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 71.4,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.22,
-        "batteryLevel": 89,
+        "energyUsage": 1.51,
+        "batteryLevel": 99,
         "motionEvents": 46,
         "brightness": null
       }
@@ -409,12 +409,12 @@
       "regionId": "region-1",
       "status": "online",
       "uptime": 99.85,
-      "temperature": 51.53,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 79.87,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.41,
-        "batteryLevel": 98,
+        "energyUsage": 2.33,
+        "batteryLevel": 36,
         "motionEvents": 47,
         "brightness": null
       }
@@ -426,12 +426,12 @@
       "regionId": "region-4",
       "status": "maintenance",
       "uptime": 98.22,
-      "temperature": 72.36,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 53.52,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.9,
-        "batteryLevel": 53,
+        "energyUsage": 3.2,
+        "batteryLevel": 32,
         "motionEvents": null,
         "brightness": 4
       }
@@ -443,12 +443,12 @@
       "regionId": "region-1",
       "status": "online",
       "uptime": 91.58,
-      "temperature": 72.03,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 60.27,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 9.6,
-        "energyUsage": 0.85,
-        "batteryLevel": 16,
+        "energyUsage": 0.66,
+        "batteryLevel": 47,
         "motionEvents": null,
         "brightness": null
       }
@@ -460,12 +460,12 @@
       "regionId": "region-4",
       "status": "online",
       "uptime": 94.83,
-      "temperature": 60.02,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 58.11,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.44,
-        "batteryLevel": 37,
+        "energyUsage": 4.56,
+        "batteryLevel": 62,
         "motionEvents": 14,
         "brightness": null
       }
@@ -477,12 +477,12 @@
       "regionId": "region-1",
       "status": "online",
       "uptime": 92.18,
-      "temperature": 69.13,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 79.21,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.02,
-        "batteryLevel": 93,
+        "energyUsage": 0.2,
+        "batteryLevel": 52,
         "motionEvents": 31,
         "brightness": null
       }
@@ -494,12 +494,12 @@
       "regionId": "region-1",
       "status": "online",
       "uptime": 92.27,
-      "temperature": 73.6,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 35.54,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.12,
-        "batteryLevel": 47,
+        "energyUsage": 4.39,
+        "batteryLevel": 96,
         "motionEvents": 18,
         "brightness": null
       }
@@ -511,12 +511,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 92.99,
-      "temperature": 79.2,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 32.06,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 6.98,
-        "energyUsage": 4.84,
-        "batteryLevel": 24,
+        "energyUsage": 0.91,
+        "batteryLevel": 67,
         "motionEvents": null,
         "brightness": null
       }
@@ -528,12 +528,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 91.91,
-      "temperature": 35.93,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 37.92,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.62,
-        "batteryLevel": 63,
+        "energyUsage": 1.93,
+        "batteryLevel": 36,
         "motionEvents": null,
         "brightness": 45
       }
@@ -545,12 +545,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 93.96,
-      "temperature": 21.18,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 65.11,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 9.62,
-        "energyUsage": 3.97,
-        "batteryLevel": 30,
+        "energyUsage": 4.42,
+        "batteryLevel": 73,
         "motionEvents": null,
         "brightness": null
       }
@@ -562,12 +562,12 @@
       "regionId": "region-3",
       "status": "offline",
       "uptime": 92.73,
-      "temperature": 28.57,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 28.95,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 4.86,
-        "energyUsage": 1.86,
-        "batteryLevel": 55,
+        "energyUsage": 1.88,
+        "batteryLevel": 45,
         "motionEvents": null,
         "brightness": null
       }
@@ -579,12 +579,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 87.96,
-      "temperature": 78.05,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 77.28,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 8.41,
-        "energyUsage": 1.02,
-        "batteryLevel": 43,
+        "energyUsage": 4.81,
+        "batteryLevel": 91,
         "motionEvents": null,
         "brightness": null
       }
@@ -596,12 +596,12 @@
       "regionId": "region-5",
       "status": "online",
       "uptime": 96.45,
-      "temperature": 61.85,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 58.6,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.03,
-        "batteryLevel": 69,
+        "energyUsage": 4.94,
+        "batteryLevel": 26,
         "motionEvents": null,
         "brightness": 83
       }
@@ -613,12 +613,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 85.19,
-      "temperature": 50.44,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 37.32,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 8.04,
-        "energyUsage": 2.55,
-        "batteryLevel": 82,
+        "energyUsage": 2.71,
+        "batteryLevel": 41,
         "motionEvents": null,
         "brightness": null
       }
@@ -630,12 +630,12 @@
       "regionId": "region-4",
       "status": "maintenance",
       "uptime": 92.14,
-      "temperature": 27.78,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 39.93,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 1.39,
-        "energyUsage": 1.43,
-        "batteryLevel": 93,
+        "energyUsage": 4.03,
+        "batteryLevel": 46,
         "motionEvents": null,
         "brightness": null
       }
@@ -647,12 +647,12 @@
       "regionId": "region-4",
       "status": "online",
       "uptime": 93.23,
-      "temperature": 20.97,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 46.12,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.91,
-        "batteryLevel": 35,
+        "energyUsage": 1.56,
+        "batteryLevel": 94,
         "motionEvents": 38,
         "brightness": null
       }
@@ -664,12 +664,12 @@
       "regionId": "region-3",
       "status": "offline",
       "uptime": 99.31,
-      "temperature": 60.17,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 71.27,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.32,
-        "batteryLevel": 79,
+        "energyUsage": 1.77,
+        "batteryLevel": 33,
         "motionEvents": null,
         "brightness": 11
       }
@@ -681,12 +681,12 @@
       "regionId": "region-4",
       "status": "offline",
       "uptime": 96.7,
-      "temperature": 44.1,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 78.54,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 6.89,
-        "energyUsage": 1.38,
-        "batteryLevel": 12,
+        "energyUsage": 3.31,
+        "batteryLevel": 0,
         "motionEvents": null,
         "brightness": null
       }
@@ -698,12 +698,12 @@
       "regionId": "region-1",
       "status": "offline",
       "uptime": 99.16,
-      "temperature": 40.15,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 34.01,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.45,
-        "batteryLevel": 65,
+        "energyUsage": 2.77,
+        "batteryLevel": 3,
         "motionEvents": null,
         "brightness": 57
       }
@@ -715,12 +715,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 95.53,
-      "temperature": 56.8,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 38.34,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.51,
-        "batteryLevel": 84,
+        "energyUsage": 3.13,
+        "batteryLevel": 40,
         "motionEvents": null,
         "brightness": 17
       }
@@ -732,12 +732,12 @@
       "regionId": "region-4",
       "status": "offline",
       "uptime": 86.33,
-      "temperature": 50.69,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 27,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 6.55,
-        "energyUsage": 1.61,
-        "batteryLevel": 17,
+        "energyUsage": 3.95,
+        "batteryLevel": 96,
         "motionEvents": null,
         "brightness": null
       }
@@ -749,11 +749,11 @@
       "regionId": "region-4",
       "status": "maintenance",
       "uptime": 86.37,
-      "temperature": 31.6,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 79.28,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 3.18,
-        "energyUsage": 3.92,
+        "energyUsage": 4.87,
         "batteryLevel": 33,
         "motionEvents": null,
         "brightness": null
@@ -766,12 +766,12 @@
       "regionId": "region-5",
       "status": "offline",
       "uptime": 90.43,
-      "temperature": 54.77,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 32.28,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.08,
-        "batteryLevel": 38,
+        "energyUsage": 3.04,
+        "batteryLevel": 25,
         "motionEvents": 26,
         "brightness": null
       }
@@ -783,12 +783,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 91.9,
-      "temperature": 43.12,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 41.56,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.83,
-        "batteryLevel": 19,
+        "energyUsage": 0.01,
+        "batteryLevel": 87,
         "motionEvents": null,
         "brightness": 68
       }
@@ -800,12 +800,12 @@
       "regionId": "region-1",
       "status": "offline",
       "uptime": 99.65,
-      "temperature": 43.52,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 54.58,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.5,
-        "batteryLevel": 7,
+        "energyUsage": 3.11,
+        "batteryLevel": 49,
         "motionEvents": null,
         "brightness": 0
       }
@@ -817,12 +817,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 89.8,
-      "temperature": 66.71,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 74.6,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.22,
-        "batteryLevel": 31,
+        "energyUsage": 2.04,
+        "batteryLevel": 81,
         "motionEvents": 4,
         "brightness": null
       }
@@ -834,12 +834,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 92.78,
-      "temperature": 55.25,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 30.24,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 4.32,
-        "energyUsage": 0.1,
-        "batteryLevel": 1,
+        "energyUsage": 4.7,
+        "batteryLevel": 61,
         "motionEvents": null,
         "brightness": null
       }
@@ -851,12 +851,12 @@
       "regionId": "region-4",
       "status": "offline",
       "uptime": 95.69,
-      "temperature": 35.89,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 30.02,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.67,
-        "batteryLevel": 36,
+        "energyUsage": 4.15,
+        "batteryLevel": 66,
         "motionEvents": null,
         "brightness": 48
       }
@@ -868,12 +868,12 @@
       "regionId": "region-1",
       "status": "maintenance",
       "uptime": 95.33,
-      "temperature": 39.9,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 56.56,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.26,
-        "batteryLevel": 29,
+        "energyUsage": 3.92,
+        "batteryLevel": 13,
         "motionEvents": null,
         "brightness": 7
       }
@@ -885,12 +885,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 85.32,
-      "temperature": 78.18,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 68.2,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 9.53,
-        "energyUsage": 2.65,
-        "batteryLevel": 72,
+        "energyUsage": 1.38,
+        "batteryLevel": 40,
         "motionEvents": null,
         "brightness": null
       }
@@ -902,12 +902,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 96.76,
-      "temperature": 24.18,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 61.67,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 3.48,
-        "energyUsage": 3.82,
-        "batteryLevel": 9,
+        "energyUsage": 0.45,
+        "batteryLevel": 22,
         "motionEvents": null,
         "brightness": null
       }
@@ -919,12 +919,12 @@
       "regionId": "region-5",
       "status": "offline",
       "uptime": 97.96,
-      "temperature": 22.19,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 24.12,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 1.51,
-        "energyUsage": 2.11,
-        "batteryLevel": 20,
+        "energyUsage": 1.75,
+        "batteryLevel": 98,
         "motionEvents": null,
         "brightness": null
       }
@@ -936,12 +936,12 @@
       "regionId": "region-2",
       "status": "online",
       "uptime": 89.72,
-      "temperature": 36.4,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 35.24,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 1.11,
-        "energyUsage": 0.81,
-        "batteryLevel": 36,
+        "energyUsage": 1.97,
+        "batteryLevel": 12,
         "motionEvents": null,
         "brightness": null
       }
@@ -953,12 +953,12 @@
       "regionId": "region-2",
       "status": "online",
       "uptime": 90,
-      "temperature": 59.86,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 78.98,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.8,
-        "batteryLevel": 72,
+        "energyUsage": 1.07,
+        "batteryLevel": 68,
         "motionEvents": null,
         "brightness": 27
       }
@@ -970,12 +970,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 92.48,
-      "temperature": 52.19,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 25.66,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.06,
-        "batteryLevel": 47,
+        "energyUsage": 4.41,
+        "batteryLevel": 95,
         "motionEvents": null,
         "brightness": 1
       }
@@ -987,12 +987,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 86.34,
-      "temperature": 44.69,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 77.3,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 4.95,
-        "energyUsage": 0.76,
-        "batteryLevel": 22,
+        "energyUsage": 1.65,
+        "batteryLevel": 81,
         "motionEvents": null,
         "brightness": null
       }
@@ -1004,12 +1004,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 88.82,
-      "temperature": 26.03,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 60.65,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": 7.08,
-        "energyUsage": 0.54,
-        "batteryLevel": 8,
+        "energyUsage": 4.74,
+        "batteryLevel": 14,
         "motionEvents": null,
         "brightness": null
       }
@@ -1021,12 +1021,12 @@
       "regionId": "region-1",
       "status": "maintenance",
       "uptime": 98.96,
-      "temperature": 39.35,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 51.71,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.83,
-        "batteryLevel": 5,
+        "energyUsage": 3.1,
+        "batteryLevel": 8,
         "motionEvents": null,
         "brightness": 15
       }
@@ -1038,12 +1038,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 98.44,
-      "temperature": 57.7,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 26.02,
+      "lastPing": "2026-02-13T07:12:31.427Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.79,
-        "batteryLevel": 19,
+        "energyUsage": 4.84,
+        "batteryLevel": 91,
         "motionEvents": null,
         "brightness": 63
       }
@@ -1055,12 +1055,12 @@
       "regionId": "region-4",
       "status": "maintenance",
       "uptime": 90.11,
-      "temperature": 47.66,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 78.45,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.52,
-        "batteryLevel": 44,
+        "energyUsage": 4.37,
+        "batteryLevel": 80,
         "motionEvents": 11,
         "brightness": null
       }
@@ -1072,12 +1072,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 87.89,
-      "temperature": 53.01,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 64.62,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.12,
-        "batteryLevel": 63,
+        "energyUsage": 0.13,
+        "batteryLevel": 85,
         "motionEvents": 8,
         "brightness": null
       }
@@ -1089,12 +1089,12 @@
       "regionId": "region-1",
       "status": "maintenance",
       "uptime": 98.75,
-      "temperature": 35,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 78.7,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.28,
-        "batteryLevel": 10,
+        "energyUsage": 3.57,
+        "batteryLevel": 32,
         "motionEvents": 14,
         "brightness": null
       }
@@ -1106,12 +1106,12 @@
       "regionId": "region-4",
       "status": "online",
       "uptime": 95.6,
-      "temperature": 61.73,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 30.65,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.13,
-        "batteryLevel": 1,
+        "energyUsage": 4.96,
+        "batteryLevel": 68,
         "motionEvents": null,
         "brightness": 0
       }
@@ -1123,12 +1123,12 @@
       "regionId": "region-5",
       "status": "offline",
       "uptime": 90.32,
-      "temperature": 65.33,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 45.04,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 4.56,
-        "energyUsage": 1.34,
-        "batteryLevel": 18,
+        "energyUsage": 4.31,
+        "batteryLevel": 22,
         "motionEvents": null,
         "brightness": null
       }
@@ -1140,12 +1140,12 @@
       "regionId": "region-3",
       "status": "offline",
       "uptime": 85.85,
-      "temperature": 39.76,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 54.28,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.28,
-        "batteryLevel": 70,
+        "energyUsage": 0.96,
+        "batteryLevel": 63,
         "motionEvents": null,
         "brightness": 47
       }
@@ -1157,12 +1157,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 86.87,
-      "temperature": 26.06,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 77.22,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.73,
-        "batteryLevel": 29,
+        "energyUsage": 3.31,
+        "batteryLevel": 33,
         "motionEvents": null,
         "brightness": 53
       }
@@ -1174,12 +1174,12 @@
       "regionId": "region-4",
       "status": "maintenance",
       "uptime": 92.2,
-      "temperature": 29.68,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 31.69,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 6.13,
-        "energyUsage": 1.3,
-        "batteryLevel": 59,
+        "energyUsage": 3.69,
+        "batteryLevel": 97,
         "motionEvents": null,
         "brightness": null
       }
@@ -1191,12 +1191,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 91.27,
-      "temperature": 31.02,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 53.07,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.64,
-        "batteryLevel": 63,
+        "energyUsage": 2.04,
+        "batteryLevel": 88,
         "motionEvents": null,
         "brightness": 17
       }
@@ -1208,12 +1208,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 87.98,
-      "temperature": 43.01,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 25.16,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.86,
-        "batteryLevel": 44,
+        "energyUsage": 4.68,
+        "batteryLevel": 89,
         "motionEvents": 50,
         "brightness": null
       }
@@ -1225,12 +1225,12 @@
       "regionId": "region-5",
       "status": "online",
       "uptime": 87.3,
-      "temperature": 47.76,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 59.71,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.81,
-        "batteryLevel": 98,
+        "energyUsage": 1.88,
+        "batteryLevel": 75,
         "motionEvents": null,
         "brightness": 6
       }
@@ -1242,12 +1242,12 @@
       "regionId": "region-1",
       "status": "maintenance",
       "uptime": 92.01,
-      "temperature": 58.03,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 60.96,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.12,
-        "batteryLevel": 5,
+        "energyUsage": 0.62,
+        "batteryLevel": 71,
         "motionEvents": null,
         "brightness": 71
       }
@@ -1259,12 +1259,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 92.81,
-      "temperature": 20.57,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 65.55,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.66,
-        "batteryLevel": 40,
+        "energyUsage": 3.18,
+        "batteryLevel": 67,
         "motionEvents": 15,
         "brightness": null
       }
@@ -1276,12 +1276,12 @@
       "regionId": "region-1",
       "status": "maintenance",
       "uptime": 87.35,
-      "temperature": 27.24,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 28.89,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 3.91,
-        "energyUsage": 2.8,
-        "batteryLevel": 73,
+        "energyUsage": 0.52,
+        "batteryLevel": 2,
         "motionEvents": null,
         "brightness": null
       }
@@ -1293,12 +1293,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 89.07,
-      "temperature": 56.51,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 56.5,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.22,
-        "batteryLevel": 54,
+        "energyUsage": 0.03,
+        "batteryLevel": 96,
         "motionEvents": null,
         "brightness": 14
       }
@@ -1310,12 +1310,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 98.65,
-      "temperature": 45.08,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 72.15,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 4.54,
-        "energyUsage": 0.01,
-        "batteryLevel": 1,
+        "energyUsage": 4.15,
+        "batteryLevel": 67,
         "motionEvents": null,
         "brightness": null
       }
@@ -1327,12 +1327,12 @@
       "regionId": "region-1",
       "status": "online",
       "uptime": 90.14,
-      "temperature": 51.31,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 31.96,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 7.66,
-        "energyUsage": 1.27,
-        "batteryLevel": 4,
+        "energyUsage": 4.93,
+        "batteryLevel": 29,
         "motionEvents": null,
         "brightness": null
       }
@@ -1344,12 +1344,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 97.64,
-      "temperature": 58.61,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 49.5,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.76,
-        "batteryLevel": 37,
+        "energyUsage": 4.26,
+        "batteryLevel": 82,
         "motionEvents": null,
         "brightness": 29
       }
@@ -1361,12 +1361,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 98.23,
-      "temperature": 65.35,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 61.46,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.26,
-        "batteryLevel": 58,
+        "energyUsage": 0.28,
+        "batteryLevel": 61,
         "motionEvents": 47,
         "brightness": null
       }
@@ -1378,12 +1378,12 @@
       "regionId": "region-4",
       "status": "offline",
       "uptime": 95.54,
-      "temperature": 30.89,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 21.07,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.64,
-        "batteryLevel": 66,
+        "energyUsage": 2.16,
+        "batteryLevel": 1,
         "motionEvents": null,
         "brightness": 1
       }
@@ -1395,12 +1395,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 96.41,
-      "temperature": 29,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 48.44,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.99,
-        "batteryLevel": 11,
+        "energyUsage": 3.7,
+        "batteryLevel": 78,
         "motionEvents": null,
         "brightness": 42
       }
@@ -1412,12 +1412,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 90.98,
-      "temperature": 25.31,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 55.22,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.72,
-        "batteryLevel": 55,
+        "energyUsage": 0.41,
+        "batteryLevel": 42,
         "motionEvents": null,
         "brightness": 46
       }
@@ -1429,12 +1429,12 @@
       "regionId": "region-2",
       "status": "online",
       "uptime": 97.29,
-      "temperature": 65.33,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 74.15,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.78,
-        "batteryLevel": 9,
+        "energyUsage": 2.97,
+        "batteryLevel": 26,
         "motionEvents": null,
         "brightness": 46
       }
@@ -1446,12 +1446,12 @@
       "regionId": "region-5",
       "status": "online",
       "uptime": 99.85,
-      "temperature": 79.62,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 25.23,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 2.12,
-        "energyUsage": 0.27,
-        "batteryLevel": 2,
+        "energyUsage": 4.34,
+        "batteryLevel": 90,
         "motionEvents": null,
         "brightness": null
       }
@@ -1463,12 +1463,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 94.53,
-      "temperature": 60.74,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 69.72,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.37,
-        "batteryLevel": 75,
+        "energyUsage": 2.9,
+        "batteryLevel": 36,
         "motionEvents": 21,
         "brightness": null
       }
@@ -1480,12 +1480,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 92.06,
-      "temperature": 76.75,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 65.64,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.04,
-        "batteryLevel": 85,
+        "energyUsage": 0.17,
+        "batteryLevel": 63,
         "motionEvents": 33,
         "brightness": null
       }
@@ -1497,12 +1497,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 96.96,
-      "temperature": 30.36,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 43.51,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 2.24,
-        "energyUsage": 4.74,
-        "batteryLevel": 23,
+        "energyUsage": 4.57,
+        "batteryLevel": 94,
         "motionEvents": null,
         "brightness": null
       }
@@ -1514,12 +1514,12 @@
       "regionId": "region-3",
       "status": "offline",
       "uptime": 90.67,
-      "temperature": 66.12,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 76.31,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.38,
-        "batteryLevel": 83,
+        "energyUsage": 0.95,
+        "batteryLevel": 68,
         "motionEvents": 14,
         "brightness": null
       }
@@ -1531,12 +1531,12 @@
       "regionId": "region-3",
       "status": "offline",
       "uptime": 96,
-      "temperature": 77.42,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 67.76,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.01,
-        "batteryLevel": 32,
+        "energyUsage": 2.56,
+        "batteryLevel": 6,
         "motionEvents": 28,
         "brightness": null
       }
@@ -1548,12 +1548,12 @@
       "regionId": "region-2",
       "status": "online",
       "uptime": 96.02,
-      "temperature": 28.32,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 71.44,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.78,
-        "batteryLevel": 48,
+        "energyUsage": 1.48,
+        "batteryLevel": 73,
         "motionEvents": 26,
         "brightness": null
       }
@@ -1565,12 +1565,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 88.68,
-      "temperature": 33.7,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 64.99,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.22,
-        "batteryLevel": 65,
+        "energyUsage": 3.52,
+        "batteryLevel": 70,
         "motionEvents": 27,
         "brightness": null
       }
@@ -1582,12 +1582,12 @@
       "regionId": "region-4",
       "status": "online",
       "uptime": 98.85,
-      "temperature": 62.98,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 33.03,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.49,
-        "batteryLevel": 77,
+        "energyUsage": 0.72,
+        "batteryLevel": 9,
         "motionEvents": 43,
         "brightness": null
       }
@@ -1599,12 +1599,12 @@
       "regionId": "region-3",
       "status": "offline",
       "uptime": 91.6,
-      "temperature": 78.36,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 42.16,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 2.03,
-        "energyUsage": 3.77,
-        "batteryLevel": 39,
+        "energyUsage": 0.02,
+        "batteryLevel": 40,
         "motionEvents": null,
         "brightness": null
       }
@@ -1616,12 +1616,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 99.46,
-      "temperature": 76.87,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 47.38,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.8,
-        "batteryLevel": 18,
+        "energyUsage": 3.45,
+        "batteryLevel": 38,
         "motionEvents": null,
         "brightness": 76
       }
@@ -1633,12 +1633,12 @@
       "regionId": "region-4",
       "status": "offline",
       "uptime": 92.58,
-      "temperature": 28.44,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 55.79,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 4.89,
-        "energyUsage": 1.12,
-        "batteryLevel": 93,
+        "energyUsage": 2.15,
+        "batteryLevel": 54,
         "motionEvents": null,
         "brightness": null
       }
@@ -1650,12 +1650,12 @@
       "regionId": "region-4",
       "status": "maintenance",
       "uptime": 85.01,
-      "temperature": 39.05,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 66.48,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 3.17,
-        "energyUsage": 0.49,
-        "batteryLevel": 26,
+        "energyUsage": 4.79,
+        "batteryLevel": 20,
         "motionEvents": null,
         "brightness": null
       }
@@ -1667,12 +1667,12 @@
       "regionId": "region-2",
       "status": "online",
       "uptime": 90.05,
-      "temperature": 62.09,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 78.74,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.01,
-        "batteryLevel": 71,
+        "energyUsage": 0.71,
+        "batteryLevel": 89,
         "motionEvents": 31,
         "brightness": null
       }
@@ -1684,12 +1684,12 @@
       "regionId": "region-1",
       "status": "online",
       "uptime": 88.78,
-      "temperature": 52.16,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 59.55,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.2,
-        "batteryLevel": 8,
+        "energyUsage": 3,
+        "batteryLevel": 87,
         "motionEvents": null,
         "brightness": 40
       }
@@ -1701,12 +1701,12 @@
       "regionId": "region-5",
       "status": "offline",
       "uptime": 93.28,
-      "temperature": 76.7,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 40.77,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 7.92,
-        "energyUsage": 2.47,
-        "batteryLevel": 92,
+        "energyUsage": 1.12,
+        "batteryLevel": 65,
         "motionEvents": null,
         "brightness": null
       }
@@ -1718,12 +1718,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 93.32,
-      "temperature": 35.12,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 75.16,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.06,
-        "batteryLevel": 58,
+        "energyUsage": 3.05,
+        "batteryLevel": 40,
         "motionEvents": null,
         "brightness": 66
       }
@@ -1735,12 +1735,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 97.13,
-      "temperature": 79.02,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 42.9,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.47,
-        "batteryLevel": 99,
+        "energyUsage": 2.06,
+        "batteryLevel": 11,
         "motionEvents": null,
         "brightness": 61
       }
@@ -1752,12 +1752,12 @@
       "regionId": "region-5",
       "status": "online",
       "uptime": 90.75,
-      "temperature": 61.78,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 46.97,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.4,
-        "batteryLevel": 6,
+        "energyUsage": 4.84,
+        "batteryLevel": 9,
         "motionEvents": null,
         "brightness": 77
       }
@@ -1769,12 +1769,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 92.85,
-      "temperature": 51.63,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 44.89,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.51,
-        "batteryLevel": 27,
+        "energyUsage": 3.11,
+        "batteryLevel": 3,
         "motionEvents": 43,
         "brightness": null
       }
@@ -1786,12 +1786,12 @@
       "regionId": "region-5",
       "status": "offline",
       "uptime": 96.05,
-      "temperature": 68.17,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 60.03,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.15,
-        "batteryLevel": 6,
+        "energyUsage": 4.58,
+        "batteryLevel": 45,
         "motionEvents": null,
         "brightness": 3
       }
@@ -1803,12 +1803,12 @@
       "regionId": "region-1",
       "status": "online",
       "uptime": 86.05,
-      "temperature": 26.05,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 58.94,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.25,
-        "batteryLevel": 9,
+        "energyUsage": 2.74,
+        "batteryLevel": 2,
         "motionEvents": 32,
         "brightness": null
       }
@@ -1820,12 +1820,12 @@
       "regionId": "region-5",
       "status": "online",
       "uptime": 86.09,
-      "temperature": 47.17,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 56.91,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.33,
-        "batteryLevel": 88,
+        "energyUsage": 4.88,
+        "batteryLevel": 74,
         "motionEvents": null,
         "brightness": 33
       }
@@ -1837,12 +1837,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 87.86,
-      "temperature": 33.34,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 58.56,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 4.24,
-        "energyUsage": 2.61,
-        "batteryLevel": 23,
+        "energyUsage": 3.72,
+        "batteryLevel": 89,
         "motionEvents": null,
         "brightness": null
       }
@@ -1854,12 +1854,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 89.02,
-      "temperature": 63.01,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 68.87,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.65,
-        "batteryLevel": 49,
+        "energyUsage": 3.23,
+        "batteryLevel": 89,
         "motionEvents": 17,
         "brightness": null
       }
@@ -1871,12 +1871,12 @@
       "regionId": "region-1",
       "status": "online",
       "uptime": 97.03,
-      "temperature": 61.21,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 51.52,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.07,
-        "batteryLevel": 21,
+        "energyUsage": 4.46,
+        "batteryLevel": 61,
         "motionEvents": null,
         "brightness": 93
       }
@@ -1888,12 +1888,12 @@
       "regionId": "region-1",
       "status": "online",
       "uptime": 92.74,
-      "temperature": 49.45,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 68.14,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 6.65,
-        "energyUsage": 1.34,
-        "batteryLevel": 98,
+        "energyUsage": 2.8,
+        "batteryLevel": 25,
         "motionEvents": null,
         "brightness": null
       }
@@ -1905,12 +1905,12 @@
       "regionId": "region-5",
       "status": "online",
       "uptime": 92.59,
-      "temperature": 32.63,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 70.33,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 3.58,
-        "energyUsage": 1.27,
-        "batteryLevel": 96,
+        "energyUsage": 0.49,
+        "batteryLevel": 1,
         "motionEvents": null,
         "brightness": null
       }
@@ -1922,12 +1922,12 @@
       "regionId": "region-4",
       "status": "maintenance",
       "uptime": 87.47,
-      "temperature": 47.71,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 37.54,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.08,
-        "batteryLevel": 9,
+        "energyUsage": 1.2,
+        "batteryLevel": 94,
         "motionEvents": null,
         "brightness": 63
       }
@@ -1939,12 +1939,12 @@
       "regionId": "region-5",
       "status": "online",
       "uptime": 98.66,
-      "temperature": 43.12,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 59.05,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.62,
-        "batteryLevel": 9,
+        "energyUsage": 0.49,
+        "batteryLevel": 12,
         "motionEvents": null,
         "brightness": 55
       }
@@ -1956,12 +1956,12 @@
       "regionId": "region-1",
       "status": "online",
       "uptime": 95.17,
-      "temperature": 54.41,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 41.43,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.13,
-        "batteryLevel": 56,
+        "energyUsage": 1.51,
+        "batteryLevel": 52,
         "motionEvents": null,
         "brightness": 17
       }
@@ -1973,12 +1973,12 @@
       "regionId": "region-3",
       "status": "offline",
       "uptime": 89.6,
-      "temperature": 29.52,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 37.87,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 2.24,
-        "energyUsage": 3.49,
-        "batteryLevel": 33,
+        "energyUsage": 0.44,
+        "batteryLevel": 54,
         "motionEvents": null,
         "brightness": null
       }
@@ -1990,12 +1990,12 @@
       "regionId": "region-4",
       "status": "offline",
       "uptime": 89.24,
-      "temperature": 46.64,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 34.32,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.68,
-        "batteryLevel": 99,
+        "energyUsage": 1.77,
+        "batteryLevel": 31,
         "motionEvents": null,
         "brightness": 12
       }
@@ -2007,12 +2007,12 @@
       "regionId": "region-4",
       "status": "offline",
       "uptime": 96.38,
-      "temperature": 58.29,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 76.55,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.81,
-        "batteryLevel": 85,
+        "energyUsage": 0.01,
+        "batteryLevel": 3,
         "motionEvents": null,
         "brightness": 34
       }
@@ -2024,12 +2024,12 @@
       "regionId": "region-1",
       "status": "offline",
       "uptime": 98.41,
-      "temperature": 61.89,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 69.65,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 1.26,
-        "energyUsage": 4.15,
-        "batteryLevel": 16,
+        "energyUsage": 4.88,
+        "batteryLevel": 32,
         "motionEvents": null,
         "brightness": null
       }
@@ -2041,12 +2041,12 @@
       "regionId": "region-1",
       "status": "offline",
       "uptime": 96.73,
-      "temperature": 27.96,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 55.31,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.25,
-        "batteryLevel": 22,
+        "energyUsage": 1.88,
+        "batteryLevel": 25,
         "motionEvents": 5,
         "brightness": null
       }
@@ -2058,12 +2058,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 98.74,
-      "temperature": 33.56,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 52.71,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.25,
-        "batteryLevel": 11,
+        "energyUsage": 4.12,
+        "batteryLevel": 85,
         "motionEvents": null,
         "brightness": 42
       }
@@ -2075,12 +2075,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 98.66,
-      "temperature": 40.74,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 35.68,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.26,
-        "batteryLevel": 84,
+        "energyUsage": 4.03,
+        "batteryLevel": 20,
         "motionEvents": 13,
         "brightness": null
       }
@@ -2092,12 +2092,12 @@
       "regionId": "region-4",
       "status": "offline",
       "uptime": 97.47,
-      "temperature": 48.95,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 51.4,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.97,
-        "batteryLevel": 80,
+        "energyUsage": 0.3,
+        "batteryLevel": 69,
         "motionEvents": 40,
         "brightness": null
       }
@@ -2109,12 +2109,12 @@
       "regionId": "region-1",
       "status": "offline",
       "uptime": 96.5,
-      "temperature": 45.48,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 48,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.87,
-        "batteryLevel": 39,
+        "energyUsage": 2.13,
+        "batteryLevel": 30,
         "motionEvents": 43,
         "brightness": null
       }
@@ -2126,12 +2126,12 @@
       "regionId": "region-1",
       "status": "offline",
       "uptime": 94.57,
-      "temperature": 32.5,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 68.78,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 4.13,
-        "energyUsage": 2.29,
-        "batteryLevel": 82,
+        "energyUsage": 4.78,
+        "batteryLevel": 4,
         "motionEvents": null,
         "brightness": null
       }
@@ -2143,12 +2143,12 @@
       "regionId": "region-2",
       "status": "online",
       "uptime": 88.26,
-      "temperature": 73.55,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 33.22,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.25,
-        "batteryLevel": 8,
+        "energyUsage": 3.65,
+        "batteryLevel": 9,
         "motionEvents": null,
         "brightness": 11
       }
@@ -2160,12 +2160,12 @@
       "regionId": "region-5",
       "status": "offline",
       "uptime": 98.69,
-      "temperature": 30.99,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 40.86,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.49,
-        "batteryLevel": 87,
+        "energyUsage": 3.15,
+        "batteryLevel": 23,
         "motionEvents": null,
         "brightness": 70
       }
@@ -2177,12 +2177,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 95.53,
-      "temperature": 30.53,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 52.3,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.19,
-        "batteryLevel": 87,
+        "energyUsage": 3.07,
+        "batteryLevel": 40,
         "motionEvents": 21,
         "brightness": null
       }
@@ -2194,12 +2194,12 @@
       "regionId": "region-1",
       "status": "offline",
       "uptime": 94.1,
-      "temperature": 45.54,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 53.19,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.52,
-        "batteryLevel": 1,
+        "energyUsage": 2.06,
+        "batteryLevel": 17,
         "motionEvents": null,
         "brightness": 27
       }
@@ -2211,12 +2211,12 @@
       "regionId": "region-4",
       "status": "offline",
       "uptime": 93.78,
-      "temperature": 60.39,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 71.95,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 3.43,
-        "energyUsage": 2.14,
-        "batteryLevel": 66,
+        "energyUsage": 0.76,
+        "batteryLevel": 57,
         "motionEvents": null,
         "brightness": null
       }
@@ -2228,12 +2228,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 91.26,
-      "temperature": 62.54,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 71.4,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 8.44,
-        "energyUsage": 3.49,
-        "batteryLevel": 46,
+        "energyUsage": 2.53,
+        "batteryLevel": 74,
         "motionEvents": null,
         "brightness": null
       }
@@ -2245,12 +2245,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 98.58,
-      "temperature": 39.03,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 76.94,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.25,
-        "batteryLevel": 96,
+        "energyUsage": 2.35,
+        "batteryLevel": 92,
         "motionEvents": null,
         "brightness": 6
       }
@@ -2262,12 +2262,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 91.27,
-      "temperature": 61.07,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 54.84,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 3.12,
-        "energyUsage": 4.99,
-        "batteryLevel": 83,
+        "energyUsage": 2.71,
+        "batteryLevel": 22,
         "motionEvents": null,
         "brightness": null
       }
@@ -2279,12 +2279,12 @@
       "regionId": "region-1",
       "status": "offline",
       "uptime": 95.68,
-      "temperature": 38.23,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 64.05,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.79,
-        "batteryLevel": 73,
+        "energyUsage": 0.57,
+        "batteryLevel": 70,
         "motionEvents": 27,
         "brightness": null
       }
@@ -2296,12 +2296,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 97.1,
-      "temperature": 25.58,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 55.5,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.94,
-        "batteryLevel": 72,
+        "energyUsage": 3.17,
+        "batteryLevel": 63,
         "motionEvents": 37,
         "brightness": null
       }
@@ -2313,12 +2313,12 @@
       "regionId": "region-4",
       "status": "offline",
       "uptime": 89.25,
-      "temperature": 53.14,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 34.13,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 8.23,
-        "energyUsage": 3.97,
-        "batteryLevel": 17,
+        "energyUsage": 4.88,
+        "batteryLevel": 75,
         "motionEvents": null,
         "brightness": null
       }
@@ -2330,12 +2330,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 96.87,
-      "temperature": 67.92,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 32.41,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 2.55,
-        "energyUsage": 1.53,
-        "batteryLevel": 72,
+        "energyUsage": 0.82,
+        "batteryLevel": 68,
         "motionEvents": null,
         "brightness": null
       }
@@ -2347,12 +2347,12 @@
       "regionId": "region-3",
       "status": "offline",
       "uptime": 85.9,
-      "temperature": 59.71,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 42.02,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.49,
-        "batteryLevel": 46,
+        "energyUsage": 2.59,
+        "batteryLevel": 6,
         "motionEvents": null,
         "brightness": 72
       }
@@ -2364,12 +2364,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 89.26,
-      "temperature": 61.17,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 76.95,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.15,
-        "batteryLevel": 21,
+        "energyUsage": 4.09,
+        "batteryLevel": 50,
         "motionEvents": 12,
         "brightness": null
       }
@@ -2381,12 +2381,12 @@
       "regionId": "region-4",
       "status": "maintenance",
       "uptime": 89.27,
-      "temperature": 51.51,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 76.93,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.46,
-        "batteryLevel": 20,
+        "energyUsage": 0.73,
+        "batteryLevel": 76,
         "motionEvents": null,
         "brightness": 67
       }
@@ -2398,12 +2398,12 @@
       "regionId": "region-1",
       "status": "online",
       "uptime": 92.33,
-      "temperature": 71.5,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 31.67,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 7.25,
-        "energyUsage": 2.69,
-        "batteryLevel": 18,
+        "energyUsage": 4.87,
+        "batteryLevel": 77,
         "motionEvents": null,
         "brightness": null
       }
@@ -2415,12 +2415,12 @@
       "regionId": "region-4",
       "status": "offline",
       "uptime": 90.37,
-      "temperature": 39.7,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 67.4,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.06,
-        "batteryLevel": 98,
+        "energyUsage": 1.38,
+        "batteryLevel": 28,
         "motionEvents": null,
         "brightness": 11
       }
@@ -2432,12 +2432,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 99.16,
-      "temperature": 48.55,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 62.53,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.45,
-        "batteryLevel": 76,
+        "energyUsage": 2.87,
+        "batteryLevel": 38,
         "motionEvents": null,
         "brightness": 59
       }
@@ -2449,12 +2449,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 97.28,
-      "temperature": 75.72,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 57.71,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 5.78,
-        "energyUsage": 1.59,
-        "batteryLevel": 16,
+        "energyUsage": 4.2,
+        "batteryLevel": 61,
         "motionEvents": null,
         "brightness": null
       }
@@ -2466,12 +2466,12 @@
       "regionId": "region-3",
       "status": "offline",
       "uptime": 98.88,
-      "temperature": 24.96,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 38.99,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 3.27,
-        "energyUsage": 2.77,
-        "batteryLevel": 37,
+        "energyUsage": 1.51,
+        "batteryLevel": 21,
         "motionEvents": null,
         "brightness": null
       }
@@ -2483,12 +2483,12 @@
       "regionId": "region-1",
       "status": "online",
       "uptime": 93.85,
-      "temperature": 44.76,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 53.73,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 4.65,
-        "energyUsage": 1.59,
-        "batteryLevel": 50,
+        "energyUsage": 0.83,
+        "batteryLevel": 91,
         "motionEvents": null,
         "brightness": null
       }
@@ -2500,12 +2500,12 @@
       "regionId": "region-1",
       "status": "maintenance",
       "uptime": 94.41,
-      "temperature": 63.43,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 77.94,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.42,
-        "batteryLevel": 46,
+        "energyUsage": 1.21,
+        "batteryLevel": 87,
         "motionEvents": null,
         "brightness": 50
       }
@@ -2517,12 +2517,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 91.04,
-      "temperature": 75.8,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 43.34,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.06,
-        "batteryLevel": 4,
+        "energyUsage": 1.5,
+        "batteryLevel": 66,
         "motionEvents": null,
         "brightness": 25
       }
@@ -2534,12 +2534,12 @@
       "regionId": "region-3",
       "status": "offline",
       "uptime": 99.38,
-      "temperature": 24.98,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 65.25,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.73,
-        "batteryLevel": 65,
+        "energyUsage": 3.49,
+        "batteryLevel": 95,
         "motionEvents": null,
         "brightness": 13
       }
@@ -2551,12 +2551,12 @@
       "regionId": "region-1",
       "status": "offline",
       "uptime": 90.77,
-      "temperature": 78.68,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 37.87,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.12,
-        "batteryLevel": 46,
+        "energyUsage": 1.11,
+        "batteryLevel": 36,
         "motionEvents": 20,
         "brightness": null
       }
@@ -2568,12 +2568,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 92.51,
-      "temperature": 61.95,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 62.79,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 8.2,
-        "energyUsage": 3.72,
-        "batteryLevel": 43,
+        "energyUsage": 4.83,
+        "batteryLevel": 28,
         "motionEvents": null,
         "brightness": null
       }
@@ -2585,12 +2585,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 90.22,
-      "temperature": 61.79,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 43.77,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.31,
-        "batteryLevel": 46,
+        "energyUsage": 4.97,
+        "batteryLevel": 49,
         "motionEvents": 18,
         "brightness": null
       }
@@ -2602,12 +2602,12 @@
       "regionId": "region-2",
       "status": "online",
       "uptime": 95.2,
-      "temperature": 63.76,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 38.92,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.86,
-        "batteryLevel": 21,
+        "energyUsage": 4.62,
+        "batteryLevel": 26,
         "motionEvents": null,
         "brightness": 19
       }
@@ -2619,12 +2619,12 @@
       "regionId": "region-4",
       "status": "offline",
       "uptime": 99.03,
-      "temperature": 21.63,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 72.75,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.83,
-        "batteryLevel": 59,
+        "energyUsage": 4.54,
+        "batteryLevel": 77,
         "motionEvents": null,
         "brightness": 20
       }
@@ -2636,12 +2636,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 85.75,
-      "temperature": 58.58,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 34.75,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 6.86,
-        "energyUsage": 1.45,
-        "batteryLevel": 31,
+        "energyUsage": 3.59,
+        "batteryLevel": 81,
         "motionEvents": null,
         "brightness": null
       }
@@ -2653,12 +2653,12 @@
       "regionId": "region-2",
       "status": "online",
       "uptime": 89.04,
-      "temperature": 35.28,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 34.36,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 5.46,
-        "energyUsage": 3.37,
-        "batteryLevel": 87,
+        "energyUsage": 0.77,
+        "batteryLevel": 9,
         "motionEvents": null,
         "brightness": null
       }
@@ -2670,12 +2670,12 @@
       "regionId": "region-2",
       "status": "online",
       "uptime": 85.95,
-      "temperature": 59.73,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 75.33,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 2.06,
-        "energyUsage": 1.77,
-        "batteryLevel": 13,
+        "energyUsage": 2.57,
+        "batteryLevel": 40,
         "motionEvents": null,
         "brightness": null
       }
@@ -2687,12 +2687,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 98.36,
-      "temperature": 77.61,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 45.3,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.91,
-        "batteryLevel": 58,
+        "energyUsage": 2.08,
+        "batteryLevel": 55,
         "motionEvents": null,
         "brightness": 30
       }
@@ -2704,12 +2704,12 @@
       "regionId": "region-1",
       "status": "offline",
       "uptime": 89.71,
-      "temperature": 74.11,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 73.45,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.92,
-        "batteryLevel": 82,
+        "energyUsage": 1.23,
+        "batteryLevel": 67,
         "motionEvents": 23,
         "brightness": null
       }
@@ -2721,12 +2721,12 @@
       "regionId": "region-1",
       "status": "maintenance",
       "uptime": 93.58,
-      "temperature": 56.73,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 70.89,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.79,
-        "batteryLevel": 26,
+        "energyUsage": 2.55,
+        "batteryLevel": 99,
         "motionEvents": null,
         "brightness": 20
       }
@@ -2738,12 +2738,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 85.04,
-      "temperature": 65.72,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 69.27,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 5.3,
-        "energyUsage": 1.27,
-        "batteryLevel": 8,
+        "energyUsage": 1.26,
+        "batteryLevel": 75,
         "motionEvents": null,
         "brightness": null
       }
@@ -2755,12 +2755,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 93.76,
-      "temperature": 79.55,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 68.48,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.26,
-        "batteryLevel": 39,
+        "energyUsage": 4.96,
+        "batteryLevel": 45,
         "motionEvents": null,
         "brightness": 13
       }
@@ -2772,12 +2772,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 95.91,
-      "temperature": 70.59,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 68.67,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.97,
-        "batteryLevel": 72,
+        "energyUsage": 2.96,
+        "batteryLevel": 85,
         "motionEvents": 27,
         "brightness": null
       }
@@ -2789,12 +2789,12 @@
       "regionId": "region-5",
       "status": "offline",
       "uptime": 96.22,
-      "temperature": 70.8,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 36.24,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.24,
-        "batteryLevel": 41,
+        "energyUsage": 3.7,
+        "batteryLevel": 2,
         "motionEvents": null,
         "brightness": 5
       }
@@ -2806,12 +2806,12 @@
       "regionId": "region-4",
       "status": "offline",
       "uptime": 86.37,
-      "temperature": 45.47,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 46.18,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.52,
-        "batteryLevel": 11,
+        "energyUsage": 4.11,
+        "batteryLevel": 50,
         "motionEvents": null,
         "brightness": 98
       }
@@ -2823,12 +2823,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 95.59,
-      "temperature": 29.54,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 38.58,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 1.76,
-        "energyUsage": 4.74,
-        "batteryLevel": 79,
+        "energyUsage": 1.35,
+        "batteryLevel": 70,
         "motionEvents": null,
         "brightness": null
       }
@@ -2840,12 +2840,12 @@
       "regionId": "region-1",
       "status": "online",
       "uptime": 88.98,
-      "temperature": 38.87,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 28.64,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 9.74,
-        "energyUsage": 0.05,
-        "batteryLevel": 14,
+        "energyUsage": 3.87,
+        "batteryLevel": 34,
         "motionEvents": null,
         "brightness": null
       }
@@ -2857,12 +2857,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 89.32,
-      "temperature": 22.34,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 39.89,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.98,
-        "batteryLevel": 19,
+        "energyUsage": 1.61,
+        "batteryLevel": 55,
         "motionEvents": null,
         "brightness": 41
       }
@@ -2874,12 +2874,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 96.24,
-      "temperature": 26.44,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 66.4,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.94,
-        "batteryLevel": 55,
+        "energyUsage": 1.04,
+        "batteryLevel": 13,
         "motionEvents": null,
         "brightness": 34
       }
@@ -2891,12 +2891,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 90.74,
-      "temperature": 53.44,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 56.71,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.18,
-        "batteryLevel": 25,
+        "energyUsage": 2.53,
+        "batteryLevel": 28,
         "motionEvents": null,
         "brightness": 6
       }
@@ -2908,12 +2908,12 @@
       "regionId": "region-2",
       "status": "online",
       "uptime": 86.62,
-      "temperature": 49.2,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 31.02,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 3.18,
-        "energyUsage": 3.8,
-        "batteryLevel": 5,
+        "energyUsage": 2.1,
+        "batteryLevel": 9,
         "motionEvents": null,
         "brightness": null
       }
@@ -2925,12 +2925,12 @@
       "regionId": "region-5",
       "status": "online",
       "uptime": 94.87,
-      "temperature": 59.7,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 58.81,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.03,
-        "batteryLevel": 28,
+        "energyUsage": 3.57,
+        "batteryLevel": 52,
         "motionEvents": 35,
         "brightness": null
       }
@@ -2942,12 +2942,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 97.57,
-      "temperature": 31.11,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 47.37,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.09,
-        "batteryLevel": 74,
+        "energyUsage": 0.44,
+        "batteryLevel": 27,
         "motionEvents": 37,
         "brightness": null
       }
@@ -2959,12 +2959,12 @@
       "regionId": "region-4",
       "status": "online",
       "uptime": 98.81,
-      "temperature": 55.32,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 29.69,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.41,
-        "batteryLevel": 90,
+        "energyUsage": 0.41,
+        "batteryLevel": 0,
         "motionEvents": 39,
         "brightness": null
       }
@@ -2976,12 +2976,12 @@
       "regionId": "region-3",
       "status": "offline",
       "uptime": 93.26,
-      "temperature": 30.79,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 48.76,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 1.63,
-        "energyUsage": 2.43,
-        "batteryLevel": 68,
+        "energyUsage": 3.36,
+        "batteryLevel": 43,
         "motionEvents": null,
         "brightness": null
       }
@@ -2993,12 +2993,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 91.15,
-      "temperature": 47.18,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 47.08,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.38,
-        "batteryLevel": 23,
+        "energyUsage": 3.17,
+        "batteryLevel": 67,
         "motionEvents": null,
         "brightness": 96
       }
@@ -3010,12 +3010,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 95.91,
-      "temperature": 71.22,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 44.67,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.73,
-        "batteryLevel": 44,
+        "energyUsage": 1.19,
+        "batteryLevel": 87,
         "motionEvents": 25,
         "brightness": null
       }
@@ -3027,12 +3027,12 @@
       "regionId": "region-4",
       "status": "maintenance",
       "uptime": 94.49,
-      "temperature": 64.08,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 48.64,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.94,
-        "batteryLevel": 47,
+        "energyUsage": 3.57,
+        "batteryLevel": 0,
         "motionEvents": 2,
         "brightness": null
       }
@@ -3044,12 +3044,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 90.04,
-      "temperature": 76.06,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 24.13,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 1.73,
-        "energyUsage": 0.72,
-        "batteryLevel": 11,
+        "energyUsage": 2.57,
+        "batteryLevel": 28,
         "motionEvents": null,
         "brightness": null
       }
@@ -3061,12 +3061,12 @@
       "regionId": "region-1",
       "status": "maintenance",
       "uptime": 97.13,
-      "temperature": 35.87,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 40.22,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.11,
-        "batteryLevel": 46,
+        "energyUsage": 3.86,
+        "batteryLevel": 9,
         "motionEvents": 21,
         "brightness": null
       }
@@ -3078,12 +3078,12 @@
       "regionId": "region-4",
       "status": "online",
       "uptime": 94.55,
-      "temperature": 29.84,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 53.53,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 4.96,
-        "energyUsage": 3.91,
-        "batteryLevel": 5,
+        "energyUsage": 2.4,
+        "batteryLevel": 8,
         "motionEvents": null,
         "brightness": null
       }
@@ -3095,12 +3095,12 @@
       "regionId": "region-2",
       "status": "maintenance",
       "uptime": 95.93,
-      "temperature": 56.48,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 38.55,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.19,
-        "batteryLevel": 88,
+        "energyUsage": 1.35,
+        "batteryLevel": 9,
         "motionEvents": null,
         "brightness": 30
       }
@@ -3112,12 +3112,12 @@
       "regionId": "region-5",
       "status": "offline",
       "uptime": 97.82,
-      "temperature": 75.35,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 22.56,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.89,
-        "batteryLevel": 7,
+        "energyUsage": 4.82,
+        "batteryLevel": 22,
         "motionEvents": null,
         "brightness": 22
       }
@@ -3129,12 +3129,12 @@
       "regionId": "region-2",
       "status": "online",
       "uptime": 97.07,
-      "temperature": 49.81,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 24.59,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.35,
-        "batteryLevel": 37,
+        "energyUsage": 4.95,
+        "batteryLevel": 76,
         "motionEvents": null,
         "brightness": 24
       }
@@ -3146,12 +3146,12 @@
       "regionId": "region-2",
       "status": "online",
       "uptime": 92.47,
-      "temperature": 52.17,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 22.84,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.19,
-        "batteryLevel": 24,
+        "energyUsage": 1.6,
+        "batteryLevel": 27,
         "motionEvents": null,
         "brightness": 15
       }
@@ -3163,12 +3163,12 @@
       "regionId": "region-5",
       "status": "online",
       "uptime": 97.75,
-      "temperature": 38.15,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 34.86,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.84,
-        "batteryLevel": 3,
+        "energyUsage": 4.74,
+        "batteryLevel": 23,
         "motionEvents": null,
         "brightness": 46
       }
@@ -3180,12 +3180,12 @@
       "regionId": "region-3",
       "status": "maintenance",
       "uptime": 92.3,
-      "temperature": 30.07,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 77.79,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
         "energyUsage": 0.52,
-        "batteryLevel": 15,
+        "batteryLevel": 59,
         "motionEvents": 23,
         "brightness": null
       }
@@ -3197,12 +3197,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 86.85,
-      "temperature": 69.67,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 37.2,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.51,
-        "batteryLevel": 30,
+        "energyUsage": 0.12,
+        "batteryLevel": 60,
         "motionEvents": null,
         "brightness": 17
       }
@@ -3214,12 +3214,12 @@
       "regionId": "region-4",
       "status": "online",
       "uptime": 89.29,
-      "temperature": 77.54,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 34.71,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 5.74,
-        "energyUsage": 2.81,
-        "batteryLevel": 47,
+        "energyUsage": 0.74,
+        "batteryLevel": 57,
         "motionEvents": null,
         "brightness": null
       }
@@ -3231,12 +3231,12 @@
       "regionId": "region-4",
       "status": "online",
       "uptime": 91.98,
-      "temperature": 43.54,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 28.64,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 8.77,
-        "energyUsage": 3.16,
-        "batteryLevel": 43,
+        "energyUsage": 2.47,
+        "batteryLevel": 86,
         "motionEvents": null,
         "brightness": null
       }
@@ -3248,12 +3248,12 @@
       "regionId": "region-4",
       "status": "maintenance",
       "uptime": 92.16,
-      "temperature": 51.68,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 38.74,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.6,
-        "batteryLevel": 70,
+        "energyUsage": 2.06,
+        "batteryLevel": 85,
         "motionEvents": 9,
         "brightness": null
       }
@@ -3265,12 +3265,12 @@
       "regionId": "region-2",
       "status": "offline",
       "uptime": 90.05,
-      "temperature": 56.99,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 31.9,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.62,
-        "batteryLevel": 29,
+        "energyUsage": 3.65,
+        "batteryLevel": 34,
         "motionEvents": null,
         "brightness": 80
       }
@@ -3282,12 +3282,12 @@
       "regionId": "region-3",
       "status": "online",
       "uptime": 89.43,
-      "temperature": 22.58,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 68.03,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 4,
-        "energyUsage": 1.2,
-        "batteryLevel": 96,
+        "energyUsage": 0.99,
+        "batteryLevel": 44,
         "motionEvents": null,
         "brightness": null
       }
@@ -3299,12 +3299,12 @@
       "regionId": "region-5",
       "status": "online",
       "uptime": 90.58,
-      "temperature": 64.45,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 63.38,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 7.11,
-        "energyUsage": 4.6,
-        "batteryLevel": 13,
+        "energyUsage": 2.18,
+        "batteryLevel": 57,
         "motionEvents": null,
         "brightness": null
       }
@@ -3316,12 +3316,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 98.27,
-      "temperature": 22.72,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 67.49,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 3.91,
-        "batteryLevel": 53,
+        "energyUsage": 3.97,
+        "batteryLevel": 36,
         "motionEvents": 50,
         "brightness": null
       }
@@ -3333,12 +3333,12 @@
       "regionId": "region-4",
       "status": "maintenance",
       "uptime": 95.63,
-      "temperature": 50.45,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 52.95,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 4.16,
-        "batteryLevel": 1,
+        "energyUsage": 0.58,
+        "batteryLevel": 93,
         "motionEvents": null,
         "brightness": 34
       }
@@ -3350,12 +3350,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 87.83,
-      "temperature": 29.45,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 44.67,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 3.13,
-        "energyUsage": 1.68,
-        "batteryLevel": 96,
+        "energyUsage": 1.69,
+        "batteryLevel": 89,
         "motionEvents": null,
         "brightness": null
       }
@@ -3367,12 +3367,12 @@
       "regionId": "region-5",
       "status": "maintenance",
       "uptime": 98.39,
-      "temperature": 23.45,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 63.76,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 0.69,
-        "batteryLevel": 87,
+        "energyUsage": 4.1,
+        "batteryLevel": 85,
         "motionEvents": 43,
         "brightness": null
       }
@@ -3384,12 +3384,12 @@
       "regionId": "region-4",
       "status": "online",
       "uptime": 99.47,
-      "temperature": 67.49,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 55.37,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": 6.7,
-        "energyUsage": 0.68,
-        "batteryLevel": 46,
+        "energyUsage": 2.98,
+        "batteryLevel": 10,
         "motionEvents": null,
         "brightness": null
       }
@@ -3401,12 +3401,12 @@
       "regionId": "region-3",
       "status": "offline",
       "uptime": 88.35,
-      "temperature": 24.66,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 39.43,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 2.47,
-        "batteryLevel": 11,
+        "energyUsage": 4.43,
+        "batteryLevel": 73,
         "motionEvents": 3,
         "brightness": null
       }
@@ -3418,12 +3418,12 @@
       "regionId": "region-4",
       "status": "maintenance",
       "uptime": 93.34,
-      "temperature": 27.54,
-      "lastPing": "2026-02-13T07:12:16.401Z",
+      "temperature": 28.53,
+      "lastPing": "2026-02-13T07:12:31.428Z",
       "metrics": {
         "powerOutput": null,
-        "energyUsage": 1.58,
-        "batteryLevel": 82,
+        "energyUsage": 1.34,
+        "batteryLevel": 86,
         "motionEvents": 27,
         "brightness": null
       }
