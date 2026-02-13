@@ -3,6 +3,385 @@ import "leaflet/dist/leaflet.css";
 import "./App.css";
 import { initSriLankaMap } from "./map";
 
+const SEED_API_URL = "http://localhost:5000/api/devices";
+const deviceTypeLabels = {
+	light: "Light Board",
+	cctv: "CCTV",
+	solar: "Solar",
+};
+const deviceTypeGroups = {
+	light: { name: "Light Boards", icon: "💡" },
+	cctv: { name: "CCTV Cameras", icon: "📷" },
+	solar: { name: "Solar Sensors", icon: "☀️" },
+};
+
+const toNumber = (value) => {
+	const parsed = Number(value);
+	return Number.isNaN(parsed) ? 0 : parsed;
+};
+
+const average = (values) => {
+	if (!values.length) {
+		return 0;
+	}
+	return values.reduce((sum, value) => sum + value, 0) / values.length;
+};
+
+const buildOverviewCards = (seed) => {
+	const devices = seed.devices || [];
+	const totals = devices.length;
+	const online = devices.filter((device) => device.status === "online").length;
+	const offline = devices.filter((device) => device.status === "offline").length;
+	const temperatures = devices.map((device) => toNumber(device.temperature));
+	const batteryLevels = devices.map((device) =>
+		toNumber(device.metrics?.batteryLevel)
+	);
+	const energyUsage = devices.map((device) =>
+		toNumber(device.metrics?.energyUsage)
+	);
+	const uptime = devices.map((device) => toNumber(device.uptime));
+
+	return [
+		{ label: "Total Devices", value: String(totals) },
+		{ label: "Online Devices", value: String(online), icon: "🟢" },
+		{ label: "Offline Devices", value: String(offline), icon: "🔴" },
+		{ label: "Critical Alerts", value: String((seed.alerts || []).length), icon: "⚠️" },
+		{
+			label: "Average Temperature",
+			value: `${average(temperatures).toFixed(1)}°C`,
+			icon: "🌡️",
+		},
+		{
+			label: "Average Battery",
+			value: `${average(batteryLevels).toFixed(0)}%`,
+			icon: "🔋",
+		},
+		{
+			label: "Total Energy Usage",
+			value: `${energyUsage.reduce((sum, value) => sum + value, 0).toFixed(1)} kWh`,
+			icon: "⚡",
+		},
+		{
+			label: "Average Uptime",
+			value: `${average(uptime).toFixed(1)}%`,
+			icon: "⏱️",
+		},
+	];
+};
+
+const buildDeviceTypes = (seed) => {
+	const devices = seed.devices || [];
+	return Object.keys(deviceTypeGroups).map((type) => {
+		const typeDevices = devices.filter((device) => device.type === type);
+		const total = typeDevices.length;
+		const online = typeDevices.filter((device) => device.status === "online").length;
+		const offline = typeDevices.filter((device) => device.status === "offline").length;
+		const onlinePct = total ? Math.round((online / total) * 100) : 0;
+
+		return {
+			name: deviceTypeGroups[type].name,
+			icon: deviceTypeGroups[type].icon,
+			total,
+			onlinePct,
+			offline,
+		};
+	});
+};
+
+const buildRegions = (seed) => {
+	const regions = seed.regions || [];
+	const devices = seed.devices || [];
+
+	// Support both regionId-based and region-string-based data
+	return regions.map((region) => {
+		const regionDevices = devices.filter(
+			(device) => device.regionId === region.id || device.region === region.name
+		);
+		const online = regionDevices.filter(
+			(device) => device.status === "online"
+		).length;
+		const onlinePct = regionDevices.length
+			? Math.round((online / regionDevices.length) * 100)
+			: 0;
+		const energy = regionDevices
+			.reduce((sum, device) => sum + toNumber(device.metrics?.energyUsage), 0)
+			.toFixed(1);
+
+		return {
+			name: region.name,
+			devices: regionDevices.length,
+			onlinePct,
+			energy: `${energy} kWh`,
+		};
+	});
+};
+
+const buildAlertSummary = (seed) => {
+	const alerts = seed.alerts || [];
+	const total = alerts.length;
+	const critical = alerts.filter((alert) => alert.severity === "critical").length;
+	return [
+		{ label: "Total Alerts", value: String(total), trend: "—", tone: "neutral" },
+		{ label: "Critical Alerts", value: String(critical), trend: "—", tone: "critical", icon: "🔴" },
+		{ label: "Warning Alerts", value: "0", trend: "—", tone: "warning", icon: "🟠" },
+		{ label: "Resolved Alerts", value: "0", trend: "—", tone: "resolved", icon: "🟢" },
+		{ label: "Avg Resolution Time", value: "—", trend: "—", tone: "neutral", icon: "⏱️" },
+	];
+};
+
+const buildAlertRows = (seed) => {
+	const devices = seed.devices || [];
+	const regions = seed.regions || [];
+	const deviceMap = new Map(devices.map((device) => [device.id, device]));
+	const regionMap = new Map(regions.map((region) => [region.id, region.name]));
+
+	return (seed.alerts || []).map((alert, index) => {
+		const device = deviceMap.get(alert.deviceId);
+		const regionName = device
+			? (device.region || regionMap.get(device.regionId) || "Unknown")
+			: "Unknown";
+		const deviceType = device ? deviceTypeLabels[device.type] || device.type : "Unknown";
+		const severity = alert.severity
+			? alert.severity.charAt(0).toUpperCase() + alert.severity.slice(1)
+			: "Info";
+		const ts = alert.createdAt || alert.timestamp || null;
+
+		return {
+			id: `A-${String(index + 1).padStart(4, "0")}`,
+			severity,
+			device: device?.name || alert.deviceId,
+			deviceType,
+			message: alert.message,
+			region: regionName,
+			time: ts ? new Date(ts).toLocaleTimeString() : "—",
+			createdAt: ts,
+			status: "Open",
+		};
+	});
+};
+
+const buildAlertFeed = (seed, limit = 5) => {
+	const alerts = [...(seed.alerts || [])].sort(
+		(a, b) => new Date(b.createdAt || b.timestamp || 0) - new Date(a.createdAt || a.timestamp || 0)
+	);
+
+	return alerts.slice(0, limit).map((alert, index) => {
+		const ts = alert.createdAt || alert.timestamp || null;
+		return {
+			id: `F-${String(index + 1).padStart(2, "0")}`,
+			message: alert.message,
+			time: ts ? new Date(ts).toLocaleTimeString() : "—",
+		};
+	});
+};
+
+const buildStatusBreakdown = (seed) => {
+	const devices = seed.devices || [];
+	const total = devices.length || 1;
+	const online = devices.filter((device) => device.status === "online").length;
+	const offline = devices.filter((device) => device.status === "offline").length;
+	const maintenance = devices.filter(
+		(device) => device.status === "maintenance"
+	).length;
+
+	return {
+		onlinePct: Math.round((online / total) * 100),
+		offlinePct: Math.round((offline / total) * 100),
+		maintenancePct: Math.round((maintenance / total) * 100),
+	};
+};
+
+const buildSeriesFromDevices = (devices, bucketCount = 8) => {
+	const buckets = Array.from({ length: bucketCount }, () => ({
+		energy: 0,
+		temp: 0,
+		battery: 0,
+		count: 0,
+	}));
+
+	devices.forEach((device, index) => {
+		const bucket = buckets[index % bucketCount];
+		bucket.energy += toNumber(device.metrics?.energyUsage);
+		bucket.temp += toNumber(device.temperature);
+		bucket.battery += toNumber(device.metrics?.batteryLevel);
+		bucket.count += 1;
+	});
+
+	return buckets.map((bucket) => {
+		if (!bucket.count) {
+			return { energy: 0, temp: 0, battery: 0 };
+		}
+		return {
+			energy: bucket.energy / bucket.count,
+			temp: bucket.temp / bucket.count,
+			battery: bucket.battery / bucket.count,
+		};
+	});
+};
+
+const buildChartSeries = (seed, energyGroup, bucketCount = 8) => {
+	const devices = seed.devices || [];
+	let scopedDevices = devices;
+
+	if (energyGroup === "Light Boards") {
+		scopedDevices = devices.filter((device) => device.type === "light");
+	} else if (energyGroup === "Solar Sensors") {
+		scopedDevices = devices.filter((device) => device.type === "solar");
+	}
+
+	const series = buildSeriesFromDevices(scopedDevices, bucketCount);
+	const energy = series.map((point) => point.energy);
+	const energyBaseline = energy.map((value) => value * 0.75);
+	const temperature = series.map((point) => point.temp);
+	const battery = series.map((point) => point.battery);
+
+	return { energy, energyBaseline, temperature, battery };
+};
+
+const buildUptimeBars = (seed) => {
+	const devices = seed.devices || [];
+	const typeGroups = ["light", "cctv", "solar"];
+	const values = typeGroups.map((type) => {
+		const typeDevices = devices.filter((device) => device.type === type);
+		const uptimes = typeDevices.map((device) => toNumber(device.uptime));
+		return average(uptimes);
+	});
+	const allUptime = average(devices.map((device) => toNumber(device.uptime)));
+	const downtime = Math.max(0, 100 - allUptime);
+
+	return [values[0] || 0, values[1] || 0, values[2] || 0, downtime];
+};
+
+const buildBarRects = (values) => {
+	const xPositions = [30, 110, 190, 270];
+	const baseY = 120;
+	const maxHeight = 100;
+
+	return values.map((value, index) => {
+		const height = Math.max(12, (Math.min(value, 100) / 100) * maxHeight);
+		return {
+			x: xPositions[index] || 30,
+			y: baseY - height,
+			height,
+		};
+	});
+};
+
+const getBucketCountForEnergyRange = (range) =>
+	range === "7d" ? 14 : 8;
+
+const getBucketCountForHealthRange = (range) =>
+	range === "Last day" ? 12 : 8;
+
+const seriesToPath = (series, width = 360, height = 140, padding = 10) => {
+	if (!series.length) {
+		return "";
+	}
+
+	const min = Math.min(...series);
+	const max = Math.max(...series);
+	const range = max - min || 1;
+	const step = (width - padding * 2) / (series.length - 1);
+
+	return series
+		.map((value, index) => {
+			const x = padding + index * step;
+			const y = height - padding - ((value - min) / range) * (height - padding * 2);
+			return `${index === 0 ? "M" : "L"}${x.toFixed(1)} ${y.toFixed(1)}`;
+		})
+		.join(" ");
+};
+
+const buildAlertTrendSeries = (alerts, timeRange) => {
+	const now = Date.now();
+	const ranges = {
+		"Last 1h": { ms: 60 * 60 * 1000, buckets: 8 },
+		"24h": { ms: 24 * 60 * 60 * 1000, buckets: 12 },
+		"7d": { ms: 7 * 24 * 60 * 60 * 1000, buckets: 14 },
+	};
+	const range = ranges[timeRange] || ranges["24h"];
+	const start = now - range.ms;
+	const series = Array.from({ length: range.buckets }, () => 0);
+	const severityCounts = {
+		Critical: 0,
+		Warning: 0,
+		Info: 0,
+		Resolved: 0,
+	};
+
+	alerts.forEach((alert) => {
+		const createdAt = alert.createdAt ? new Date(alert.createdAt).getTime() : now;
+		if (createdAt < start) {
+			return;
+		}
+		const normalizedSeverity =
+			alert.severity?.charAt(0).toUpperCase() + alert.severity?.slice(1);
+		if (severityCounts[normalizedSeverity] !== undefined) {
+			severityCounts[normalizedSeverity] += 1;
+		}
+		if (alert.status === "Resolved") {
+			severityCounts.Resolved += 1;
+		}
+		const index = Math.min(
+			range.buckets - 1,
+			Math.max(0, Math.floor(((createdAt - start) / range.ms) * range.buckets))
+		);
+		series[index] += 1;
+	});
+
+	return { severityCounts, series };
+};
+
+const buildAlertBarRects = (severityCounts) => {
+	const values = [
+		severityCounts.Critical,
+		severityCounts.Warning,
+		severityCounts.Info,
+		severityCounts.Resolved,
+	];
+	const max = Math.max(...values, 1);
+	const xPositions = [30, 110, 190, 270];
+	const baseY = 130;
+	const maxHeight = 90;
+
+	return values.map((value, index) => {
+		const height = Math.max(12, (value / max) * maxHeight);
+		return {
+			x: xPositions[index],
+			y: baseY - height,
+			height,
+		};
+	});
+};
+
+const formatStatusLabel = (value) => {
+	if (!value) {
+		return "Unknown";
+	}
+	return value.charAt(0).toUpperCase() + value.slice(1);
+};
+
+const buildRecentAlerts = (seed, limit = 5) => {
+	const devices = seed.devices || [];
+	const deviceMap = new Map(devices.map((device) => [device.id, device]));
+	const alerts = [...(seed.alerts || [])].sort(
+		(a, b) => new Date(b.createdAt || b.timestamp || 0) - new Date(a.createdAt || a.timestamp || 0)
+	);
+
+	return alerts.slice(0, limit).map((alert) => {
+		const device = deviceMap.get(alert.deviceId);
+		const ts = alert.createdAt || alert.timestamp || null;
+		return {
+			device: device?.name || alert.deviceId,
+			severity: alert.severity
+				? alert.severity.charAt(0).toUpperCase() + alert.severity.slice(1)
+				: "Info",
+			message: alert.message,
+			time: ts ? new Date(ts).toLocaleTimeString() : "—",
+		};
+	});
+};
+
 const pages = [
 	{
 		id: "dashboard",
@@ -75,6 +454,14 @@ function App() {
 	const mapRef = useRef(null);
 	const mapInstanceRef = useRef(null);
 	const [selectedAlert, setSelectedAlert] = useState(null);
+	const [alertStatusOverrides, setAlertStatusOverrides] = useState({});
+	const [alertFilters, setAlertFilters] = useState({
+		severity: "All",
+		deviceType: "All",
+		region: "All",
+		status: "All",
+		timeRange: "24h",
+	});
 	const [autoRefresh, setAutoRefresh] = useState(true);
 	const [selectedControlDevice, setSelectedControlDevice] = useState(null);
 	const [confirmAction, setConfirmAction] = useState(null);
@@ -92,130 +479,280 @@ function App() {
 	const [selectedSolarSensor, setSelectedSolarSensor] = useState(null);
 	const [selectedRegion, setSelectedRegion] = useState(null);
 	const [isUserPanelOpen, setIsUserPanelOpen] = useState(false);
-	const overviewCards = [
-		{ label: "Total Devices", value: "128" },
-		{ label: "Online Devices", value: "102", icon: "🟢" },
-		{ label: "Offline Devices", value: "26", icon: "🔴" },
-		{ label: "Critical Alerts", value: "5", icon: "⚠️" },
-		{ label: "Average Temperature", value: "28.4°C", icon: "🌡️" },
-		{ label: "Average Battery", value: "76%", icon: "🔋" },
-		{ label: "Total Energy Usage", value: "42.7 kWh", icon: "⚡" },
-		{ label: "Average Uptime", value: "96.2%", icon: "⏱️" },
-	];
-	const deviceTypes = [
-		{ name: "Light Boards", icon: "💡", total: 64, onlinePct: 92, offline: 5 },
-		{ name: "CCTV Cameras", icon: "📷", total: 38, onlinePct: 88, offline: 4 },
-		{ name: "Solar Sensors", icon: "☀️", total: 26, onlinePct: 96, offline: 1 },
-	];
-	const recentAlerts = [
-		{
-			device: "LB-44 North Gate",
-			severity: "Critical",
-			message: "Voltage spike detected",
-			time: "2 min ago",
-		},
-		{
-			device: "CCTV-12 Dock",
-			severity: "Warning",
-			message: "Firmware pending update",
-			time: "9 min ago",
-		},
-		{
-			device: "Solar-07 West",
-			severity: "Critical",
-			message: "Battery below threshold",
-			time: "18 min ago",
-		},
-		{
-			device: "LB-18 Main Ave",
-			severity: "Info",
-			message: "Reconnected after reset",
-			time: "26 min ago",
-		},
-		{
-			device: "CCTV-03 Entrance",
-			severity: "Warning",
-			message: "Lens obstruction detected",
-			time: "41 min ago",
-		},
-	];
-	const regions = [
-		{ name: "Colombo", devices: 48, onlinePct: 94, energy: "12.4 kWh" },
-		{ name: "Kandy", devices: 32, onlinePct: 89, energy: "9.1 kWh" },
-		{ name: "Galle", devices: 24, onlinePct: 92, energy: "7.6 kWh" },
-		{ name: "Jaffna", devices: 24, onlinePct: 86, energy: "6.8 kWh" },
-	];
-	const alertSummary = [
-		{ label: "Total Alerts", value: "128", trend: "↑ 6%", tone: "neutral" },
-		{ label: "Critical Alerts", value: "14", trend: "↑ 2%", tone: "critical", icon: "🔴" },
-		{ label: "Warning Alerts", value: "36", trend: "↓ 4%", tone: "warning", icon: "🟠" },
-		{ label: "Resolved Alerts", value: "78", trend: "↑ 8%", tone: "resolved", icon: "🟢" },
-		{ label: "Avg Resolution Time", value: "18m", trend: "↓ 12%", tone: "neutral", icon: "⏱️" },
-	];
-	const alertRows = [
-		{
-			id: "A-1023",
-			severity: "Critical",
-			device: "LB-44 North Gate",
-			deviceType: "Light Board",
-			message: "Voltage spike detected",
-			region: "Colombo",
-			time: "2 min ago",
-			status: "Open",
-		},
-		{
-			id: "A-1022",
-			severity: "Warning",
-			device: "CCTV-12 Dock",
-			deviceType: "CCTV",
-			message: "Firmware pending update",
-			region: "Galle",
-			time: "9 min ago",
-			status: "Open",
-		},
-		{
-			id: "A-1021",
-			severity: "Critical",
-			device: "Solar-07 West",
-			deviceType: "Solar",
-			message: "Battery below threshold",
-			region: "Kandy",
-			time: "18 min ago",
-			status: "Open",
-		},
-		{
-			id: "A-1020",
-			severity: "Info",
-			device: "LB-18 Main Ave",
-			deviceType: "Light Board",
-			message: "Reconnected after reset",
-			region: "Colombo",
-			time: "26 min ago",
-			status: "Resolved",
-		},
-		{
-			id: "A-1019",
-			severity: "Warning",
-			device: "CCTV-03 Entrance",
-			deviceType: "CCTV",
-			message: "Lens obstruction detected",
-			region: "Jaffna",
-			time: "41 min ago",
-			status: "Open",
-		},
-	];
+	const [seedData, setSeedData] = useState(null);
+	const [seedError, setSeedError] = useState(null);
+	const [lastSeedAt, setLastSeedAt] = useState(null);
+
+	useEffect(() => {
+		let isActive = true;
+		const loadSeed = async () => {
+			try {
+				const response = await fetch(SEED_API_URL);
+				if (!response.ok) {
+					throw new Error(`Seed fetch failed: ${response.status}`);
+				}
+				const data = await response.json();
+				if (!isActive) {
+					return;
+				}
+				setSeedData(data);
+				setSeedError(null);
+				setLastSeedAt(new Date());
+			} catch (error) {
+				if (!isActive) {
+					return;
+				}
+				setSeedError(error.message);
+			}
+		};
+
+		loadSeed();
+
+		if (!autoRefresh) {
+			return () => {
+				isActive = false;
+			};
+		}
+
+		const interval = setInterval(loadSeed, 5000);
+		return () => {
+			isActive = false;
+			clearInterval(interval);
+		};
+	}, [autoRefresh]);
+	const overviewCards = seedData
+		? buildOverviewCards(seedData)
+		: [
+				{ label: "Total Devices", value: "128" },
+				{ label: "Online Devices", value: "102", icon: "🟢" },
+				{ label: "Offline Devices", value: "26", icon: "🔴" },
+				{ label: "Critical Alerts", value: "5", icon: "⚠️" },
+				{ label: "Average Temperature", value: "28.4°C", icon: "🌡️" },
+				{ label: "Average Battery", value: "76%", icon: "🔋" },
+				{ label: "Total Energy Usage", value: "42.7 kWh", icon: "⚡" },
+				{ label: "Average Uptime", value: "96.2%", icon: "⏱️" },
+		  ];
+	const deviceTypes = seedData
+		? buildDeviceTypes(seedData)
+		: [
+				{ name: "Light Boards", icon: "💡", total: 64, onlinePct: 92, offline: 5 },
+				{ name: "CCTV Cameras", icon: "📷", total: 38, onlinePct: 88, offline: 4 },
+				{ name: "Solar Sensors", icon: "☀️", total: 26, onlinePct: 96, offline: 1 },
+		  ];
+	const recentAlerts = seedData
+		? buildRecentAlerts(seedData)
+		: [
+				{
+					device: "LB-44 North Gate",
+					severity: "Critical",
+					message: "Voltage spike detected",
+					time: "2 min ago",
+				},
+				{
+					device: "CCTV-12 Dock",
+					severity: "Warning",
+					message: "Firmware pending update",
+					time: "9 min ago",
+				},
+				{
+					device: "Solar-07 West",
+					severity: "Critical",
+					message: "Battery below threshold",
+					time: "18 min ago",
+				},
+				{
+					device: "LB-18 Main Ave",
+					severity: "Info",
+					message: "Reconnected after reset",
+					time: "26 min ago",
+				},
+				{
+					device: "CCTV-03 Entrance",
+					severity: "Warning",
+					message: "Lens obstruction detected",
+					time: "41 min ago",
+				},
+		  ];
+	const regions = seedData
+		? buildRegions(seedData)
+		: [
+				{ name: "Colombo", devices: 48, onlinePct: 94, energy: "12.4 kWh" },
+				{ name: "Kandy", devices: 32, onlinePct: 89, energy: "9.1 kWh" },
+				{ name: "Galle", devices: 24, onlinePct: 92, energy: "7.6 kWh" },
+				{ name: "Jaffna", devices: 24, onlinePct: 86, energy: "6.8 kWh" },
+		  ];
+	const alertSummary = seedData
+		? buildAlertSummary(seedData)
+		: [
+				{ label: "Total Alerts", value: "128", trend: "↑ 6%", tone: "neutral" },
+				{ label: "Critical Alerts", value: "14", trend: "↑ 2%", tone: "critical", icon: "🔴" },
+				{ label: "Warning Alerts", value: "36", trend: "↓ 4%", tone: "warning", icon: "🟠" },
+				{ label: "Resolved Alerts", value: "78", trend: "↑ 8%", tone: "resolved", icon: "🟢" },
+				{ label: "Avg Resolution Time", value: "18m", trend: "↓ 12%", tone: "neutral", icon: "⏱️" },
+		  ];
+	const alertRows = seedData
+		? buildAlertRows(seedData)
+		: [
+				{
+					id: "A-1023",
+					severity: "Critical",
+					device: "LB-44 North Gate",
+					deviceType: "Light Board",
+					message: "Voltage spike detected",
+					region: "Colombo",
+					time: "2 min ago",
+					status: "Open",
+				},
+				{
+					id: "A-1022",
+					severity: "Warning",
+					device: "CCTV-12 Dock",
+					deviceType: "CCTV",
+					message: "Firmware pending update",
+					region: "Galle",
+					time: "9 min ago",
+					status: "Open",
+				},
+				{
+					id: "A-1021",
+					severity: "Critical",
+					device: "Solar-07 West",
+					deviceType: "Solar",
+					message: "Battery below threshold",
+					region: "Kandy",
+					time: "18 min ago",
+					status: "Open",
+				},
+				{
+					id: "A-1020",
+					severity: "Info",
+					device: "LB-18 Main Ave",
+					deviceType: "Light Board",
+					message: "Reconnected after reset",
+					region: "Colombo",
+					time: "26 min ago",
+					status: "Resolved",
+				},
+				{
+					id: "A-1019",
+					severity: "Warning",
+					device: "CCTV-03 Entrance",
+					deviceType: "CCTV",
+					message: "Lens obstruction detected",
+					region: "Jaffna",
+					time: "41 min ago",
+					status: "Open",
+				},
+		  ];
 	const alertRules = [
 		{ rule: "Temp > 70°C", severity: "WARNING" },
 		{ rule: "Offline > 10 min", severity: "CRITICAL" },
 		{ rule: "Battery < 20%", severity: "WARNING" },
 	];
-	const alertFeed = [
-		{ id: "F-01", message: "LB-22 flicker detected", time: "Just now" },
-		{ id: "F-02", message: "Solar-03 output drop", time: "1 min ago" },
-		{ id: "F-03", message: "CCTV-09 stream delay", time: "4 min ago" },
-		{ id: "F-04", message: "LB-05 offline", time: "7 min ago" },
-		{ id: "F-05", message: "Solar-11 temp spike", time: "11 min ago" },
+	const alertFeed = seedData
+		? buildAlertFeed(seedData)
+		: [
+				{ id: "F-01", message: "LB-22 flicker detected", time: "Just now" },
+				{ id: "F-02", message: "Solar-03 output drop", time: "1 min ago" },
+				{ id: "F-03", message: "CCTV-09 stream delay", time: "4 min ago" },
+				{ id: "F-04", message: "LB-05 offline", time: "7 min ago" },
+				{ id: "F-05", message: "Solar-11 temp spike", time: "11 min ago" },
+		  ];
+	const statusBreakdown = seedData
+		? buildStatusBreakdown(seedData)
+		: { onlinePct: 79, offlinePct: 16, maintenancePct: 5 };
+	const energyBucketCount = getBucketCountForEnergyRange(energyRange);
+	const healthBucketCount = getBucketCountForHealthRange(healthRange);
+	const energySeries = seedData
+		? buildChartSeries(seedData, energyGroup, energyBucketCount)
+		: null;
+	const healthSeries = seedData
+		? buildChartSeries(seedData, energyGroup, healthBucketCount)
+		: null;
+	const energyPath = energySeries
+		? seriesToPath(energySeries.energy)
+		: "M10 120 L60 90 L110 100 L160 70 L210 78 L260 50 L310 60 L350 38";
+	const energyBaselinePath = energySeries
+		? seriesToPath(energySeries.energyBaseline)
+		: "M10 120 L60 105 L110 110 L160 90 L210 100 L260 80 L310 90 L350 70";
+	const temperaturePath = healthSeries
+		? seriesToPath(healthSeries.temperature)
+		: "M10 95 L60 88 L110 80 L160 85 L210 70 L260 74 L310 60 L350 58";
+	const batteryPath = healthSeries
+		? seriesToPath(healthSeries.battery)
+		: "M10 120 L60 110 L110 105 L160 100 L210 92 L260 90 L310 86 L350 78";
+	const uptimeBars = seedData
+		? buildBarRects(buildUptimeBars(seedData))
+		: buildBarRects([90, 70, 100, 40]);
+	const lastUpdatedLabel = lastSeedAt
+		? lastSeedAt.toLocaleTimeString()
+		: seedError
+			? "Sync error"
+			: "—";
+	const alertRowsWithStatus = alertRows.map((alert) => ({
+		...alert,
+		status: alertStatusOverrides[alert.id] || alert.status,
+	}));
+	const selectedAlertStatus = selectedAlert
+		? alertStatusOverrides[selectedAlert.id] || selectedAlert.status
+		: null;
+	const alertSeverityOptions = ["All", "Critical", "Warning", "Info"];
+	const alertDeviceTypeOptions = ["All", "Light", "CCTV", "Solar"];
+	const regionOptions = [
+		"All",
+		...Array.from(new Set(regions.map((region) => region.name))),
 	];
+	const alertStatusOptions = ["All", "Open", "Resolved"];
+	const alertTimeOptions = ["Last 1h", "24h", "7d"];
+
+	const filteredAlertRows = alertRowsWithStatus.filter((alert) => {
+		if (
+			alertFilters.severity !== "All" &&
+			alert.severity !== alertFilters.severity
+		) {
+			return false;
+		}
+		if (alertFilters.deviceType !== "All") {
+			const normalizedDeviceType = alert.deviceType.toLowerCase();
+			const filterValue = alertFilters.deviceType.toLowerCase();
+			if (!normalizedDeviceType.includes(filterValue)) {
+				return false;
+			}
+		}
+		if (alertFilters.region !== "All" && alert.region !== alertFilters.region) {
+			return false;
+		}
+		if (alertFilters.status !== "All" && alert.status !== alertFilters.status) {
+			return false;
+		}
+		if (alertFilters.timeRange !== "All") {
+			const createdAt = alert.createdAt
+				? new Date(alert.createdAt).getTime()
+				: null;
+			if (createdAt) {
+				const now = Date.now();
+				const ranges = {
+					"Last 1h": 60 * 60 * 1000,
+					"24h": 24 * 60 * 60 * 1000,
+					"7d": 7 * 24 * 60 * 60 * 1000,
+				};
+				const range = ranges[alertFilters.timeRange] || ranges["24h"];
+				if (createdAt < now - range) {
+					return false;
+				}
+			}
+		}
+		return true;
+	});
+
+	const alertTrend = buildAlertTrendSeries(
+		filteredAlertRows,
+		alertFilters.timeRange
+	);
+	const alertBarRects = buildAlertBarRects(alertTrend.severityCounts);
+	const alertTrendPath = alertTrend.series.length
+		? seriesToPath(alertTrend.series)
+		: "M10 110 L60 92 L110 96 L160 70 L210 78 L260 62 L310 75 L350 50";
 	const controlSummary = [
 		{
 			label: "Total Devices",
@@ -682,6 +1219,62 @@ function App() {
 		{ id: "AK-01", scope: "Read-only", lastUsed: "2 days ago" },
 		{ id: "AK-02", scope: "Admin", lastUsed: "6 hours ago" },
 	];
+	const goToPage = (pageId) => {
+		const page = pages.find((item) => item.id === pageId);
+		if (!page) {
+			return;
+		}
+		setActivePage(page);
+		setActiveSubpage(null);
+	};
+	const handleViewAllAlerts = () => goToPage("alerts");
+	const handleViewRegionStats = () => goToPage("region-analytics");
+	const handleAlertStatusChange = (alertId, status) => {
+		setAlertStatusOverrides((prev) => ({
+			...prev,
+			[alertId]: status,
+		}));
+	};
+	const handleUserPanelAction = () => {
+		setIsUserPanelOpen(false);
+	};
+	const buildControlDeviceFromSeed = (device) => {
+		if (!device) {
+			return null;
+		}
+		const regionName = device.region || seedData?.regions?.find(
+			(region) => region.id === device.regionId
+		)?.name;
+		const maintenance =
+			device.status === "maintenance" ||
+			toNumber(device.metrics?.batteryLevel) < 20 ||
+			toNumber(device.temperature) > 70
+				? "Scheduled"
+				: "None";
+		return {
+			id: device.id,
+			name: device.name,
+			type: deviceTypeLabels[device.type] || device.type,
+			region: regionName || "Unknown",
+			status: formatStatusLabel(device.status),
+			agent: device.status === "online" ? "Connected" : "Lost",
+			maintenance,
+			lastCommand: "—",
+			temperature: `${toNumber(device.temperature).toFixed(1)}°C`,
+			battery: `${Math.round(toNumber(device.metrics?.batteryLevel))}%`,
+			uptime: `${toNumber(device.uptime).toFixed(1)}%`,
+		};
+	};
+	const handleViewDeviceFromAlert = (alert) => {
+		const device = seedData?.devices?.find(
+			(item) => item.name === alert.device || item.id === alert.device
+		);
+		const mapped = buildControlDeviceFromSeed(device);
+		if (mapped) {
+			setSelectedControlDevice(mapped);
+		}
+		goToPage("control");
+	};
 
 	const togglePage = (page) => {
 		setActivePage(page);
@@ -696,6 +1289,13 @@ function App() {
 	};
 
 	useEffect(() => {
+		if (activePage.id !== "dashboard") {
+			if (mapInstanceRef.current) {
+				mapInstanceRef.current.remove();
+				mapInstanceRef.current = null;
+			}
+			return;
+		}
 		if (!mapRef.current || mapInstanceRef.current) {
 			return;
 		}
@@ -708,7 +1308,7 @@ function App() {
 				mapInstanceRef.current = null;
 			}
 		};
-	}, []);
+	}, [activePage.id]);
 
 	return (
 		<div className={`app-shell${collapsed ? " sidebar-collapsed" : ""}`}>
@@ -856,8 +1456,12 @@ function App() {
 												</div>
 											</div>
 											<div className="row-actions">
-												<button type="button">Edit Profile</button>
-												<button type="button">Change Password</button>
+															<button type="button" onClick={handleUserPanelAction}>
+																Edit Profile
+															</button>
+															<button type="button" onClick={handleUserPanelAction}>
+																Change Password
+															</button>
 											</div>
 										</section>
 
@@ -875,10 +1479,14 @@ function App() {
 											<input placeholder="Language" defaultValue="English" />
 											<input placeholder="Job title" defaultValue="Operations Lead" />
 										</div>
-										<div className="row-actions">
-											<button type="button" className="primary-btn">Save</button>
-											<button type="button">Cancel</button>
-										</div>
+														<div className="row-actions">
+															<button type="button" className="primary-btn" onClick={handleUserPanelAction}>
+																Save
+															</button>
+															<button type="button" onClick={handleUserPanelAction}>
+																Cancel
+															</button>
+														</div>
 									</section>
 
 										<section className="user-card">
@@ -979,10 +1587,10 @@ function App() {
 											<li>Active sessions: 3</li>
 											<li>Last password change: 14 days ago</li>
 										</ul>
-										<div className="row-actions">
-											<button type="button">Enable 2FA</button>
-											<button type="button">Logout all sessions</button>
-										</div>
+														<div className="row-actions">
+															<button type="button" onClick={handleUserPanelAction}>Enable 2FA</button>
+															<button type="button" onClick={handleUserPanelAction}>Logout all sessions</button>
+														</div>
 									</section>
 
 										<section className="user-card">
@@ -1025,9 +1633,11 @@ function App() {
 												</div>
 											))}
 										</div>
-										<div className="row-actions">
-											<button type="button" className="primary-btn">Generate token</button>
-										</div>
+														<div className="row-actions">
+															<button type="button" className="primary-btn" onClick={handleUserPanelAction}>
+																Generate token
+															</button>
+														</div>
 									</section>
 
 										<section className="user-card">
@@ -1054,11 +1664,11 @@ function App() {
 											<h3>Account Actions</h3>
 											<span className="card-subtitle">Account Deactivation</span>
 										</header>
-										<div className="row-actions">
-											<button type="button">Request role change</button>
-											<button type="button">Deactivate account</button>
-											<button type="button" className="primary-btn">Logout</button>
-										</div>
+														<div className="row-actions">
+															<button type="button" onClick={handleUserPanelAction}>Request role change</button>
+															<button type="button" onClick={handleUserPanelAction}>Deactivate account</button>
+															<button type="button" className="primary-btn" onClick={handleUserPanelAction}>Logout</button>
+														</div>
 									</section>
 									</div>
 								</div>
@@ -1089,68 +1699,111 @@ function App() {
 										<div>
 											<p className="filter-label">Severity</p>
 											<div className="filter-group">
-												<button className="filter-btn active" type="button">
-													Critical
-												</button>
-												<button className="filter-btn" type="button">
-													Warning
-												</button>
-												<button className="filter-btn" type="button">
-													Info
-												</button>
+														{alertSeverityOptions.map((option) => (
+															<button
+																key={option}
+																type="button"
+																className={`filter-btn${
+																	alertFilters.severity === option ? " active" : ""
+																}`}
+																onClick={() =>
+																	setAlertFilters((prev) => ({
+																		...prev,
+																		severity: option,
+																	}))
+																}
+															>
+																{option}
+															</button>
+														))}
 											</div>
 										</div>
 										<div>
 											<p className="filter-label">Device Type</p>
 											<div className="filter-group">
-												<button className="filter-btn active" type="button">
-													Light
-												</button>
-												<button className="filter-btn" type="button">
-													CCTV
-												</button>
-												<button className="filter-btn" type="button">
-													Solar
-												</button>
+														{alertDeviceTypeOptions.map((option) => (
+															<button
+																key={option}
+																type="button"
+																className={`filter-btn${
+																	alertFilters.deviceType === option ? " active" : ""
+																}`}
+																onClick={() =>
+																	setAlertFilters((prev) => ({
+																		...prev,
+																		deviceType: option,
+																	}))
+																}
+															>
+																{option}
+															</button>
+														))}
 											</div>
 										</div>
 										<div>
 											<p className="filter-label">Region</p>
 											<div className="filter-group">
-												<button className="filter-btn active" type="button">
-													Colombo
-												</button>
-												<button className="filter-btn" type="button">
-													Kandy
-												</button>
-												<button className="filter-btn" type="button">
-													Galle
-												</button>
+														{regionOptions.map((option) => (
+															<button
+																key={option}
+																type="button"
+																className={`filter-btn${
+																	alertFilters.region === option ? " active" : ""
+																}`}
+																onClick={() =>
+																	setAlertFilters((prev) => ({
+																		...prev,
+																		region: option,
+																	}))
+																}
+															>
+																{option}
+															</button>
+														))}
 											</div>
 										</div>
 										<div>
 											<p className="filter-label">Status</p>
 											<div className="filter-group">
-												<button className="filter-btn active" type="button">
-													Open
-												</button>
-												<button className="filter-btn" type="button">
-													Resolved
-												</button>
+														{alertStatusOptions.map((option) => (
+															<button
+																key={option}
+																type="button"
+																className={`filter-btn${
+																	alertFilters.status === option ? " active" : ""
+																}`}
+																onClick={() =>
+																	setAlertFilters((prev) => ({
+																		...prev,
+																		status: option,
+																	}))
+																}
+															>
+																{option}
+															</button>
+														))}
 											</div>
 										</div>
 										<div>
 											<p className="filter-label">Time range</p>
 											<div className="filter-group">
-												<button className="filter-btn active" type="button">
-													Last 1h
-												</button>
-												<button className="filter-btn" type="button">
-													24h
-												</button>
-												<button className="filter-btn" type="button">
-													7d
-												</button>
+														{alertTimeOptions.map((option) => (
+															<button
+																key={option}
+																type="button"
+																className={`filter-btn${
+																	alertFilters.timeRange === option ? " active" : ""
+																}`}
+																onClick={() =>
+																	setAlertFilters((prev) => ({
+																		...prev,
+																		timeRange: option,
+																	}))
+																}
+															>
+																{option}
+															</button>
+														))}
 											</div>
 										</div>
 									</div>
@@ -1196,17 +1849,56 @@ function App() {
 												<h3>Alert Trends & Analytics</h3>
 											</header>
 											<div className="chart-shell">
-												<svg viewBox="0 0 360 140" role="img" aria-label="Alerts by severity">
-													<rect x="30" y="40" width="50" height="90" rx="10" className="bar critical" />
-													<rect x="110" y="60" width="50" height="70" rx="10" className="bar warning" />
-													<rect x="190" y="80" width="50" height="50" rx="10" className="bar info" />
-													<rect x="270" y="55" width="50" height="75" rx="10" className="bar resolved" />
+												<svg viewBox="0 0 360 160" role="img" aria-label="Alerts by severity">
+													<text x="35" y="12" className="chart-label">Critical</text>
+													<text x="115" y="12" className="chart-label">Warning</text>
+													<text x="200" y="12" className="chart-label">Info</text>
+													<text x="270" y="12" className="chart-label">Resolved</text>
+													<rect
+														x={alertBarRects[0].x}
+														y={alertBarRects[0].y}
+														width="50"
+														height={alertBarRects[0].height}
+														rx="10"
+														className="bar critical"
+													/>
+													<rect
+														x={alertBarRects[1].x}
+														y={alertBarRects[1].y}
+														width="50"
+														height={alertBarRects[1].height}
+														rx="10"
+														className="bar warning"
+													/>
+													<rect
+														x={alertBarRects[2].x}
+														y={alertBarRects[2].y}
+														width="50"
+														height={alertBarRects[2].height}
+														rx="10"
+														className="bar info"
+													/>
+													<rect
+														x={alertBarRects[3].x}
+														y={alertBarRects[3].y}
+														width="50"
+														height={alertBarRects[3].height}
+														rx="10"
+														className="bar resolved"
+													/>
+													<text x={alertBarRects[0].x + 25} y="152" className="chart-val">{alertTrend.severityCounts.Critical}</text>
+													<text x={alertBarRects[1].x + 25} y="152" className="chart-val">{alertTrend.severityCounts.Warning}</text>
+													<text x={alertBarRects[2].x + 25} y="152" className="chart-val">{alertTrend.severityCounts.Info}</text>
+													<text x={alertBarRects[3].x + 25} y="152" className="chart-val">{alertTrend.severityCounts.Resolved}</text>
 												</svg>
 											</div>
 											<div className="chart-shell">
-												<svg viewBox="0 0 360 140" role="img" aria-label="Alerts over time">
+												<svg viewBox="0 0 360 160" role="img" aria-label="Alerts over time">
+											<line x1="10" y1="150" x2="350" y2="150" className="chart-axis" />
+											<text x="10" y="158" className="chart-label">Start</text>
+											<text x="330" y="158" className="chart-label">Now</text>
 													<path
-														d="M10 110 L60 92 L110 96 L160 70 L210 78 L260 62 L310 75 L350 50"
+														d={alertTrendPath}
 														className="chart-line warning"
 													/>
 												</svg>
@@ -1219,7 +1911,10 @@ function App() {
 											</header>
 											<div className="sync-row">
 												<span className="live-dot" aria-hidden="true" />
-												<p>Last updated: 3 seconds ago</p>
+													<p>Last updated: {lastUpdatedLabel}</p>
+												{seedError ? (
+													<span className="seed-error-badge">Seed error</span>
+												) : null}
 											</div>
 											<label className="toggle">
 												<input
@@ -1261,7 +1956,7 @@ function App() {
 											<span>Status</span>
 											<span>Actions</span>
 										</div>
-										{alertRows.map((alert) => (
+										{filteredAlertRows.map((alert) => (
 											<div
 												key={alert.id}
 												className="alerts-table-row"
@@ -1287,9 +1982,33 @@ function App() {
 													{alert.status}
 												</span>
 												<div className="row-actions">
-													<button type="button">View device</button>
-													<button type="button">Resolve</button>
-													<button type="button">Ack</button>
+													<button
+														type="button"
+														onClick={(event) => {
+														event.stopPropagation();
+														handleViewDeviceFromAlert(alert);
+													}}
+													>
+														View device
+													</button>
+													<button
+														type="button"
+														onClick={(event) => {
+														event.stopPropagation();
+														handleAlertStatusChange(alert.id, "Resolved");
+													}}
+													>
+														Resolve
+													</button>
+													<button
+														type="button"
+														onClick={(event) => {
+														event.stopPropagation();
+														setSelectedAlert(alert);
+													}}
+													>
+														Ack
+													</button>
 												</div>
 											</div>
 										))}
@@ -1324,7 +2043,7 @@ function App() {
 													<ul>
 														<li>Type: {selectedAlert.deviceType}</li>
 														<li>Region: {selectedAlert.region}</li>
-														<li>Status: {selectedAlert.status}</li>
+															<li>Status: {selectedAlertStatus}</li>
 													</ul>
 												</div>
 												<div>
@@ -1417,24 +2136,19 @@ function App() {
 											<h3>Uptime vs Downtime Charts</h3>
 										</header>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Uptime over time">
-												<path d="M10 100 L60 82 L110 70 L160 72 L210 64 L260 55 L310 48 L350 42" className="chart-line" />
-											</svg>
-										</div>
-										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Downtime per device">
-												<rect x="30" y="50" width="50" height="80" rx="10" className="bar warning" />
-												<rect x="110" y="70" width="50" height="60" rx="10" className="bar warning" />
-												<rect x="190" y="30" width="50" height="100" rx="10" className="bar warning" />
-												<rect x="270" y="65" width="50" height="65" rx="10" className="bar warning" />
-											</svg>
-										</div>
-										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Online vs offline">
-												<rect x="40" y="40" width="70" height="90" rx="10" className="bar resolved" />
-												<rect x="40" y="100" width="70" height="30" rx="10" className="bar critical" />
-												<rect x="160" y="35" width="70" height="95" rx="10" className="bar resolved" />
-												<rect x="160" y="105" width="70" height="25" rx="10" className="bar critical" />
+											<svg viewBox="0 0 360 160" role="img" aria-label="Uptime vs Downtime">
+												<text x="30" y="12" className="chart-label">Uptime</text>
+												<text x="110" y="12" className="chart-label">Downtime</text>
+												<text x="190" y="12" className="chart-label">Online</text>
+												<text x="270" y="12" className="chart-label">Offline</text>
+												<rect x="30" y="25" width="50" height="100" rx="10" className="bar resolved" />
+												<rect x="110" y="70" width="50" height="55" rx="10" className="bar warning" />
+												<rect x="190" y="30" width="50" height="95" rx="10" className="bar resolved" />
+												<rect x="270" y="90" width="50" height="35" rx="10" className="bar critical" />
+												<text x="42" y="150" className="chart-val">96%</text>
+												<text x="118" y="150" className="chart-val">42h</text>
+												<text x="200" y="150" className="chart-val">160</text>
+												<text x="280" y="150" className="chart-val">40</text>
 											</svg>
 										</div>
 									</div>
@@ -1443,23 +2157,19 @@ function App() {
 											<h3>Energy Consumption Analytics</h3>
 										</header>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Energy over time">
-												<path d="M10 120 L60 100 L110 92 L160 70 L210 60 L260 55 L310 42 L350 30" className="chart-line" />
-											</svg>
-										</div>
-										<div className="chart-shell">
-											<svg viewBox="0 0 200 140" role="img" aria-label="Energy by device type">
-												<circle cx="70" cy="70" r="48" fill="#24b47e" opacity="0.7" />
-												<circle cx="130" cy="70" r="38" fill="#c07f12" opacity="0.7" />
-												<circle cx="100" cy="95" r="30" fill="#d93f3f" opacity="0.7" />
-											</svg>
-										</div>
-										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Energy by region">
-												<rect x="30" y="40" width="50" height="90" rx="10" className="bar" />
-												<rect x="110" y="60" width="50" height="70" rx="10" className="bar" />
-												<rect x="190" y="30" width="50" height="100" rx="10" className="bar" />
-												<rect x="270" y="70" width="50" height="60" rx="10" className="bar" />
+											<svg viewBox="0 0 360 160" role="img" aria-label="Energy by region">
+												<text x="35" y="12" className="chart-label">North</text>
+												<text x="115" y="12" className="chart-label">South</text>
+												<text x="195" y="12" className="chart-label">East</text>
+												<text x="275" y="12" className="chart-label">West</text>
+												<rect x="30" y="25" width="50" height="100" rx="10" className="bar" />
+												<rect x="110" y="45" width="50" height="80" rx="10" className="bar" />
+												<rect x="190" y="35" width="50" height="90" rx="10" className="bar" />
+												<rect x="270" y="55" width="50" height="70" rx="10" className="bar" />
+												<text x="38" y="150" className="chart-val">320</text>
+												<text x="118" y="150" className="chart-val">256</text>
+												<text x="198" y="150" className="chart-val">284</text>
+												<text x="278" y="150" className="chart-val">224</text>
 											</svg>
 										</div>
 									</div>
@@ -1468,10 +2178,16 @@ function App() {
 											<h3>Alert & Incident Reports</h3>
 										</header>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Alerts by severity">
+											<svg viewBox="0 0 360 160" role="img" aria-label="Alerts by severity">
+												<text x="40" y="12" className="chart-label">Critical</text>
+												<text x="130" y="12" className="chart-label">Warning</text>
+												<text x="225" y="12" className="chart-label">Info</text>
 												<rect x="30" y="40" width="60" height="90" rx="10" className="bar critical" />
 												<rect x="120" y="60" width="60" height="70" rx="10" className="bar warning" />
 												<rect x="210" y="80" width="60" height="50" rx="10" className="bar info" />
+												<text x="60" y="152" className="chart-val">18</text>
+												<text x="150" y="152" className="chart-val">12</text>
+												<text x="240" y="152" className="chart-val">8</text>
 											</svg>
 										</div>
 										<div className="chart-shell">
@@ -1487,7 +2203,11 @@ function App() {
 											<h3>Temperature & Health Trends</h3>
 										</header>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Temperature trends">
+											<svg viewBox="0 0 360 160" role="img" aria-label="Temperature trends">
+												<line x1="10" y1="130" x2="350" y2="130" className="chart-axis" />
+												<text x="10" y="148" className="chart-label">Day 1</text>
+												<text x="350" y="148" className="chart-label" textAnchor="end">Day 7</text>
+												<text x="5" y="65" className="chart-label" textAnchor="end" transform="rotate(-90 5 65)">°C</text>
 												<path d="M10 110 L60 95 L110 90 L160 78 L210 84 L260 70 L310 62 L350 58" className="chart-line temp" />
 											</svg>
 										</div>
@@ -1525,10 +2245,16 @@ function App() {
 											))}
 										</div>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Maintenance frequency">
+											<svg viewBox="0 0 360 160" role="img" aria-label="Maintenance frequency">
+												<text x="45" y="12" className="chart-label">Q1</text>
+												<text x="135" y="12" className="chart-label">Q2</text>
+												<text x="225" y="12" className="chart-label">Q3</text>
 												<rect x="30" y="60" width="60" height="70" rx="10" className="bar" />
 												<rect x="120" y="40" width="60" height="90" rx="10" className="bar" />
 												<rect x="210" y="70" width="60" height="60" rx="10" className="bar" />
+												<text x="60" y="152" className="chart-val">14</text>
+												<text x="150" y="152" className="chart-val">22</text>
+												<text x="240" y="152" className="chart-val">10</text>
 											</svg>
 										</div>
 									</div>
@@ -1572,7 +2298,11 @@ function App() {
 											<li>Penalty estimate: $320</li>
 										</ul>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Compliance trend">
+											<svg viewBox="0 0 360 160" role="img" aria-label="Compliance trend">
+												<line x1="10" y1="130" x2="350" y2="130" className="chart-axis" />
+												<text x="10" y="148" className="chart-label">Jan</text>
+												<text x="350" y="148" className="chart-label" textAnchor="end">Jun</text>
+												<text x="5" y="65" className="chart-label" textAnchor="end" transform="rotate(-90 5 65)">%</text>
 												<path d="M10 110 L60 96 L110 98 L160 88 L210 82 L260 76 L310 70 L350 62" className="chart-line" />
 											</svg>
 										</div>
@@ -1634,50 +2364,7 @@ function App() {
 									))}
 								</div>
 
-								<section className="region-map">
-									<header className="card-header">
-										<h3>Interactive Region Map</h3>
-									</header>
-									<div className="filter-row">
-										<div className="filter-group">
-											<button type="button" className="filter-btn active">Light Boards</button>
-											<button type="button" className="filter-btn">CCTV</button>
-											<button type="button" className="filter-btn">Solar</button>
-											<button type="button" className="filter-btn">Energy Flow</button>
-										</div>
-									</div>
-									<div className="region-map-canvas" role="img" aria-label="Region map">
-										<button
-											type="button"
-											className="region-polygon green"
-											style={{ top: "20%", left: "30%" }}
-											onClick={() => setSelectedRegion("Colombo")}
-										>
-											<span>Colombo</span>
-										</button>
-										<button
-											type="button"
-											className="region-polygon yellow"
-											style={{ top: "42%", left: "44%" }}
-											onClick={() => setSelectedRegion("Kandy")}
-										>
-											<span>Kandy</span>
-										</button>
-										<button
-											type="button"
-											className="region-polygon red"
-											style={{ top: "58%", left: "36%" }}
-											onClick={() => setSelectedRegion("Galle")}
-										>
-											<span>Galle</span>
-										</button>
-									</div>
-									<div className="region-legend">
-										<span className="legend-chip green">Healthy</span>
-										<span className="legend-chip yellow">Warning</span>
-										<span className="legend-chip red">Critical</span>
-									</div>
-								</section>
+
 
 								<div className="region-columns-3">
 									<div className="region-card">
@@ -1685,17 +2372,16 @@ function App() {
 											<h3>Device Distribution by Region</h3>
 										</header>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Device distribution">
-												<rect x="30" y="40" width="50" height="90" rx="10" className="bar" />
-												<rect x="110" y="55" width="50" height="75" rx="10" className="bar warning" />
-												<rect x="190" y="65" width="50" height="65" rx="10" className="bar resolved" />
-											</svg>
-										</div>
-										<div className="chart-shell">
-											<svg viewBox="0 0 200 140" role="img" aria-label="Device type split">
-												<circle cx="70" cy="70" r="48" fill="#24b47e" opacity="0.7" />
-												<circle cx="130" cy="70" r="38" fill="#c07f12" opacity="0.7" />
-												<circle cx="100" cy="95" r="30" fill="#d93f3f" opacity="0.7" />
+											<svg viewBox="0 0 360 160" role="img" aria-label="Device distribution">
+												<text x="28" y="12" className="chart-label">Light</text>
+												<text x="108" y="12" className="chart-label">CCTV</text>
+												<text x="188" y="12" className="chart-label">Solar</text>
+												<rect x="30" y="25" width="50" height="100" rx="10" className="bar" />
+												<rect x="110" y="40" width="50" height="85" rx="10" className="bar warning" />
+												<rect x="190" y="55" width="50" height="70" rx="10" className="bar resolved" />
+												<text x="42" y="150" className="chart-val">80</text>
+												<text x="122" y="150" className="chart-val">64</text>
+												<text x="202" y="150" className="chart-val">56</text>
 											</svg>
 										</div>
 									</div>
@@ -1705,23 +2391,16 @@ function App() {
 											<h3>Energy Analytics by Region</h3>
 										</header>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Energy flow">
-												<rect x="30" y="50" width="60" height="80" rx="10" className="bar" />
-												<rect x="120" y="40" width="60" height="90" rx="10" className="bar warning" />
-												<rect x="210" y="65" width="60" height="65" rx="10" className="bar resolved" />
-											</svg>
-										</div>
-										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Generation vs usage">
-												<path d="M10 115 L60 94 L110 92 L160 74 L210 78 L260 64 L310 58 L350 50" className="chart-line" />
-											</svg>
-										</div>
-										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Cost vs efficiency">
-												<circle cx="60" cy="90" r="8" fill="#24b47e" />
-												<circle cx="120" cy="70" r="8" fill="#c07f12" />
-												<circle cx="200" cy="60" r="8" fill="#d93f3f" />
-												<circle cx="280" cy="85" r="8" fill="#0b2b26" />
+											<svg viewBox="0 0 360 160" role="img" aria-label="Energy flow">
+												<text x="30" y="12" className="chart-label">Generated</text>
+												<text x="130" y="12" className="chart-label">Consumed</text>
+												<text x="230" y="12" className="chart-label">Exported</text>
+												<rect x="30" y="25" width="60" height="100" rx="10" className="bar resolved" />
+												<rect x="140" y="35" width="60" height="90" rx="10" className="bar warning" />
+												<rect x="250" y="80" width="60" height="45" rx="10" className="bar" />
+												<text x="42" y="150" className="chart-val">812</text>
+												<text x="152" y="150" className="chart-val">504</text>
+												<text x="262" y="150" className="chart-val">128</text>
 											</svg>
 										</div>
 									</div>
@@ -1759,7 +2438,11 @@ function App() {
 												</div>
 											</div>
 											<div className="chart-shell">
-												<svg viewBox="0 0 360 140" role="img" aria-label="Incident timeline">
+												<svg viewBox="0 0 360 160" role="img" aria-label="Incident timeline">
+													<line x1="10" y1="130" x2="350" y2="130" className="chart-axis" />
+													<text x="10" y="148" className="chart-label">Week 1</text>
+													<text x="350" y="148" className="chart-label" textAnchor="end">Now</text>
+													<text x="5" y="65" className="chart-label" textAnchor="end" transform="rotate(-90 5 65)">Events</text>
 													<path d="M10 120 L60 112 L110 104 L160 95 L210 90 L260 84 L310 80 L350 72" className="chart-line" />
 												</svg>
 											</div>
@@ -1772,7 +2455,11 @@ function App() {
 											<h3>Security Analytics</h3>
 										</header>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Security timeline">
+											<svg viewBox="0 0 360 160" role="img" aria-label="Security timeline">
+												<line x1="10" y1="130" x2="350" y2="130" className="chart-axis" />
+												<text x="10" y="148" className="chart-label">Mon</text>
+												<text x="350" y="148" className="chart-label" textAnchor="end">Sun</text>
+												<text x="5" y="65" className="chart-label" textAnchor="end" transform="rotate(-90 5 65)">Events</text>
 												<path d="M10 110 L60 98 L110 92 L160 85 L210 78 L260 74 L310 68 L350 62" className="chart-line warning" />
 											</svg>
 										</div>
@@ -1873,7 +2560,11 @@ function App() {
 												</div>
 											</div>
 											<div className="chart-shell">
-												<svg viewBox="0 0 360 140" role="img" aria-label="Region energy">
+												<svg viewBox="0 0 360 160" role="img" aria-label="Region energy">
+													<line x1="10" y1="130" x2="350" y2="130" className="chart-axis" />
+													<text x="10" y="148" className="chart-label">Jan</text>
+													<text x="350" y="148" className="chart-label" textAnchor="end">Jun</text>
+													<text x="5" y="65" className="chart-label" textAnchor="end" transform="rotate(-90 5 65)">kWh</text>
 													<path d="M10 115 L60 104 L110 96 L160 82 L210 78 L260 70 L310 66 L350 60" className="chart-line" />
 												</svg>
 											</div>
@@ -1944,7 +2635,11 @@ function App() {
 											<h3>Security & Health Monitoring</h3>
 										</header>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Health line">
+											<svg viewBox="0 0 360 160" role="img" aria-label="Health line">
+												<line x1="10" y1="130" x2="350" y2="130" className="chart-axis" />
+												<text x="10" y="148" className="chart-label">00:00</text>
+												<text x="350" y="148" className="chart-label" textAnchor="end">Now</text>
+												<text x="5" y="65" className="chart-label" textAnchor="end" transform="rotate(-90 5 65)">Health</text>
 												<path d="M10 110 L60 100 L110 95 L160 88 L210 82 L260 78 L310 70 L350 65" className="chart-line" />
 											</svg>
 										</div>
@@ -1998,14 +2693,15 @@ function App() {
 											<h3>Motion Detection & Events</h3>
 										</header>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Motion timeline">
-												<path d="M10 110 L60 98 L110 88 L160 80 L210 76 L260 70 L310 60 L350 55" className="chart-line" />
+											<svg viewBox="0 0 360 160" role="img" aria-label="Motion timeline">
+												<text x="10" y="12" className="chart-label">6AM</text>
+												<text x="90" y="12" className="chart-label">9AM</text>
+												<text x="170" y="12" className="chart-label">12PM</text>
+												<text x="250" y="12" className="chart-label">3PM</text>
+												<text x="320" y="12" className="chart-label">6PM</text>
+												<path d="M10 120 L60 98 L110 88 L160 80 L210 76 L260 70 L310 60 L350 55" className="chart-line" />
+												<text x="155" y="155" className="chart-val">Events: 214</text>
 											</svg>
-										</div>
-										<div className="heatmap">
-											{Array.from({ length: 15 }).map((_, idx) => (
-												<span key={`cctv-heat-${idx}`} className={`heat-cell level-${(idx % 5) + 1}`} />
-											))}
 										</div>
 										<div className="log-table">
 											<div className="log-row header">
@@ -2023,29 +2719,7 @@ function App() {
 										</div>
 									</div>
 
-									<div className="cctv-card">
-										<header className="card-header">
-											<h3>Region & Camera Map View</h3>
-										</header>
-										<div className="map-frame">
-											<div className="map-canvas" role="img" aria-label="CCTV map" />
-											<div className="map-pin green" style={{ top: "38%", left: "46%" }} />
-											<div className="map-pin orange" style={{ top: "55%", left: "52%" }} />
-											<div className="map-pin red" style={{ top: "62%", left: "50%" }} />
-										</div>
-										<div className="filter-row">
-											<div className="filter-group">
-												<button type="button" className="filter-btn active">All Regions</button>
-												<button type="button" className="filter-btn">Colombo</button>
-												<button type="button" className="filter-btn">Kandy</button>
-											</div>
-											<div className="filter-group">
-												<button type="button" className="filter-btn">Live</button>
-												<button type="button" className="filter-btn">Offline</button>
-												<button type="button" className="filter-btn">Alert</button>
-											</div>
-										</div>
-									</div>
+
 								</div>
 
 								<section className="cctv-table-card compact">
@@ -2219,7 +2893,12 @@ function App() {
 									</header>
 									<div className="solar-hero-grid">
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Live power output">
+											<svg viewBox="0 0 360 160" role="img" aria-label="Live power output">
+												<line x1="10" y1="130" x2="350" y2="130" className="chart-axis" />
+												<text x="10" y="148" className="chart-label">06:00</text>
+												<text x="180" y="148" className="chart-label" textAnchor="middle">12:00</text>
+												<text x="350" y="148" className="chart-label" textAnchor="end">18:00</text>
+												<text x="5" y="65" className="chart-label" textAnchor="end" transform="rotate(-90 5 65)">kW</text>
 												<path d="M10 120 L60 92 L110 98 L160 70 L210 76 L260 52 L310 60 L350 40" className="chart-line" />
 											</svg>
 										</div>
@@ -2301,43 +2980,19 @@ function App() {
 											<h3>Energy Production Analytics</h3>
 										</header>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Hourly production">
-												<path d="M10 120 L60 102 L110 95 L160 70 L210 62 L260 58 L310 46 L350 36" className="chart-line" />
-											</svg>
-										</div>
-										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Daily kWh">
-												<rect x="30" y="70" width="50" height="60" rx="10" className="bar" />
-												<rect x="110" y="40" width="50" height="90" rx="10" className="bar" />
-												<rect x="190" y="80" width="50" height="50" rx="10" className="bar" />
-												<rect x="270" y="30" width="50" height="100" rx="10" className="bar" />
+											<svg viewBox="0 0 360 160" role="img" aria-label="Hourly production">
+												<text x="10" y="12" className="chart-label">6AM</text>
+												<text x="90" y="12" className="chart-label">9AM</text>
+												<text x="170" y="12" className="chart-label">12PM</text>
+												<text x="250" y="12" className="chart-label">3PM</text>
+												<text x="320" y="12" className="chart-label">6PM</text>
+												<path d="M10 130 L60 112 L110 95 L160 70 L210 62 L260 58 L310 72 L350 90" className="chart-line" />
+												<text x="155" y="155" className="chart-val">Peak: 94 kW</text>
 											</svg>
 										</div>
 									</div>
 
-									<div className="solar-card">
-										<header className="card-header">
-											<h3>Region & Solar Farm Map</h3>
-										</header>
-										<div className="map-frame">
-											<div className="map-canvas" role="img" aria-label="Solar map" />
-											<div className="map-pin green" style={{ top: "38%", left: "46%" }} />
-											<div className="map-pin orange" style={{ top: "55%", left: "50%" }} />
-											<div className="map-pin red" style={{ top: "62%", left: "54%" }} />
-										</div>
-										<div className="filter-row">
-											<div className="filter-group">
-												<button type="button" className="filter-btn active">All Regions</button>
-												<button type="button" className="filter-btn">Colombo</button>
-												<button type="button" className="filter-btn">Kandy</button>
-											</div>
-											<div className="filter-group">
-												<button type="button" className="filter-btn">Active</button>
-												<button type="button" className="filter-btn">Offline</button>
-												<button type="button" className="filter-btn">Alerts</button>
-											</div>
-										</div>
-									</div>
+
 								</div>
 
 								<div className="solar-columns-4">
@@ -2357,7 +3012,11 @@ function App() {
 											<span className="status-pill resolved">Healthy</span>
 										</div>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Battery trend">
+											<svg viewBox="0 0 360 160" role="img" aria-label="Battery trend">
+												<line x1="10" y1="130" x2="350" y2="130" className="chart-axis" />
+												<text x="10" y="148" className="chart-label">30d ago</text>
+												<text x="350" y="148" className="chart-label" textAnchor="end">Today</text>
+												<text x="5" y="65" className="chart-label" textAnchor="end" transform="rotate(-90 5 65)">%</text>
 												<path d="M10 120 L60 110 L110 108 L160 98 L210 92 L260 85 L310 80 L350 72" className="chart-line battery" />
 											</svg>
 										</div>
@@ -2410,27 +3069,6 @@ function App() {
 										</div>
 									</div>
 
-									<div className="solar-card">
-										<header className="card-header">
-											<h3>Battery Storage Monitoring</h3>
-										</header>
-										<div className="solar-gauges">
-											<div className="gauge-card">
-												<p>Health</p>
-												<strong>88%</strong>
-											</div>
-											<div className="gauge-card">
-												<p>Charge cycles</p>
-												<strong>312</strong>
-											</div>
-											<span className="status-pill resolved">Healthy</span>
-										</div>
-										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Battery trend">
-												<path d="M10 120 L60 110 L110 108 L160 98 L210 92 L260 85 L310 80 L350 72" className="chart-line battery" />
-											</svg>
-										</div>
-									</div>
 								</div>
 
 								<section className="solar-card">
@@ -2477,7 +3115,11 @@ function App() {
 										<div className="drawer-body">
 											<p>Live metrics and historical charts for this sensor.</p>
 											<div className="chart-shell">
-												<svg viewBox="0 0 360 140" role="img" aria-label="Sensor history">
+												<svg viewBox="0 0 360 160" role="img" aria-label="Sensor history">
+													<line x1="10" y1="130" x2="350" y2="130" className="chart-axis" />
+													<text x="10" y="148" className="chart-label">7d ago</text>
+													<text x="350" y="148" className="chart-label" textAnchor="end">Today</text>
+													<text x="5" y="65" className="chart-label" textAnchor="end" transform="rotate(-90 5 65)">Value</text>
 													<path d="M10 120 L60 110 L110 100 L160 82 L210 76 L260 70 L310 64 L350 58" className="chart-line" />
 												</svg>
 											</div>
@@ -2534,7 +3176,11 @@ function App() {
 											</div>
 										</div>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Health trend">
+											<svg viewBox="0 0 360 160" role="img" aria-label="Health trend">
+												<line x1="10" y1="130" x2="350" y2="130" className="chart-axis" />
+												<text x="10" y="148" className="chart-label">24h ago</text>
+												<text x="350" y="148" className="chart-label" textAnchor="end">Now</text>
+												<text x="5" y="65" className="chart-label" textAnchor="end" transform="rotate(-90 5 65)">°C</text>
 												<path d="M10 110 L60 92 L110 96 L160 80 L210 88 L260 70 L310 62 L350 58" className="chart-line temp" />
 											</svg>
 										</div>
@@ -2550,17 +3196,19 @@ function App() {
 											<h3>Energy & Cost Analytics</h3>
 										</header>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Daily kWh">
-												<rect x="30" y="60" width="50" height="70" rx="10" className="bar" />
-												<rect x="110" y="40" width="50" height="90" rx="10" className="bar" />
-												<rect x="190" y="80" width="50" height="50" rx="10" className="bar" />
-												<rect x="270" y="30" width="50" height="100" rx="10" className="bar" />
-											</svg>
-										</div>
-										<div className="chart-shell">
-											<svg viewBox="0 0 200 140" role="img" aria-label="Grid vs solar">
-												<circle cx="70" cy="70" r="48" fill="#24b47e" opacity="0.7" />
-												<circle cx="130" cy="70" r="38" fill="#c07f12" opacity="0.7" />
+											<svg viewBox="0 0 360 160" role="img" aria-label="Daily kWh">
+												<text x="35" y="12" className="chart-label">Mon</text>
+												<text x="115" y="12" className="chart-label">Tue</text>
+												<text x="195" y="12" className="chart-label">Wed</text>
+												<text x="275" y="12" className="chart-label">Thu</text>
+												<rect x="30" y="35" width="50" height="90" rx="10" className="bar" />
+												<rect x="110" y="25" width="50" height="100" rx="10" className="bar" />
+												<rect x="190" y="55" width="50" height="70" rx="10" className="bar" />
+												<rect x="270" y="20" width="50" height="105" rx="10" className="bar" />
+												<text x="38" y="150" className="chart-val">98</text>
+												<text x="118" y="150" className="chart-val">112</text>
+												<text x="198" y="150" className="chart-val">86</text>
+												<text x="278" y="150" className="chart-val">118</text>
 											</svg>
 										</div>
 										<div className="energy-cards">
@@ -2579,29 +3227,7 @@ function App() {
 										</div>
 									</section>
 
-									<section className="lightboard-card">
-										<header className="card-header">
-											<h3>Region & Zone Mapping</h3>
-										</header>
-										<div className="map-frame">
-											<div className="map-canvas" role="img" aria-label="Light board map" />
-											<div className="map-pin green" style={{ top: "35%", left: "48%" }} />
-											<div className="map-pin orange" style={{ top: "52%", left: "44%" }} />
-											<div className="map-pin red" style={{ top: "62%", left: "52%" }} />
-										</div>
-										<div className="filter-row">
-											<div className="filter-group">
-												<button type="button" className="filter-btn active">All Regions</button>
-												<button type="button" className="filter-btn">Colombo</button>
-												<button type="button" className="filter-btn">Kandy</button>
-											</div>
-											<div className="filter-group">
-												<button type="button" className="filter-btn">Healthy</button>
-												<button type="button" className="filter-btn">Warning</button>
-												<button type="button" className="filter-btn">Offline</button>
-											</div>
-										</div>
-									</section>
+
 								</div>
 
 								<div className="lightboard-columns-4">
@@ -2647,7 +3273,11 @@ function App() {
 												</div>
 											</div>
 											<div className="chart-shell">
-												<svg viewBox="0 0 360 140" role="img" aria-label="Uptime timeline">
+												<svg viewBox="0 0 360 160" role="img" aria-label="Uptime timeline">
+													<line x1="10" y1="130" x2="350" y2="130" className="chart-axis" />
+													<text x="10" y="148" className="chart-label">7d ago</text>
+													<text x="350" y="148" className="chart-label" textAnchor="end">Today</text>
+													<text x="5" y="65" className="chart-label" textAnchor="end" transform="rotate(-90 5 65)">%</text>
 													<path d="M10 115 L60 110 L110 108 L160 96 L210 92 L260 88 L310 82 L350 75" className="chart-line" />
 												</svg>
 											</div>
@@ -3039,10 +3669,42 @@ function App() {
 											<span>{device.maintenance}</span>
 											<span>{device.lastCommand}</span>
 											<div className="row-actions">
-												<button type="button">Restart</button>
-												<button type="button">Enable/Disable</button>
-												<button type="button">View Logs</button>
-												<button type="button">Assign</button>
+													<button
+														type="button"
+														onClick={(event) => {
+														event.stopPropagation();
+														setConfirmAction(`Restart ${device.name}`);
+													}}
+													>
+														Restart
+													</button>
+													<button
+														type="button"
+														onClick={(event) => {
+														event.stopPropagation();
+														setConfirmAction(`Toggle ${device.name}`);
+													}}
+													>
+														Enable/Disable
+													</button>
+													<button
+														type="button"
+														onClick={(event) => {
+														event.stopPropagation();
+														setSelectedControlDevice(device);
+													}}
+													>
+														View Logs
+													</button>
+													<button
+														type="button"
+														onClick={(event) => {
+														event.stopPropagation();
+														setConfirmAction(`Assign ${device.name}`);
+													}}
+													>
+														Assign
+													</button>
 											</div>
 										</div>
 									))}
@@ -3077,9 +3739,9 @@ function App() {
 												<div>
 													<p>Live stats</p>
 													<ul>
-														<li>Temperature: 31°C</li>
-														<li>Battery: 76%</li>
-														<li>Uptime: 96%</li>
+																	<li>Temperature: {selectedControlDevice.temperature}</li>
+																	<li>Battery: {selectedControlDevice.battery}</li>
+																	<li>Uptime: {selectedControlDevice.uptime}</li>
 													</ul>
 												</div>
 											</div>
@@ -3147,17 +3809,17 @@ function App() {
 														<button className="legend-row" type="button">
 															<span className="legend-dot online" />
 															Online
-															<strong>79%</strong>
+															<strong>{statusBreakdown.onlinePct}%</strong>
 														</button>
 														<button className="legend-row" type="button">
 															<span className="legend-dot offline" />
 															Offline
-															<strong>16%</strong>
+															<strong>{statusBreakdown.offlinePct}%</strong>
 														</button>
 														<button className="legend-row" type="button">
 															<span className="legend-dot warning" />
 															Warning
-															<strong>5%</strong>
+															<strong>{statusBreakdown.maintenancePct}%</strong>
 														</button>
 													</div>
 												</div>
@@ -3168,11 +3830,43 @@ function App() {
 													<h3>Uptime & Downtime Stats</h3>
 												</header>
 												<div className="chart-shell">
-													<svg viewBox="0 0 360 140" role="img" aria-label="Uptime stats">
-														<rect x="30" y="30" width="50" height="90" rx="10" className="bar primary" />
-														<rect x="110" y="50" width="50" height="70" rx="10" className="bar secondary" />
-														<rect x="190" y="20" width="50" height="100" rx="10" className="bar primary" />
-														<rect x="270" y="65" width="50" height="55" rx="10" className="bar secondary" />
+													<svg viewBox="0 0 360 160" role="img" aria-label="Uptime stats">
+										<text x="35" y="14" className="chart-label">Light</text>
+										<text x="115" y="14" className="chart-label">CCTV</text>
+										<text x="195" y="14" className="chart-label">Solar</text>
+										<text x="265" y="14" className="chart-label">Downtime</text>
+														<rect
+															x={uptimeBars[0].x}
+															y={uptimeBars[0].y}
+															width="50"
+															height={uptimeBars[0].height}
+															rx="10"
+															className="bar primary"
+														/>
+														<rect
+															x={uptimeBars[1].x}
+															y={uptimeBars[1].y}
+															width="50"
+															height={uptimeBars[1].height}
+															rx="10"
+															className="bar secondary"
+														/>
+														<rect
+															x={uptimeBars[2].x}
+															y={uptimeBars[2].y}
+															width="50"
+															height={uptimeBars[2].height}
+															rx="10"
+															className="bar primary"
+														/>
+														<rect
+															x={uptimeBars[3].x}
+															y={uptimeBars[3].y}
+															width="50"
+															height={uptimeBars[3].height}
+															rx="10"
+															className="bar secondary"
+														/>
 													</svg>
 												</div>
 											</section>
@@ -3191,9 +3885,6 @@ function App() {
 												aria-label="Sri Lanka map"
 											/>
 										</div>
-										<p className="map-caption">
-											Focus fixed on Sri Lanka only.
-										</p>
 									</div>
 								</div>
 
@@ -3254,13 +3945,17 @@ function App() {
 											</div>
 										</div>
 										<div className="chart-shell">
-											<svg viewBox="0 0 360 140" role="img" aria-label="Energy usage">
+											<svg viewBox="0 0 360 160" role="img" aria-label="Energy usage">
+												<line x1="10" y1="130" x2="350" y2="130" className="chart-axis" />
+												<text x="10" y="148" className="chart-label">Start</text>
+												<text x="350" y="148" className="chart-label" textAnchor="end">Now</text>
+												<text x="5" y="65" className="chart-label" textAnchor="end" transform="rotate(-90 5 65)">kWh</text>
 												<path
-													d="M10 120 L60 90 L110 100 L160 70 L210 78 L260 50 L310 60 L350 38"
+														d={energyPath}
 												className="chart-line"
 											/>
 												<path
-													d="M10 120 L60 105 L110 110 L160 90 L210 100 L260 80 L310 90 L350 70"
+														d={energyBaselinePath}
 												className="chart-line muted"
 											/>
 											</svg>
@@ -3298,13 +3993,17 @@ function App() {
 										</div>
 									</div>
 									<div className="chart-shell">
-										<svg viewBox="0 0 360 140" role="img" aria-label="Health trends">
+										<svg viewBox="0 0 360 160" role="img" aria-label="Health trends">
+											<line x1="10" y1="130" x2="350" y2="130" className="chart-axis" />
+											<text x="10" y="148" className="chart-label">Start</text>
+											<text x="350" y="148" className="chart-label" textAnchor="end">Now</text>
+											<text x="5" y="65" className="chart-label" textAnchor="end" transform="rotate(-90 5 65)">°C / %</text>
 											<path
-												d="M10 95 L60 88 L110 80 L160 85 L210 70 L260 74 L310 60 L350 58"
+														d={temperaturePath}
 											className="chart-line temp"
 										/>
 											<path
-												d="M10 120 L60 110 L110 105 L160 100 L210 92 L260 90 L310 86 L350 78"
+														d={batteryPath}
 											className="chart-line battery"
 										/>
 										</svg>
@@ -3344,7 +4043,13 @@ function App() {
 								<section className="dashboard-card">
 									<header className="card-header">
 										<h3>Region Health Snapshot</h3>
-										<button type="button" className="filter-btn">View region stats</button>
+												<button
+													type="button"
+													className="filter-btn"
+													onClick={handleViewRegionStats}
+												>
+													View region stats
+												</button>
 									</header>
 									<div className="region-table">
 										<div className="region-row header">
@@ -3388,7 +4093,7 @@ function App() {
 											</div>
 										))}
 									</div>
-									<button type="button" className="primary-btn">
+										<button type="button" className="primary-btn" onClick={handleViewAllAlerts}>
 										View All Alerts
 									</button>
 								</section>

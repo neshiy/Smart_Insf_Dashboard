@@ -11,17 +11,17 @@ export const initSriLankaMap = (container) => {
 	}
 
 	const map = L.map(container, {
-		zoomControl: false,
+		zoomControl: true,
 		attributionControl: false,
 		dragging: true,
-		scrollWheelZoom: false,
-		doubleClickZoom: false,
-		boxZoom: false,
-		keyboard: false,
+		scrollWheelZoom: true,
+		doubleClickZoom: true,
+		boxZoom: true,
+		keyboard: true,
 		maxBounds: sriLankaBounds,
 		maxBoundsViscosity: 1,
 		minZoom: 7,
-		maxZoom: 7,
+		maxZoom: 10,
 	});
 
 	L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {

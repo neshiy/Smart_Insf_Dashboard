@@ -8,6 +8,8 @@
     "dev": "nodemon server.js",
     "seed:generate": "node config/data/generateSeed.js",
     "seed:simulate": "node config/data/liveDataSimulator.js",
+    "seed:db": "node config/data/seedDatabase.js",
+    "seed:all": "node config/data/generateSeed.js && node config/data/seedDatabase.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
